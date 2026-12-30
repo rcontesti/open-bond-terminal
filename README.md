@@ -54,18 +54,20 @@ Built on **FastAPI**, **SQLite**, and a zero-build **multi-tab institutional web
 
 ## Quick Start
 
-Requires **Python 3.11+**.
+Requires **[`uv`](https://docs.astral.sh/uv/getting-started/installation/)** (`uv` automatically provisions a clean Python 3.11 runtime and locked dependencies from `pyproject.toml` + `uv.lock`).
 
 ```bash
-# 1. Create a virtual environment and install dependencies
-python3 -m venv .venv
-.venv/bin/pip install -e .
+# 1. Install dependencies into .venv (zero manual Python/pip setup)
+uv sync
 
 # 2. Configure local broker / optional XML service settings (loopback-only, read-only)
 cp .env.example .env
 
-# 3. Start the API server + Terminal UI (connects to TWS on 127.0.0.1:7497, or run with FEED_MODE=mock)
-.venv/bin/python src/api_server.py
+# 3. Start the API server + Terminal UI (connects to TWS on 127.0.0.1:7497)
+uv run open-bond-terminal
+
+# Or try immediately offline with simulated quotes (no TWS required):
+uv run open-bond-terminal --mock
 ```
 
 Open in your browser:

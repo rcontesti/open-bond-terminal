@@ -3980,11 +3980,11 @@ async def stream_analytics(ws: WebSocket) -> None:
         await hub.unregister(ws)
 
 
-if __name__ == "__main__":
+def main() -> None:
     import argparse
     import uvicorn
 
-    parser = argparse.ArgumentParser(description="Run Fixed Income API + Live Terminal Dashboard.")
+    parser = argparse.ArgumentParser(description="Run Open Bond Terminal API + Live Dashboard.")
     parser.add_argument("--host", default="127.0.0.1", help="Bind host (default: 127.0.0.1)")
     parser.add_argument("--port", type=int, default=8000, help="Bind port (default: 8000)")
     parser.add_argument("--mock", action="store_true", help="Use offline mock price feed instead of TWS")
@@ -3994,3 +3994,7 @@ if __name__ == "__main__":
         hub.mode = "mock"
 
     uvicorn.run(app, host=args.host, port=args.port)
+
+
+if __name__ == "__main__":
+    main()
