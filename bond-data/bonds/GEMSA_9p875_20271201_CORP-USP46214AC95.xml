@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP46214AC95">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Generacion Mediterranea S.A. & Central Termica Roca S.A. Class X 9.875% Senior Notes due 2027-12-01 (GEMSA 9.875 12/01/27; BYMA: MRCAO/MRCAD; Reg S; 144A: US36875KAD37) -->
+      <!-- Note: NY law; [DEFAULTED May 2025; largely exchanged 2024/2026]; 9.625% stepped up to 9.875% on 2022-06-01; short 2M/4M start then semi-annual Jun 1/Dec 1; 12 amortizations 2022-02-01 to 2027-12-01 -->
+      <IssuerId>GEMSA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2021-12-01</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- 12 installments: 2% (2022-02-01), 3.5% (2022-12-01), 3.5% (2023-06-01), 7% (2023-12-01), 7x10% (2024-06-01..2027-06-01), 14% (2027-12-01) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2022-02-01">98.00</Notional>
+          <Notional startDate="2022-12-01">94.50</Notional>
+          <Notional startDate="2023-06-01">91.00</Notional>
+          <Notional startDate="2023-12-01">84.00</Notional>
+          <Notional startDate="2024-06-01">74.00</Notional>
+          <Notional startDate="2024-12-01">64.00</Notional>
+          <Notional startDate="2025-06-01">54.00</Notional>
+          <Notional startDate="2025-12-01">44.00</Notional>
+          <Notional startDate="2026-06-01">34.00</Notional>
+          <Notional startDate="2026-12-01">24.00</Notional>
+          <Notional startDate="2027-06-01">14.00</Notional>
+        </Notionals>
+        <!-- Issue 2021-12-01, irregular coupons 2022-02-01 (2M) & 2022-06-01 (4M), then semi-annual Jun 1 & Dec 1 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2021-12-01</Date>
+              <Date>2022-02-01</Date>
+              <Date>2022-06-01</Date>
+              <Date>2022-12-01</Date>
+              <Date>2023-06-01</Date>
+              <Date>2023-12-01</Date>
+              <Date>2024-06-01</Date>
+              <Date>2024-12-01</Date>
+              <Date>2025-06-01</Date>
+              <Date>2025-12-01</Date>
+              <Date>2026-06-01</Date>
+              <Date>2026-12-01</Date>
+              <Date>2027-06-01</Date>
+              <Date>2027-12-01</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <!-- Issued at 9.625%, stepped up to 9.875% effective 2022-06-01 per collateral perfection clause -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.09625</Rate>
+            <Rate startDate="2022-06-01">0.09875</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

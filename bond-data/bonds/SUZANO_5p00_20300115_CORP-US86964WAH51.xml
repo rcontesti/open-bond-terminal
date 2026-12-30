@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US86964WAH51">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Suzano Austria GmbH 5.000% Senior Notes due 2030-01-15 (SUZANO 5 01/15/30; SEC Exchange Global) -->
+      <!-- Note: Bullet; NY law; long 1st coupon 2020-01-15, then semi-annual Jan 15 & Jul 15; make-whole call; par call from 2029-10-15 -->
+      <IssuerId>SUZANO</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2019-05-29</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2019-05-29</Date>
+              <Date>2020-01-15</Date>
+              <Date>2020-07-15</Date>
+              <Date>2021-01-15</Date>
+              <Date>2021-07-15</Date>
+              <Date>2022-01-15</Date>
+              <Date>2022-07-15</Date>
+              <Date>2023-01-15</Date>
+              <Date>2023-07-15</Date>
+              <Date>2024-01-15</Date>
+              <Date>2024-07-15</Date>
+              <Date>2025-01-15</Date>
+              <Date>2025-07-15</Date>
+              <Date>2026-01-15</Date>
+              <Date>2026-07-15</Date>
+              <Date>2027-01-15</Date>
+              <Date>2027-07-15</Date>
+              <Date>2028-01-15</Date>
+              <Date>2028-07-15</Date>
+              <Date>2029-01-15</Date>
+              <Date>2029-07-15</Date>
+              <Date>2030-01-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0500</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

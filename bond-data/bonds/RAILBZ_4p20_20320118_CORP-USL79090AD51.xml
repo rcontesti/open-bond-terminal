@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL79090AD51">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Rumo Luxembourg S.a r.l. 4.200% Sustainability-Linked Senior Notes due 2032-01-18 (RAILBZ 4.2 01/18/32; Reg S; 144A: US781467AE54; WKN A3KWC5) -->
+      <!-- Note: Bullet; NY law; short 1st coupon 2022-01-18 then Jan 18 & Jul 18; SLB (+25 bps step-up if 2026/2030 GHG SPT missed, untriggered); callable from 2027-01-18 -->
+      <IssuerId>RAILBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2021-09-22</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2021-09-22</Date>
+              <Date>2022-01-18</Date>
+              <Date>2022-07-18</Date>
+              <Date>2023-01-18</Date>
+              <Date>2023-07-18</Date>
+              <Date>2024-01-18</Date>
+              <Date>2024-07-18</Date>
+              <Date>2025-01-18</Date>
+              <Date>2025-07-18</Date>
+              <Date>2026-01-18</Date>
+              <Date>2026-07-18</Date>
+              <Date>2027-01-18</Date>
+              <Date>2027-07-18</Date>
+              <Date>2028-01-18</Date>
+              <Date>2028-07-18</Date>
+              <Date>2029-01-18</Date>
+              <Date>2029-07-18</Date>
+              <Date>2030-01-18</Date>
+              <Date>2030-07-18</Date>
+              <Date>2031-01-18</Date>
+              <Date>2031-07-18</Date>
+              <Date>2032-01-18</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0420</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

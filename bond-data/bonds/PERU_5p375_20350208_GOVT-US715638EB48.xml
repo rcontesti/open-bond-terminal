@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US715638EB48">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Peru 5.375% Global Bonds due 2035-02-08 (PERU 5.375 02/08/35; SEC-registered; WKN A3L2G7) -->
+      <!-- Note: Bullet; NY law; semi-annual Feb 8 & Aug 8 (1st coupon 2025-02-08); make-whole before 2034-11-08, par call from 2034-11-08 (modeled to maturity) -->
+      <IssuerId>PERU</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-08-08</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-08-08</StartDate>
+            <EndDate>2035-02-08</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.05375</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

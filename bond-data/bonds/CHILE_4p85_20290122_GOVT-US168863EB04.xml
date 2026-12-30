@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US168863EB04">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Chile 4.850% Notes due 2029-01-22 (CHILE 4.85 01/22/29; SEC Global) -->
+      <!-- Note: Bullet; NY law; semi-annual Jan 22 & Jul 22; optional make-whole/par call (modeled to maturity) -->
+      <IssuerId>CHILE</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-01-22</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-01-22</StartDate>
+            <EndDate>2029-01-22</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0485</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

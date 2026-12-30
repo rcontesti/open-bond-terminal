@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP46756BQ76">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Genneia S.A. Class XLIX 7.750% Senior Unsecured Green Notes due 2033-12-02 (GNNEIA 7.75 12/02/33; BYMA: GN49O/GN49D; Reg S; 144A: US372319AC70) -->
+      <!-- Note: NY law; semi-annual Jun 2 & Dec 2; 3 annual amortizations 33%/33%/34% on Dec 2, 2031-2033; callable from 2028-12-02 at 103.875 (modeled to maturity) -->
+      <IssuerId>GNNEIA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-12-02</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- 3 annual installments: 33% on 2031-12-02, 33% on 2032-12-02, 34% on 2033-12-02 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2031-12-02">67.00</Notional>
+          <Notional startDate="2032-12-02">34.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-12-02</StartDate>
+            <EndDate>2033-12-02</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0775</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

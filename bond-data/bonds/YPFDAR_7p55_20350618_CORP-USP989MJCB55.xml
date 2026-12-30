@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP989MJCB55">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- YPF S.A. Class XLIV 7.550% Senior Notes due 2035-06-18 (YPFDAR 7.55 06/18/35 / YM44O; Reg S; 144A: US984245BC39) -->
+      <!-- Note: Bullet; NY law; long 9M first coupon 2026-09-18 to 2027-06-18 then semi-annual Jun 18 & Dec 18; callable from 2030-12-18 at 103.775 (par from 2032-12-18) -->
+      <IssuerId>YPFDAR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2026-09-18</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2026-09-18, long 9M 1st coupon 2027-06-18, then semi-annual Jun 18 & Dec 18 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2026-09-18</Date>
+              <Date>2027-06-18</Date>
+              <Date>2027-12-18</Date>
+              <Date>2028-06-18</Date>
+              <Date>2028-12-18</Date>
+              <Date>2029-06-18</Date>
+              <Date>2029-12-18</Date>
+              <Date>2030-06-18</Date>
+              <Date>2030-12-18</Date>
+              <Date>2031-06-18</Date>
+              <Date>2031-12-18</Date>
+              <Date>2032-06-18</Date>
+              <Date>2032-12-18</Date>
+              <Date>2033-06-18</Date>
+              <Date>2033-12-18</Date>
+              <Date>2034-06-18</Date>
+              <Date>2034-12-18</Date>
+              <Date>2035-06-18</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0755</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

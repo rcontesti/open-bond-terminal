@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USU8215LAA27">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- SierraCol Energy Andina, LLC 6.000% Senior Unsecured Notes due 2028-06-15 (SIERRA 6 06/15/28; Reg S; 144A: US82653LAA98) -->
+      <!-- Note: Bullet; NY law; short 1st cpn 2021-12-15 then semi-annual Jun 15 & Dec 15; callable (modeled to maturity) -->
+      <IssuerId>SIERRA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2021-06-22</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2021-06-22, short 1st coupon 2021-12-15, then semi-annual Jun 15 & Dec 15 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2021-06-22</Date>
+              <Date>2021-12-15</Date>
+              <Date>2022-06-15</Date>
+              <Date>2022-12-15</Date>
+              <Date>2023-06-15</Date>
+              <Date>2023-12-15</Date>
+              <Date>2024-06-15</Date>
+              <Date>2024-12-15</Date>
+              <Date>2025-06-15</Date>
+              <Date>2025-12-15</Date>
+              <Date>2026-06-15</Date>
+              <Date>2026-12-15</Date>
+              <Date>2027-06-15</Date>
+              <Date>2027-12-15</Date>
+              <Date>2028-06-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0600</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL65266AD74">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Movida Europe S.A. 9.700% Senior Notes due 2033-10-11 (MOVIBZ 9.7 10/11/33; Reg S; 144A: US62459LAD10) -->
+      <!-- Note: Bullet; NY law; senior unsecured (gtd. Movida Participacoes S.A.); short 1st coupon 2026-10-11, then semi-annual Apr 11 & Oct 11; callable (modeled to maturity) -->
+      <IssuerId>MOVIBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2026-05-20</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- IssueDate 2026-05-20, short first coupon 2026-10-11, then semi-annual Apr 11 & Oct 11 through 2033-10-11 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2026-05-20</Date>
+              <Date>2026-10-11</Date>
+              <Date>2027-04-11</Date>
+              <Date>2027-10-11</Date>
+              <Date>2028-04-11</Date>
+              <Date>2028-10-11</Date>
+              <Date>2029-04-11</Date>
+              <Date>2029-10-11</Date>
+              <Date>2030-04-11</Date>
+              <Date>2030-10-11</Date>
+              <Date>2031-04-11</Date>
+              <Date>2031-10-11</Date>
+              <Date>2032-04-11</Date>
+              <Date>2032-10-11</Date>
+              <Date>2033-04-11</Date>
+              <Date>2033-10-11</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0970</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2816779263">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Banco de Occidente S.A. 10.875% Fixed-to-Fixed Tier 2 Subordinated Notes due 2034-08-13 (BANOCC 10.875 08/13/34; Reg S; Common Code 281677926; FIGI BBG01MRTZCJ2) -->
+      <!-- Note: Bullet; short 1st coupon 2024-05-13 to 2024-08-13, then semi-annual Feb 13 & Aug 13; 1st call 2029-05-13 at par; [FIXED-TO-RESET: resets 2029-08-13 to 5Y UST+640bps; modeled at initial fixed rate to maturity] -->
+      <IssuerId>BANOCC</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2024-05-13</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Short first coupon 2024-05-13 to 2024-08-13, then regular semi-annual Feb 13 & Aug 13 to 2034-08-13 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2024-05-13</Date>
+              <Date>2024-08-13</Date>
+              <Date>2025-02-13</Date>
+              <Date>2025-08-13</Date>
+              <Date>2026-02-13</Date>
+              <Date>2026-08-13</Date>
+              <Date>2027-02-13</Date>
+              <Date>2027-08-13</Date>
+              <Date>2028-02-13</Date>
+              <Date>2028-08-13</Date>
+              <Date>2029-02-13</Date>
+              <Date>2029-08-13</Date>
+              <Date>2030-02-13</Date>
+              <Date>2030-08-13</Date>
+              <Date>2031-02-13</Date>
+              <Date>2031-08-13</Date>
+              <Date>2032-02-13</Date>
+              <Date>2032-08-13</Date>
+              <Date>2033-02-13</Date>
+              <Date>2033-08-13</Date>
+              <Date>2034-02-13</Date>
+              <Date>2034-08-13</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.10875</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

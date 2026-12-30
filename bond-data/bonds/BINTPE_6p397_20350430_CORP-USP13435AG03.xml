@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP13435AG03">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Banco Internacional del Peru S.A.A. (Interbank) 6.397% Subordinated Fixed-to-Reset Notes due 2035-04-30 (BINTPE 6.397 04/30/35; Reg S; 144A: US05968DAG51; FIGI BBG01S0P2VN5) -->
+      <!-- Note: Bullet; NY law; short 1st coupon 2025-04-30 then Apr 30 & Oct 30; 1st call 2030-04-30 at 100; [FIXED-TO-RESET: resets 2030-04-30 to 5Y UST+206.7bps; modeled at initial fixed rate to maturity] -->
+      <IssuerId>BINTPE</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-01-30</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2025-01-30</Date>
+              <Date>2025-04-30</Date>
+              <Date>2025-10-30</Date>
+              <Date>2026-04-30</Date>
+              <Date>2026-10-30</Date>
+              <Date>2027-04-30</Date>
+              <Date>2027-10-30</Date>
+              <Date>2028-04-30</Date>
+              <Date>2028-10-30</Date>
+              <Date>2029-04-30</Date>
+              <Date>2029-10-30</Date>
+              <Date>2030-04-30</Date>
+              <Date>2030-10-30</Date>
+              <Date>2031-04-30</Date>
+              <Date>2031-10-30</Date>
+              <Date>2032-04-30</Date>
+              <Date>2032-10-30</Date>
+              <Date>2033-04-30</Date>
+              <Date>2033-10-30</Date>
+              <Date>2034-04-30</Date>
+              <Date>2034-10-30</Date>
+              <Date>2035-04-30</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.06397</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

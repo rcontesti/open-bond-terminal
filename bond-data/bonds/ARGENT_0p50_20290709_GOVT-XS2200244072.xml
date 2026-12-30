@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2200244072">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Argentina 0.500% EUR Amortizing Global Bond due 2029-07-09 (GE29 / ARGENT 0.50 07/09/29 EUR) -->
+      <!-- Structure: NY law; EUR; 30/360; flat 0.50% coupon; long 1st coupon 2021-07-09; 10 equal 10% amortizations 2025-01-09 to 2029-07-09 -->
+      <IssuerId>ARGENT</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2020-09-04</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>EUR</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- 10 equal 10% semi-annual installments from 2025-01-09 to 2029-07-09 -->
+        <Notionals>
+          <Notional>100.00000000</Notional>
+          <Notional startDate="2025-01-09">90.00000000</Notional>
+          <Notional startDate="2025-07-09">80.00000000</Notional>
+          <Notional startDate="2026-01-09">70.00000000</Notional>
+          <Notional startDate="2026-07-09">60.00000000</Notional>
+          <Notional startDate="2027-01-09">50.00000000</Notional>
+          <Notional startDate="2027-07-09">40.00000000</Notional>
+          <Notional startDate="2028-01-09">30.00000000</Notional>
+          <Notional startDate="2028-07-09">20.00000000</Notional>
+          <Notional startDate="2029-01-09">10.00000000</Notional>
+        </Notionals>
+        <!-- Issue 2020-09-04, long 1st coupon 2021-07-09, then semi-annual Jan 9 & Jul 9 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2020-09-04</Date>
+              <Date>2021-07-09</Date>
+              <Date>2022-01-09</Date>
+              <Date>2022-07-09</Date>
+              <Date>2023-01-09</Date>
+              <Date>2023-07-09</Date>
+              <Date>2024-01-09</Date>
+              <Date>2024-07-09</Date>
+              <Date>2025-01-09</Date>
+              <Date>2025-07-09</Date>
+              <Date>2026-01-09</Date>
+              <Date>2026-07-09</Date>
+              <Date>2027-01-09</Date>
+              <Date>2027-07-09</Date>
+              <Date>2028-01-09</Date>
+              <Date>2028-07-09</Date>
+              <Date>2029-01-09</Date>
+              <Date>2029-07-09</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0050</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

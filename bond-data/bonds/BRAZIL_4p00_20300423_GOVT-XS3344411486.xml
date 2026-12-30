@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS3344411486">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Federative Republic of Brazil 4.000% EUR Global Bonds due 2030-04-23 (BRAZIL 4 04/23/30 EUR; Common Code 334441148; FIGI BBG021M5S9M5) -->
+      <!-- Note: Bullet; EUR; Actual/Actual (ICMA); annual Apr 23 (1st coupon 2027-04-23); make-whole optional call at benchmark + 25 bps (modeled to maturity) -->
+      <IssuerId>BRAZIL</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2026-04-23</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>EUR</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>Actual/Actual (ICMA)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2026-04-23</StartDate>
+            <EndDate>2030-04-23</EndDate>
+            <Tenor>1Y</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0400</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP1400MAC21">
+    <Type>CallableBond</Type>
+    <CallableBondReferenceData>
+      <BondData>
+      <!-- Banco Mercantil del Norte S.A. (Banorte) 8.375% PerpNC10 AT1 Subordinated Notes (BANORT 8.375 PERP, Reg S) -->
+      <!-- Structure: PerpNC10 AT1; first par call 2030-10-14; static Yield-to-First-Call & Perpetuity view. -->
+      <!-- RESET-CMT: index=USD-CMT-10Y first_reset=2030-10-14 spread_bps=776.0 tenor=10Y -->
+      <IssuerId>BANORT</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2020-07-14</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2020-07-14</StartDate>
+            <Tenor>3M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Forward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.083750</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+      </BondData>
+      <CallData>
+        <ScheduleData>
+          <Dates>
+            <Dates>
+              <Date>2030-10-14</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <Styles>
+          <Style>Bermudan</Style>
+        </Styles>
+        <Prices>
+          <Price>1.00000</Price>
+        </Prices>
+        <PriceTypes>
+          <PriceType>Clean</PriceType>
+        </PriceTypes>
+        <IncludeAccruals>
+          <IncludeAccrual>true</IncludeAccrual>
+        </IncludeAccruals>
+      </CallData>
+    </CallableBondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

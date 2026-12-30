@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2818827169">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Trident Energy Finance PLC 12.500% Senior Notes due 2029-11-30 (TRIEGY 12.5 11/30/29; Reg S; 144A: US89616MAB63; Common Code 281882716) -->
+      <!-- Structure: Bullet; NY-law high-yield Eurobond; semi-annual May 30 & Nov 30 (long 1st coupon 2024-05-20 to 2024-11-30); callable from 106.25 (modeled to maturity) -->
+      <IssuerId>TRIEGY</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2024-05-20</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2024-05-20, long 1st coupon 2024-11-30, then semi-annual May 30 & Nov 30 through 2029-11-30 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2024-05-20</Date>
+              <Date>2024-11-30</Date>
+              <Date>2025-05-30</Date>
+              <Date>2025-11-30</Date>
+              <Date>2026-05-30</Date>
+              <Date>2026-11-30</Date>
+              <Date>2027-05-30</Date>
+              <Date>2027-11-30</Date>
+              <Date>2028-05-30</Date>
+              <Date>2028-11-30</Date>
+              <Date>2029-05-30</Date>
+              <Date>2029-11-30</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.1250</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

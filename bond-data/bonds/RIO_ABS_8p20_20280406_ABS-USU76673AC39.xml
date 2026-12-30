@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USU76673AC39">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Rio Oil Finance Trust 8.200% Series 2018-1 Royalty Future-Flow ABS due 2028-04-06 -->
+      <!-- PASS-THROUGH: kind=ABS wac=0.0820 delay_days=0 default_cpr=0.0 pool_factor=0.3850 -->
+      <IssuerId>RIO_OIL</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2018-04-18</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Following</PaymentConvention>
+        <DayCounter>30/360</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2018-04-18</StartDate>
+            <EndDate>2028-04-06</EndDate>
+            <Tenor>3M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.082000</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>ABS</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

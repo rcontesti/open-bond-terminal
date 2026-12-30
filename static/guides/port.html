@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="navy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PORT Reference &amp; Methodology Guide — Fixed Income Terminal</title>
+  <link rel="stylesheet" href="/static/guides/guide.css" />
+</head>
+<body>
+  <header class="g-topbar">
+    <div class="g-topbar-left">
+      <a class="g-brand" href="/">FI TERMINAL</a>
+      <span class="g-crumb-sep">/</span>
+      <a class="g-crumb" href="/guides">GUIDES</a>
+      <span class="g-crumb-sep">/</span>
+      <span class="g-crumb active">PORT — RISK, LADDER &amp; TRADE LEDGER (FIFO P&amp;L)</span>
+    </div>
+    <div class="g-topbar-right">
+      <div class="g-theme-group" role="group" aria-label="Theme">
+        <button class="g-theme-btn" data-set-theme="navy">NAVY</button>
+        <button class="g-theme-btn" data-set-theme="oled">OLED</button>
+        <button class="g-theme-btn" data-set-theme="light">LIGHT</button>
+      </div>
+      <button class="g-btn" id="printGuideBtn" title="Print or Save as PDF">PRINT / PDF</button>
+      <a class="g-btn accent" href="/">← TERMINAL</a>
+    </div>
+  </header>
+
+  <div class="g-layout">
+    <!-- Sticky Left Table of Contents -->
+    <aside class="g-sidebar" aria-label="Table of contents">
+      <div class="g-toc-title">PORT Handbook · Contents</div>
+      <ul class="g-toc-list" id="tocList">
+        <li><a href="#sec-overview"><span class="g-toc-num">01</span>Overview &amp; Security Isolation</a></li>
+        <li><a href="#sec-risk"><span class="g-toc-num">02</span>Mode 1: Risk &amp; Cashflow Ladder</a></li>
+        <li><a href="#sec-ibkr"><span class="g-toc-num">03</span>IBKR Flex Parsing &amp; TradeCancel</a></li>
+        <li><a href="#sec-schedules"><span class="g-toc-num">04</span>Inferred Coupons &amp; Maturities</a></li>
+        <li><a href="#sec-fifo"><span class="g-toc-num">05</span>FIFO Lots, Amortizers &amp; P&amp;L</a></li>
+        <li><a href="#sec-roaic"><span class="g-toc-num">06</span>Annualized Return (RoAIC) &amp; XIRR</a></li>
+        <li><a href="#sec-pme"><span class="g-toc-num">07</span>Risk-Free Excess Return (PME)</a></li>
+        <li><a href="#sec-evolution"><span class="g-toc-num">08</span>Evolution Chart, Filters &amp; Views</a></li>
+        <li><a href="#sec-reference"><span class="g-toc-num">09</span>Complete Column &amp; KPI Glossary</a></li>
+        <li><a href="#sec-api"><span class="g-toc-num">10</span>REST API &amp; Desk Workflows</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Technical Handbook Content -->
+    <main class="g-main">
+      <section class="g-hero">
+        <div class="g-badges">
+          <span class="g-pill amber">PORT · SHORTCUT O</span>
+          <span class="g-pill cyan">GIPS / MODIFIED DIETZ / PME</span>
+          <span class="g-pill green">EPHEMERAL TRADE SESSION</span>
+          <span class="g-pill purple">QUANTLIB / ORE SCHEDULE ENGINE</span>
+        </div>
+        <h1>PORT — Portfolio Risk, Cashflow Ladder &amp; Fixed-Income Trade Ledger</h1>
+        <p class="g-hero-lead">
+          Complete mathematical specification, IBKR Flex accounting rules, worked numerical examples, and field reference
+          for both modes of <strong>PORT</strong>: live fixed-income portfolio risk monitoring and multi-account Bond &amp; T-Bill
+          FIFO P&amp;L with additive annualized returns and currency-matched risk-free alpha.
+        </p>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 01. OVERVIEW & SECURITY -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-overview">
+        <div class="g-sec-kicker">Chapter 01 · Architecture &amp; Privacy</div>
+        <h2>Overview &amp; Zero-Leak Security Architecture</h2>
+        <p>
+          <strong>PORT</strong> (opened via the top toolbar or keyboard shortcut <code>O</code>) combines two tightly integrated fixed-income
+          workstations inside a single expandable window (use <code>⛶ WIDE</code> / <code>🗗 COMPACT</code> in the header to toggle widescreen):
+        </p>
+
+        <div class="g-grid-2">
+          <div class="g-mini-card">
+            <h4>Mode 1 — Risk &amp; Cashflow Ladder</h4>
+            <p>
+              Turns any watchlist tab into a live institutional portfolio monitor: FX-converted Market Value, exact
+              <code>$DV01</code> / <code>$CS01</code>, MV-weighted Duration, WAL &amp; Key-Rate Durations (<code>0.5Y–30Y</code>),
+              DV01-weighted YTM &amp; G/Z-Spreads, issuer/currency allocations, and 24-month / full annual stacked coupon &amp; principal ladders.
+            </p>
+          </div>
+          <div class="g-mini-card">
+            <h4>Mode 2 — Trade Ledger &amp; FIFO P&amp;L</h4>
+            <p>
+              Accepts one or more <strong>IBKR Flex Query XML</strong> (<code>&lt;Trades&gt;</code>, <code>&lt;CorporateActions&gt;</code>,
+              and/or <code>&lt;CashTransactions&gt;</code> — combined or separate) or <strong>CSV/TSV</strong> files, filters strictly to
+              <code>BOND</code> &amp; <code>BILL</code>, applies real tenders/calls/maturities and actual cash coupons/amortizations/taxes
+              (falling back to ORE XML / QuantLib schedules outside broker windows), and computes exact FIFO lot P&amp;L, additive RoAIC
+              annualized returns, <code>XIRR</code>, currency-matched PME risk-free alpha, and daily Evolution charts — with 1-click push of
+              open positions into Mode 1.
+            </p>
+          </div>
+        </div>
+
+        <div class="callout ok">
+          <div class="callout-title">Strict Data Isolation &amp; Ephemeral Trade Session Guarantee</div>
+          <ul style="margin-bottom:0;">
+            <li><strong>Zero IBKR Account Access:</strong> The backend connects to TWS strictly on loopback (<code>127.0.0.1</code>) with <code>readonly=True</code> and <code>StartupFetchNONE</code>. It never queries IBKR balances, positions, account IDs, or executions.</li>
+            <li><strong>Trade Files Are Strictly Ephemeral (Zero Storage):</strong> Files uploaded into Mode 2 (Trade Ledger) live <strong>exclusively in browser RAM</strong> for the active tab session. They are <strong>never</strong> written to <code>localStorage</code>, <code>sessionStorage</code>, SQLite, or server disk, and are wiped automatically on reload or tab close (<code>pagehide</code> / <code>beforeunload</code>).</li>
+            <li><strong>Mode 1 Watchlist Face Amounts:</strong> Manual face amounts and average costs entered in Mode 1 stay strictly client-side in your browser's <code>localStorage</code> (with manual JSON export/import) and are sent statelessly to <code>POST /v1/portfolio/analyze</code> only when you compute risk.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 02. MODE 1 — RISK & CASHFLOW LADDER -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-risk">
+        <div class="g-sec-kicker">Chapter 02 · Mode 1 Mathematical Specification</div>
+        <h2>Portfolio Risk &amp; Cashflow Ladder</h2>
+        <p>
+          Fixed-income risk aggregation is notoriously sensitive to <strong>amortizing bonds</strong> (where remaining principal
+          <code>Factor &lt; 1.0000</code>) and <strong>duration dispersion</strong> (a 30Y bond has ~15× the dollar interest-rate impact of a 2Y bond
+          of equal market value). Every identity below is evaluated in <strong>Original-Face cash units</strong> and converted to your selected
+          reporting currency (<code>USD</code> or <code>EUR</code>) using live central-bank FX fixings from <code>FixingStore</code>.
+        </p>
+
+        <h3>2.1 Market Value, Unrealized Clean P&amp;L &amp; Exact Dollar Risk</h3>
+        <p>For each holding <em>i</em> with Original Face <span class="eq-var">F<sub>i</sub></span>, remaining principal factor <span class="eq-var">f<sub>i</sub></span>, Clean Price (per 100 Current Face) <span class="eq-var">P<sub>clean,i</sub></span>, Dirty Price (per 100 Original Face) <span class="eq-var">P<sub>dirty,orig,i</sub> = (P<sub>clean,i</sub> + Accr<sub>curr,i</sub>) · f<sub>i</sub></span>, and FX rate <span class="eq-var">FX<sub>i</sub></span> to base currency:</p>
+
+        <div class="eq-card">
+          <div class="eq-title">Position Market Value &amp; Weights (Amortizer-Safe)</div>
+          <div class="eq-line">
+            <span class="eq-sym">MV<sub>i</sub></span>
+            <span class="eq-op">=</span>
+            <span class="eq-var">F<sub>i</sub></span>
+            <span class="eq-op">·</span>
+            <span class="frac"><span><span class="eq-var">P</span><sub>dirty,orig,i</sub></span><span>100</span></span>
+            <span class="eq-op">·</span>
+            <span class="eq-var">FX<sub>i</sub></span>
+            <span class="eq-op" style="margin:0 12px;">|</span>
+            <span class="eq-sym">w<sub>i</sub><sup>MV</sup></span>
+            <span class="eq-op">=</span>
+            <span class="frac"><span>MV<sub>i</sub></span><span><span class="sum-op"><span class="big">∑</span></span><sub>j</sub> MV<sub>j</sub></span></span>
+          </div>
+          <span class="eq-num">(1)</span>
+        </div>
+
+        <div class="eq-card">
+          <div class="eq-title">Position Unrealized Clean P&amp;L (When Avg Cost Is Entered)</div>
+          <div class="eq-line">
+            <span class="eq-sym">Clean P&amp;L<sub>i</sub></span>
+            <span class="eq-op">=</span>
+            <span class="eq-var">F<sub>i</sub></span>
+            <span class="eq-op">·</span>
+            <span class="eq-var">f<sub>i</sub></span>
+            <span class="eq-op">·</span>
+            <span class="frac"><span><span class="eq-var">P</span><sub>clean,i</sub> − <span class="eq-var">P</span><sub>cost,i</sub></span><span>100</span></span>
+            <span class="eq-op">·</span>
+            <span class="eq-var">FX<sub>i</sub></span>
+          </div>
+          <div class="eq-note">Multiplying by remaining factor <em>f<sub>i</sub></em> ensures amortizing bonds do not overstate unrealized P&amp;L on principal already repaid.</div>
+          <span class="eq-num">(2)</span>
+        </div>
+
+        <div class="eq-card amber">
+          <div class="eq-title">Exact Dollar Risk ($DV01 &amp; $CS01) &amp; MV-Weighted Duration / KRDs</div>
+          <div class="eq-line">
+            <span class="eq-sym amber">$DV01<sub>i</sub></span>
+            <span class="eq-op">=</span>
+            <span class="eq-var">MV<sub>i</sub></span>
+            <span class="eq-op">·</span>
+            <span class="eq-var">RateDur<sub>i</sub></span>
+            <span class="eq-op">·</span>
+            <span>10<sup>−4</sup></span>
+            <span class="eq-op" style="margin:0 10px;">|</span>
+            <span class="eq-sym">$CS01<sub>i</sub></span>
+            <span class="eq-op">=</span>
+            <span class="eq-var">MV<sub>i</sub></span>
+            <span class="eq-op">·</span>
+            <span class="eq-var">SpreadDur<sub>i</sub></span>
+            <span class="eq-op">·</span>
+            <span>10<sup>−4</sup></span>
+          </div>
+          <div class="eq-line">
+            <span class="eq-sym">ModDur<sub>port</sub></span>
+            <span class="eq-op">=</span>
+            <span class="sum-op"><span class="big">∑</span></span><sub>i</sub>
+            <span class="eq-var">w<sub>i</sub><sup>MV</sup></span>
+            <span class="eq-op">·</span>
+            <span class="eq-var">ModDur<sub>i</sub></span>
+            <span class="eq-op" style="margin:0 10px;">|</span>
+            <span class="eq-sym">KRD<sub>k,port</sub></span>
+            <span class="eq-op">=</span>
+            <span class="sum-op"><span class="big">∑</span></span><sub>i</sub>
+            <span class="eq-var">w<sub>i</sub><sup>MV</sup></span>
+            <span class="eq-op">·</span>
+            <span class="eq-var">KRD<sub>k,i</sub></span>
+          </div>
+          <div class="eq-note">
+            <strong>Exact Portfolio Risk Identity:</strong> On fixed-rate portfolios,
+            <code>MV<sub>total</sub> × ModDur<sub>port</sub> × 10<sup>−4</sup> ≡ $DV01<sub>port</sub></code> holds to machine precision.
+            On FRNs, <code>RateDur</code> stays tiny (~time to next reset) while <code>SpreadDur</code> captures full credit duration in <code>$CS01</code>.
+          </div>
+          <span class="eq-num">(3)</span>
+        </div>
+
+        <h3>2.2 Why Portfolio YTM &amp; Credit Spreads Are DV01-Weighted</h3>
+        <div class="eq-card green">
+          <div class="eq-title">Institutional DV01-Weighted Portfolio Yield &amp; Spread</div>
+          <div class="eq-line">
+            <span class="eq-sym green">w<sub>i</sub><sup>DV01</sup></span>
+            <span class="eq-op">=</span>
+            <span class="frac"><span>$DV01<sub>i</sub></span><span><span class="sum-op"><span class="big">∑</span></span><sub>j</sub> $DV01<sub>j</sub></span></span>
+            <span class="eq-op" style="margin:0 10px;">⇒</span>
+            <span class="eq-sym green">YTM<sub>port</sub></span>
+            <span class="eq-op">=</span>
+            <span class="sum-op"><span class="big">∑</span></span><sub>i</sub>
+            <span class="eq-var">w<sub>i</sub><sup>DV01</sup></span>
+            <span class="eq-op">·</span>
+            <span class="eq-var">YTM<sub>i</sub></span>
+          </div>
+          <div class="eq-note">Applied identically to <code>YTM (ICMA)</code>, <code>YTM (Street)</code>, <code>G-Spread</code>, and <code>Z-Spread</code>. MV-weighted YTM is also shown in the KPI subtitle for reference.</div>
+          <span class="eq-num">(4)</span>
+        </div>
+
+        <div class="example-box">
+          <div class="example-head">
+            <span class="example-title">Worked Example — Why MV-Weighting Misleads on a Barbell Portfolio</span>
+            <span class="g-pill cyan">2Y vs. 15Y Barbell</span>
+          </div>
+          <p style="margin-bottom:8px;">
+            Suppose you hold <strong>$100,000 MV</strong> of a 2Y bond yielding <code>5.00%</code> (<code>ModDur = 1.90</code>, <code>$DV01 = $19</code>)
+            and <strong>$100,000 MV</strong> of a 15Y bond yielding <code>9.00%</code> (<code>ModDur = 9.50</code>, <code>$DV01 = $95</code>):
+          </p>
+          <ul style="margin-bottom:0;">
+            <li><strong>Naive MV-Weighted YTM:</strong> <code>50% × 5.00% + 50% × 9.00% = 7.00%</code> — pretends both bonds have equal impact on portfolio value.</li>
+            <li><strong>True DV01-Weighted YTM:</strong> Weights are <code>19/114 = 16.7%</code> and <code>95/114 = 83.3%</code> → <code>16.7% × 5.00% + 83.3% × 9.00% = <strong>8.33%</strong></code>. Because 83.3% of your rate sensitivity sits in the 15Y bond, the portfolio's true internal yield closely matches <code>8.33%</code>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 03. IBKR FLEX INGESTION & TRADECANCEL TRIPLETS -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-ibkr">
+        <div class="g-sec-kicker">Chapter 03 · Mode 2 Ingestion &amp; Cleaning</div>
+        <h2>IBKR Flex Query Parsing, Filtering &amp; <code>TradeCancel</code> Triplets</h2>
+        <p>
+          Mode 2 (<code>TRADE LEDGER &amp; FIFO P&amp;L</code>) accepts raw <strong>IBKR Flex Query Activity / Trade</strong> exports in
+          either <strong>XML</strong> (<code>&lt;FlexQueryResponse&gt;</code>) or <strong>CSV / TSV</strong> format — including multiple files
+          dropped together (e.g., 2025 + 2026) and multi-account statements containing stocks, ETFs, options, bonds, and T-Bills mixed together.
+        </p>
+
+        <h3>3.1 Why Raw IBKR Exports Double-Count Trades (and How We Prevent It)</h3>
+        <p>
+          Inside <code>&lt;Trades&gt;</code>, IBKR emits four distinct XML element types — and when exported to CSV, flattens all four
+          into the same table with a blank <code>TransactionType</code> on summary rows:
+        </p>
+        <div class="g-table-wrap">
+          <table class="g-table">
+            <thead>
+              <tr>
+                <th>IBKR XML Element</th>
+                <th>CSV <code>TransactionType</code></th>
+                <th>Meaning</th>
+                <th>PORT Parser Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>&lt;AssetSummary&gt;</code></td>
+                <td><em>(blank)</em></td>
+                <td>Account-level subtotal per asset class</td>
+                <td><span class="g-pill">SKIPPED</span> (counted in audit bar)</td>
+              </tr>
+              <tr>
+                <td><code>&lt;SymbolSummary&gt;</code></td>
+                <td><em>(blank)</em></td>
+                <td>Symbol-level buy/sell rollup (<code>tradeDate="MULTI"</code>)</td>
+                <td><span class="g-pill">SKIPPED</span> (prevents 2× counting)</td>
+              </tr>
+              <tr>
+                <td><code>&lt;Order&gt;</code></td>
+                <td><em>(blank)</em></td>
+                <td>Order-level aggregation of partial fills</td>
+                <td><span class="g-pill">SKIPPED</span> (prevents 2–3× counting)</td>
+              </tr>
+              <tr>
+                <td><code>&lt;Trade&gt;</code></td>
+                <td><code>ExchTrade</code> / <code>BookTrade</code> / <code>TradeCancel</code></td>
+                <td>Actual execution fills &amp; cancel/rebook corrections</td>
+                <td><span class="g-pill green">KEPT</span> when <code>AssetClass ∈ {BOND, BILL}</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>3.2 Exact XML ↔ CSV Field Mapping &amp; IBKR Cash Sign Conventions</h3>
+        <div class="callout warn">
+          <div class="callout-title">Critical IBKR Accounting Quirk: <code>NetCash</code> Excludes <code>AccruedInterest</code></div>
+          <p style="margin-bottom:0;">
+            In IBKR Flex Trade rows, <code>NetCash = Proceeds + IBCommission + Taxes</code> does <strong>NOT</strong> include
+            <code>AccruedInterest</code>, which is reported in its own signed column (<code>accruedInt</code> in XML):
+            <strong>negative on buys</strong> (accrued paid to seller), <strong>positive on sells</strong> (accrued received from buyer),
+            and <code>0</code> on T-Bills. Actual dirty settlement cash is therefore:
+            <code>Dirty Cash = Proceeds + AccruedInterest + IBCommission + Taxes</code>.
+          </p>
+        </div>
+
+        <h3>3.3 Lossless IBKR <code>TradeCancel</code> + Rebook Triplet Consolidation</h3>
+        <p>
+          On U.S. T-Bills and bonds, IBKR frequently adjusts sub-cent rounding by emitting a <strong>3-row triplet</strong> sharing the exact
+          same <code>(accountId, isin, dateTime)</code>. Crucially, IBKR leaves the brokerage <strong>commission on the original cancelled fill</strong>
+          and writes <code>ibCommission="0"</code> on both the cancel and the rebooked execution:
+        </p>
+
+        <div class="example-box">
+          <div class="example-head">
+            <span class="example-title">Real IBKR Pattern — T-Bill Cancel + Sub-Cent Rebook Triplet</span>
+            <span class="g-pill amber">Exact to 12 Decimals</span>
+          </div>
+          <div class="g-table-wrap" style="margin:8px 0;">
+            <table class="g-table">
+              <thead>
+                <tr>
+                  <th>Row</th>
+                  <th><code>transactionType</code></th>
+                  <th><code>notes</code></th>
+                  <th class="num">Quantity</th>
+                  <th class="num">Proceeds</th>
+                  <th class="num">IBCommission</th>
+                  <th class="num">NetCash</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1 (Original)</td>
+                  <td><code>ExchTrade</code></td>
+                  <td></td>
+                  <td class="num">+10,000</td>
+                  <td class="num">-9,915.710000000</td>
+                  <td class="num neg">-0.20</td>
+                  <td class="num">-9,915.910000000</td>
+                </tr>
+                <tr>
+                  <td>2 (Cancel)</td>
+                  <td><code>TradeCancel</code></td>
+                  <td><code>Ca</code></td>
+                  <td class="num">-10,000</td>
+                  <td class="num">+9,915.710000000</td>
+                  <td class="num">0.00</td>
+                  <td class="num">+9,915.710000000</td>
+                </tr>
+                <tr>
+                  <td>3 (Rebook)</td>
+                  <td><code>ExchTrade</code></td>
+                  <td></td>
+                  <td class="num">+10,000</td>
+                  <td class="num">-9,915.710144718</td>
+                  <td class="num">0.00</td>
+                  <td class="num">-9,915.710144718</td>
+                </tr>
+                <tr style="border-top:2px solid var(--border-strong);">
+                  <td><strong>Net Sum</strong></td>
+                  <td><span class="g-pill cyan">REBOOKED</span></td>
+                  <td>Consolidated</td>
+                  <td class="num pos">+10,000</td>
+                  <td class="num"><strong>-9,915.710144718</strong></td>
+                  <td class="num neg"><strong>-0.20</strong></td>
+                  <td class="num"><strong>-9,915.910144718</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin:0; font-size:12.5px; color:var(--text-secondary);">
+            Keeping only <code>ExchTrade</code> would double-count <code>+20,000</code>; deleting rows 1 &amp; 2 would silently drop the
+            <code>-$0.20</code> commission. Summing any same-timestamp group containing a <code>TradeCancel</code> reproduces IBKR's
+            <code>&lt;Order&gt;</code> totals to 12 decimals — while a true 2-row bust sums to <code>Quantity = 0</code> and disappears cleanly.
+            When multiple overlapping files are uploaded (e.g., Q1 + Full Year), rows are merged via a <strong>Counter union</strong>
+            (max multiplicity per unique execution key), eliminating cross-file duplicates while preserving legitimate same-second partial fills.
+          </p>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 04. CORPORATE ACTIONS, CASH TRANSACTIONS & INFERRED SCHEDULES -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-schedules">
+        <div class="g-sec-kicker">Chapter 04 · Broker Actuals vs. Terminal Inference</div>
+        <h2>Corporate Actions, Cash Transactions &amp; Inferred Schedules</h2>
+        <p>
+          You can upload <strong>Trades only</strong>, <strong>Trades + CorporateActions</strong>, <strong>Trades + CashTransactions</strong>,
+          or <strong>all three</strong> (inside one Activity Flex Query XML or as separate files dropped together). Whenever broker actuals are
+          present for an account's <code>&lt;FlexStatement fromDate="..." toDate="..."&gt;</code> window, they automatically override
+          contractual assumptions — while Trades-only uploads remain 100% seamless using our 4-tier hierarchy:
+        </p>
+
+        <div class="g-grid-2" style="margin-bottom:12px;">
+          <div class="g-mini-card">
+            <div style="margin-bottom:6px;"><span class="g-pill green">IBKR CA</span> <span class="g-pill cyan">TENDER / CALL / TM / BM</span></div>
+            <h4><code>&lt;CorporateActions&gt;</code> — Tenders, Early Calls &amp; Default Guard</h4>
+            <p>
+              • <strong>2-Step Cash Tenders (<code>TO → contra ISIN → BM</code>):</strong> Pairs <code>-Q</code> / <code>+Q</code> rows by
+              <code>(accountId, actionID)</code> in either order and re-homes the <code>BM</code> payout (e.g. <code>101.00</code>,
+              <code>101.75</code>) back onto the original ISIN — zero orphan contra ISINs.<br/>
+              • <strong>Early Calls (<code>BM</code>) &amp; T-Bill Maturities (<code>TM</code>):</strong> Close FIFO lots on <code>reportDate</code>
+              at actual <code>proceeds</code> (crediting QuantLib stub accrued when CashTransactions are absent).<br/>
+              • <strong>Default Guard:</strong> Unpaid maturities inside an account's CA window do <em>not</em> auto-redeem at par 100 — flagged as
+              <code>PAST_MATURITY</code>.
+            </p>
+          </div>
+          <div class="g-mini-card">
+            <div style="margin-bottom:6px;"><span class="g-pill green">IBKR CASH</span> <span class="g-pill amber">ZERO DOUBLE-COUNT</span></div>
+            <h4><code>&lt;CashTransactions&gt;</code> — Actual Coupons, Amorts &amp; Taxes</h4>
+            <p>
+              • <strong>Actual Coupons &amp; Split Legs:</strong> Sums same-day <code>Bond Interest Received</code> legs and re-homes contra
+              <code>- TENDER</code> interest payouts onto the original bond ISIN (suppressing inferred stub accrued).<br/>
+              • <strong>Partial Principal Payments:</strong> Detects IBKR's <code>type="Dividends"</code> +
+              <code>dividendType="Partial Principal Payment"</code> on amortizing bonds and updates <code>principalAdjustFactor</code>.<br/>
+              • <strong>Zero Double-Count &amp; Missed Coupons:</strong> Skips trade-linked <code>PURCHASE ACCRUED INT</code> rows
+              (<code>tradeID != ""</code>) and suppresses ORE-inferred coupons inside the Cash window so defaulted coupons equal <code>$0.00</code>.
+            </p>
+          </div>
+        </div>
+
+        <div class="g-grid-3">
+          <div class="g-mini-card">
+            <div style="margin-bottom:6px;"><span class="g-pill green">ORE</span></div>
+            <h4>Tier 1 — Exact QuantLib Schedule</h4>
+            <p>
+              For every ISIN in <code>bond-data/bonds/</code> or <code>data/treasuries/</code>: extracts exact contractual coupons,
+              amortization steps, PIK netting, FRN historical fixings, holiday calendars, and QuantLib <code>accrued_orig</code>.
+            </p>
+          </div>
+          <div class="g-mini-card">
+            <div style="margin-bottom:6px;"><span class="g-pill cyan">TBILL</span></div>
+            <h4>Tier 2 — Pruned T-Bill Maturity</h4>
+            <p>
+              Zero-coupon T-Bills (<code>AssetClass = BILL</code>) pruned after maturity parse their exact maturity date from IBKR's
+              description (<code>B MM/DD/YY</code>) for 100% exact par-100 redemption with zero coupons.
+            </p>
+          </div>
+          <div class="g-mini-card">
+            <div style="margin-bottom:6px;"><span class="g-pill amber">EST</span></div>
+            <h4>Tier 3 — Description Fallback</h4>
+            <p>
+              Uncataloged corporate bonds infer maturity and coupon (including fractions like <code>6 1/4</code>) as semi-annual
+              <code>30/360</code> so matured bonds never show phantom accrued losses — flagged with a 1-click <code>REQ XML</code> button.
+            </p>
+          </div>
+        </div>
+
+        <h3>4.1 Settlement-Date Entitlement &amp; Event Priority Order</h3>
+        <p>
+          A bondholder who buys settling on <span class="eq-var">t<sub>open,settle</sub></span> pays accrued interest up to that date, and
+          receives a coupon on payment date <span class="eq-var">d</span> <strong>if and only if</strong>
+          <code>t<sub>open,settle</sub> &lt; d ≤ t<sub>close,settle</sub></code> (strictly before payment date on entry; on or after on exit).
+          PORT enforces this with zero edge-case drift via a deterministic 4-priority simulation queue on identical settlement dates:
+        </p>
+
+        <div class="g-diagram" aria-label="Settlement-date event priority timeline">
+          <svg viewBox="0 0 840 124" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="18" width="186" height="84" rx="7" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="1.3"/>
+            <text x="105" y="40" text-anchor="middle" fill="#38bdf8" font-family="SF Mono, Menlo, monospace" font-size="11" font-weight="700">PRIORITY 0</text>
+            <text x="105" y="60" text-anchor="middle" fill="#edf2f8" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">COUPON &amp; AMORT</text>
+            <text x="105" y="79" text-anchor="middle" fill="#8c9bb3" font-family="SF Mono, Menlo, monospace" font-size="9.5">Pays all lots settled &lt; d</text>
+            <text x="105" y="92" text-anchor="middle" fill="#8c9bb3" font-family="SF Mono, Menlo, monospace" font-size="9.5">(Seller on d gets coupon!)</text>
+
+            <path d="M202 60 L224 60" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
+            <rect x="228" y="18" width="186" height="84" rx="7" fill="rgba(34,197,94,0.12)" stroke="#22c55e" stroke-width="1.3"/>
+            <text x="321" y="40" text-anchor="middle" fill="#22c55e" font-family="SF Mono, Menlo, monospace" font-size="11" font-weight="700">PRIORITY 1</text>
+            <text x="321" y="60" text-anchor="middle" fill="#edf2f8" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">BUY (OPEN LOT)</text>
+            <text x="321" y="79" text-anchor="middle" fill="#8c9bb3" font-family="SF Mono, Menlo, monospace" font-size="9.5">Runs AFTER P0 → ex-coupon</text>
+            <text x="321" y="92" text-anchor="middle" fill="#8c9bb3" font-family="SF Mono, Menlo, monospace" font-size="9.5">buyer does NOT get cpn on d</text>
+
+            <path d="M418 60 L440 60" stroke="#64748b" stroke-width="2"/>
+            <rect x="444" y="18" width="186" height="84" rx="7" fill="rgba(255,159,28,0.12)" stroke="#ff9f1c" stroke-width="1.3"/>
+            <text x="537" y="40" text-anchor="middle" fill="#ff9f1c" font-family="SF Mono, Menlo, monospace" font-size="11" font-weight="700">PRIORITY 2</text>
+            <text x="537" y="60" text-anchor="middle" fill="#edf2f8" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">SELL (FIFO CLOSE)</text>
+            <text x="537" y="79" text-anchor="middle" fill="#8c9bb3" font-family="SF Mono, Menlo, monospace" font-size="9.5">Consumes oldest lots first;</text>
+            <text x="537" y="92" text-anchor="middle" fill="#8c9bb3" font-family="SF Mono, Menlo, monospace" font-size="9.5">same-day trades match cleanly</text>
+
+            <path d="M634 60 L656 60" stroke="#64748b" stroke-width="2"/>
+            <rect x="660" y="18" width="168" height="84" rx="7" fill="rgba(167,139,250,0.13)" stroke="#a78bfa" stroke-width="1.3"/>
+            <text x="744" y="40" text-anchor="middle" fill="#a78bfa" font-family="SF Mono, Menlo, monospace" font-size="11" font-weight="700">PRIORITY 3</text>
+            <text x="744" y="60" text-anchor="middle" fill="#edf2f8" font-family="Inter, sans-serif" font-size="12.5" font-weight="700">MATURITY @ 100</text>
+            <text x="744" y="79" text-anchor="middle" fill="#8c9bb3" font-family="SF Mono, Menlo, monospace" font-size="9.5">If mat_date ≤ as_of_date,</text>
+            <text x="744" y="92" text-anchor="middle" fill="#8c9bb3" font-family="SF Mono, Menlo, monospace" font-size="9.5">redeems remaining face @ 100</text>
+          </svg>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 05. FIFO LOT ACCOUNTING & FIXED-INCOME P&L DECOMPOSITION -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-fifo">
+        <div class="g-sec-kicker">Chapter 05 · Fixed-Income Accounting Identities</div>
+        <h2>FIFO Lot Matching, Amortizers &amp; Exact 3-Way P&amp;L Decomposition</h2>
+        <p>
+          FIFO matching always executes strictly <strong>within each <code>(Account, ISIN)</code> queue</strong> (never crossing accounts, preserving
+          exact tax and brokerage lot integrity). When a partial sell crosses multiple buy lots, each consumed slice inherits its exact pro-rata
+          share of buy proceeds, buy accrued interest, buy commissions/taxes, accumulated coupons, and any interim amortization gains.
+        </p>
+
+        <div class="eq-card green">
+          <div class="eq-title">Exact 3-Way Fixed-Income Total Economic P&amp;L Identity (Closed, Matured &amp; Open Lots)</div>
+          <div class="eq-line">
+            <span class="eq-sym amber">P&amp;L<sub>price</sub></span>
+            <span class="eq-op">=</span>
+            <span>Exit / Cur Clean Proceeds</span>
+            <span class="eq-op">+</span>
+            <span>Buy Clean Proceeds<sub>(&lt;0)</sub></span>
+            <span class="eq-op">+</span>
+            <span>Amort Pull-to-Par P&amp;L</span>
+          </div>
+          <div class="eq-line">
+            <span class="eq-sym">P&amp;L<sub>carry</sub></span>
+            <span class="eq-op">=</span>
+            <span>Buy Accrued<sub>(&lt;0)</sub></span>
+            <span class="eq-op">+</span>
+            <span>Inferred Coupons While Held<sub>(≥0)</sub></span>
+            <span class="eq-op">+</span>
+            <span>Sell / Cur Accrued<sub>(≥0)</sub></span>
+          </div>
+          <div class="eq-line">
+            <span class="eq-sym red">P&amp;L<sub>fees</sub></span>
+            <span class="eq-op">=</span>
+            <span>Buy (Comm + Tax)<sub>(≤0)</sub></span>
+            <span class="eq-op">+</span>
+            <span>Sell (Comm + Tax)<sub>(≤0)</sub></span>
+          </div>
+          <div class="eq-line" style="margin-top:10px; padding-top:8px; border-top:1px dashed var(--border-strong);">
+            <span class="eq-sym green">P&amp;L<sub>total</sub></span>
+            <span class="eq-op">≡</span>
+            <span class="eq-sym amber">P&amp;L<sub>price</sub></span>
+            <span class="eq-op">+</span>
+            <span class="eq-sym">P&amp;L<sub>carry</sub></span>
+            <span class="eq-op">+</span>
+            <span class="eq-sym red">P&amp;L<sub>fees</sub></span>
+          </div>
+          <div class="eq-note">
+            <strong>Why Carry Works Across Coupon Dates:</strong> Paying <code>-$316.67</code> accrued on entry, collecting a <code>+$750.00</code>
+            semi-annual coupon mid-hold, and receiving <code>+$550.00</code> accrued on exit yields <code>-$316.67 + $750.00 + $550.00 = +$983.33</code>
+            — which equals the exact contractual interest earned for the exact number of days held!
+          </div>
+          <span class="eq-num">(5)</span>
+        </div>
+
+        <div class="example-box">
+          <div class="example-head">
+            <span class="example-title">Worked Example 1 — Multi-Lot FIFO Split Across a Coupon Date (AGRO 7.5% '32)</span>
+            <span class="g-pill green">ORE XML Exact</span>
+          </div>
+          <ol style="margin-bottom:8px;">
+            <li><strong>2026-04-14 (Lot 1 BUY):</strong> Buy <code>20,000</code> @ <code>99.13</code> → Proceeds <code>-$19,826.00</code>, Accrued <code>-$316.67</code>, Comm <code>-$12.50</code>.</li>
+            <li><strong>2026-07-29 (Inferred ORE Coupon):</strong> Only Lot 1 is open (settled before Jul 29) → Lot 1 receives <code>20,000 × 3.75% = <strong>+$750.00</strong></code>.</li>
+            <li><strong>2026-11-19 (Lot 2 BUY):</strong> Add <code>20,000</code> @ <code>94.10</code> → Proceeds <code>-$18,820.00</code>, Accrued <code>-$462.50</code>, Comm <code>-$12.50</code>. (Does <em>not</em> receive the July coupon.)</li>
+            <li><strong>2026-12-10 (Partial SELL of 25,000 @ 96.00):</strong> Proceeds <code>+$24,000</code>, Accrued <code>+$687.50</code>, Comm <code>-$15.00</code>:
+              <ul>
+                <li><strong>Slice 1 — 20,000 from Lot 1 (100% of L1, 80% of sell):</strong> Price <code>19,200 - 19,826 = -$626.00</code> · Carry <code>-316.67 + 750.00 + 550.00 = +$983.33</code> · Fees <code>-12.50 - 12.00 = -$24.50</code> → <strong>Realized Total = +$332.83</strong>.</li>
+                <li><strong>Slice 2 — 5,000 from Lot 2 (25% of L2, 20% of sell):</strong> Price <code>4,800 - 4,705 = +$95.00</code> · Carry <code>-115.63 + 0.00 + 137.50 = +$21.88</code> · Fees <code>-3.13 - 3.00 = -$6.13</code> → <strong>Realized Total = +$110.75</strong>.</li>
+                <li><strong>Remaining Open Lot 2 (15,000 face):</strong> Marked to market at live/EOD Clean Price + QuantLib <code>accrued_orig</code>!</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+
+        <h3>5.1 Amortizing Bond Partial Principal Paydowns</h3>
+        <p>
+          When an amortizing bond (e.g., <code>BUEPRO 6.625% 2037</code>, bought at discount <code>65.00</code> with factor <code>0.8894</code>)
+          returns <code>2.90%</code> of original principal at par <code>100.00</code>, the lot immediately realizes pull-to-par gain on that
+          amortized slice and steps down its remaining cost basis and factor cleanly:
+        </p>
+        <div class="eq-card">
+          <div class="eq-title">Amortization Pull-to-Par Realization &amp; Factor Step-Down</div>
+          <div class="eq-line">
+            <span class="eq-var">AmortShare</span>
+            <span class="eq-op">=</span>
+            <span class="frac"><span>Amort% / 100</span><span>Factor<sub>curr</sub></span></span>
+            <span class="eq-op" style="margin:0 10px;">|</span>
+            <span class="eq-sym">Amort P&amp;L</span>
+            <span class="eq-op">=</span>
+            <span>AmortCash</span>
+            <span class="eq-op">+</span>
+            <span>(RemainingBuyProceeds<sub>(&lt;0)</sub> · AmortShare)</span>
+          </div>
+          <div class="eq-note">
+            Example: On <code>100k</code> original face bought @ <code>65.00</code> (cost <code>-$57,811</code>), a <code>2.90%</code> amortization returns
+            <code>+$2,900</code> cash, consumes <code>$1,885</code> of clean cost basis, books <strong><code>+$1,015.00</code> pull-to-par gain</strong>,
+            and reduces <code>Factor</code> from <code>0.8894 → 0.8604</code> — zero double counting when later sold or matured.
+          </div>
+          <span class="eq-num">(6)</span>
+        </div>
+
+        <h3>5.2 Unmatched Prior-Period Sells</h3>
+        <p>
+          If a sell occurs with no open buy lot in the uploaded file(s) (e.g., a T-Bill bought in December of the prior year and sold in January),
+          PORT isolates the unmatched portion into the <strong>Unmatched Prior-Period Sells</strong> warning banner (<code>status = UNMATCHED</code>)
+          instead of fabricating a 100% gain. Drop the prior year's Flex file alongside the current year's file to complete the FIFO chain automatically.
+        </p>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 06. ADDITIVE ANNUALIZED RETURN (RoAIC / DOLLAR-YEARS) & XIRR -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-roaic">
+        <div class="g-sec-kicker">Chapter 06 · CFA / GIPS Performance Measurement</div>
+        <h2>Additive Annualized Return (RoAIC / Dollar-Years) &amp; <code>XIRR</code></h2>
+        <p>
+          Simple holding-period return (<code>Ret % = Total P&amp;L / Capital Deployed</code>) has two well-known institutional limitations:
+        </p>
+        <ol>
+          <li><strong>Horizon blindness:</strong> Earning <code>+10%</code> in <code>10</code> days is completely different from earning <code>+10%</code> in <code>10</code> years.</li>
+          <li><strong>Sequential T-Bill roll distortion:</strong> Rolling the <em>same</em> <code>$100,000</code> across four consecutive 91-day T-Bills sums buy costs to <code>$400,000</code>, making naive <code>P&amp;L / Sum(Buys)</code> report <code>1.14%</code> instead of the true <code>4.55% p.a.</code>!</li>
+        </ol>
+        <p>
+          Meanwhile, naive geometric annualization <code>(1 + R)<sup>365/d</sup> − 1</code> explodes on short holds (<code>1.10<sup>36.5</sup> − 1 = +3,144%</code>)
+          and <strong>cannot be averaged or summed across securities</strong>. Following <strong>CFA Institute / GIPS® Modified Dietz</strong>
+          capital-time methodology, PORT uses <strong>Effective Dollar-Years</strong> (<span class="eq-var">Y</span>) to produce an annualized return
+          that is <strong>exact, never explodes, handles rolled T-Bills automatically, and is 100% additive across securities and accounts</strong>:
+        </p>
+
+        <div class="eq-card amber">
+          <div class="eq-title">Effective Dollar-Years (Capital-Time Employed) per FIFO Lot</div>
+          <div class="eq-line">
+            <span class="eq-sym amber">Y<sub>i</sub></span>
+            <span class="eq-op">=</span>
+            <span>max</span><span class="eq-op">(</span>
+            <span class="eq-var">C<sub>i</sub></span>
+            <span class="eq-op">·</span>
+            <span class="frac"><span><span class="eq-var">d</span><sub>eff,i</sub></span><span>365</span></span>
+            <span class="eq-op">−</span>
+            <span class="sum-op"><span class="big">∑</span></span><sub>m</sub>
+            <span class="eq-var">CF<sub>i,m</sub></span>
+            <span class="eq-op">·</span>
+            <span class="frac"><span><span class="eq-var">t</span><sub>end,i</sub> − <span class="eq-var">t</span><sub>i,m</sub></span><span>365</span></span>
+            <span class="eq-op">,</span>
+            <span>0.15 · <span class="eq-var">C<sub>i</sub></span> ·</span>
+            <span class="frac"><span><span class="eq-var">d</span><sub>eff,i</sub></span><span>365</span></span>
+            <span class="eq-op">)</span>
+          </div>
+          <div class="eq-note">
+            Where <span class="eq-var">C<sub>i</sub> = |Buy Proceeds + Buy Accrued + Buy Fees|</span> is dirty capital deployed,
+            <span class="eq-var">d<sub>eff,i</sub> = max(1, (t<sub>end,i</sub> − t<sub>open,i</sub>).days)</span>, and <span class="eq-var">CF<sub>i,m</sub></span>
+            are interim coupons and principal amortizations returned on date <span class="eq-var">t<sub>i,m</sub></span> (no longer tied up after receipt).
+          </div>
+          <span class="eq-num">(7)</span>
+        </div>
+
+        <div class="eq-card green">
+          <div class="eq-title">100% Additive Annualized Return (RoAIC) &amp; Security Contribution</div>
+          <div class="eq-line">
+            <span class="eq-sym green">Ann%<sub>S</sub></span>
+            <span class="eq-op">=</span>
+            <span class="frac"><span><span class="sum-op"><span class="big">∑</span></span><sub>i ∈ S</sub> P&amp;L<sub>i</sub></span><span><span class="sum-op"><span class="big">∑</span></span><sub>i ∈ S</sub> Y<sub>i</sub></span></span>
+            <span class="eq-op">≡</span>
+            <span class="sum-op"><span class="big">∑</span></span><sub>k ∈ S</sub>
+            <span class="frac"><span>Y<sub>k</sub></span><span>Y<sub>S</sub></span></span>
+            <span class="eq-op">·</span>
+            <span class="eq-sym">Ann%<sub>k</sub></span>
+          </div>
+          <div class="eq-line">
+            <span class="eq-sym">Contrib<sub>k</sub></span>
+            <span class="eq-op">=</span>
+            <span class="frac"><span>P&amp;L<sub>k</sub></span><span>Y<sub>portfolio</sub></span></span>
+            <span class="eq-op" style="margin:0 10px;">⇒</span>
+            <span class="sum-op"><span class="big">∑</span></span><sub>k</sub>
+            <span class="eq-sym">Contrib<sub>k</sub></span>
+            <span class="eq-op">≡</span>
+            <span class="eq-sym green">Ann%<sub>portfolio</sub></span>
+            <span style="font-family:var(--mono); font-size:11.5px; color:var(--text-muted); margin-left:6px;">(Exact zero-residual additivity!)</span>
+          </div>
+          <span class="eq-num">(8)</span>
+        </div>
+
+        <div class="example-box">
+          <div class="example-head">
+            <span class="example-title">Worked Example 2 — Why Dollar-Years Solves Both Short Trades &amp; Rolled T-Bills</span>
+            <span class="g-pill amber">Exact Verification</span>
+          </div>
+          <div class="g-table-wrap" style="margin:8px 0;">
+            <table class="g-table">
+              <thead>
+                <tr>
+                  <th>Scenario</th>
+                  <th class="num">Capital <em>C</em></th>
+                  <th class="num">Days <em>d</em></th>
+                  <th class="num">Dollar-Years <em>Y</em></th>
+                  <th class="num">P&amp;L</th>
+                  <th class="num">Simple Ret %</th>
+                  <th class="num">Ann % (RoAIC)</th>
+                  <th class="num">Contrib to Group</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Trade A (10% in 10d)</td>
+                  <td class="num">$9,000</td>
+                  <td class="num">10</td>
+                  <td class="num">$246.58</td>
+                  <td class="num pos">+$900</td>
+                  <td class="num">+10.00%</td>
+                  <td class="num pos">+365.00%</td>
+                  <td class="num cyn">+1.21%</td>
+                </tr>
+                <tr>
+                  <td>Trade B (10% in 300d)</td>
+                  <td class="num">$90,000</td>
+                  <td class="num">300</td>
+                  <td class="num">$73,972.60</td>
+                  <td class="num pos">+$9,000</td>
+                  <td class="num">+10.00%</td>
+                  <td class="num pos">+12.17%</td>
+                  <td class="num cyn">+12.13%</td>
+                </tr>
+                <tr style="border-top:2px solid var(--border-strong);">
+                  <td><strong>Combined (A + B)</strong></td>
+                  <td class="num">$99,000</td>
+                  <td class="num">—</td>
+                  <td class="num"><strong>$74,219.18</strong></td>
+                  <td class="num pos"><strong>+$9,900</strong></td>
+                  <td class="num">+10.00%</td>
+                  <td class="num pos"><strong>+13.34%</strong></td>
+                  <td class="num cyn"><strong>+13.34% (exact!)</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin:0; font-size:12.5px; color:var(--text-secondary);">
+            Notice how Trade A's huge <code>+365%</code> annualized pace naturally gets weighted by its tiny <code>0.33%</code> share of Dollar-Years,
+            contributing exactly <code>+1.21%</code> while Trade B contributes <code>+12.13%</code> — summing to exactly <code>13.34%</code>!
+            And on <strong>4 sequential 91.25-day T-Bills</strong> rolling <code>$100k</code> each earning <code>+$1,125</code>:
+            <code>Σ Y = 4 × $25,000 = $100,000</code>, <code>Σ P&amp;L = $4,500</code> → <strong><code>Ann % = +4.50% p.a.</code></strong>
+            (instead of naive <code>$4,500 / $400,000 = 1.125%</code>).
+          </p>
+        </div>
+
+        <h3>6.1 Complementary Money-Weighted <code>XIRR %</code></h3>
+        <p>
+          Alongside additive <code>Ann % (RoAIC)</code>, PORT also solves exact dated-cashflow <strong><code>XIRR</code></strong>
+          (internal rate of return on all buy dirty outflows, inferred coupons/amortizations, sell/maturity inflows, and terminal open dirty MV)
+          via Brent root-finding whenever an account or portfolio spans at least <code>30</code> calendar days:
+        </p>
+        <div class="eq-card">
+          <div class="eq-title">Exact Dated-Cashflow Internal Rate of Return (XIRR)</div>
+          <div class="eq-line">
+            <span class="sum-op"><span class="big">∑</span></span><sub>k</sub>
+            <span class="frac"><span><span class="eq-var">CF</span><sub>k</sub></span><span>(1 + <span class="eq-sym">XIRR</span>)<sup>(t<sub>k</sub> − t<sub>0</sub>)/365</sup></span></span>
+            <span class="eq-op">=</span>
+            <span>0</span>
+          </div>
+          <div class="eq-note">Displayed in the <strong>Annualized Return (RoAIC)</strong> KPI card subtitle and Account row tooltips. GIPS® recommends not projecting compounded XIRR on spans under 30 days, so XIRR intentionally shows <code>—</code> on ultra-short windows.</div>
+          <span class="eq-num">(9)</span>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 07. CURRENCY-MATCHED RISK-FREE EXCESS RETURN (PME ALPHA) -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-pme">
+        <div class="g-sec-kicker">Chapter 07 · Public Market Equivalent (Kaplan-Schoar / Direct Alpha)</div>
+        <h2>Currency-Matched Risk-Free Excess Return (Alpha vs. T-Bills)</h2>
+        <p>
+          Making <code>+4.0%</code> annualized on a risky corporate bond when risk-free U.S. T-Bills paid <code>4.5%</code> is actually
+          <strong>negative economic alpha (<code>-0.5% p.a.</code>)</strong>. To measure true skill both per security and in the aggregate,
+          PORT implements the institutional <strong>Kaplan-Schoar / Direct Alpha Public Market Equivalent (PME)</strong> benchmark strictly
+          in each trade's <strong>native currency</strong> (USD bonds vs. USD T-Bills, EUR bonds vs. EUR AAA T-Bills, GBP vs. GBP SONIA —
+          converted to reporting currency only <em>after</em> computing native excess return).
+        </p>
+
+        <h3>7.1 Exact PME Opportunity-Cost Formula &amp; Equivalence Proof</h3>
+        <p>
+          Imagine opening a hypothetical <strong>Risk-Free Mirror Account</strong> in the exact same currency on every lot's settlement date
+          <span class="eq-var">t<sub>open</sub></span>: deposit the exact same dirty capital <span class="eq-var">C<sub>i</sub></span>, let it compound at the
+          official historical risk-free growth factor <span class="eq-var">G(t<sub>a</sub>, t<sub>b</sub>)</span>, and withdraw the exact same
+          interim coupons/amortizations <span class="eq-var">CF<sub>i,m</sub></span> on the exact same payment dates <span class="eq-var">t<sub>i,m</sub></span>:
+        </p>
+
+        <div class="eq-card">
+          <div class="eq-title">Risk-Free Mirror Profit, Dollar Excess Return &amp; Additive Annualized Alpha</div>
+          <div class="eq-line">
+            <span class="eq-sym">RF P&amp;L<sub>i</sub></span>
+            <span class="eq-op">=</span>
+            <span class="eq-var">C<sub>i</sub></span><span class="eq-op">·(</span><span class="eq-var">G</span>(<span class="eq-var">t</span><sub>open</sub>, <span class="eq-var">t</span><sub>end</sub>) − 1<span class="eq-op">)</span>
+            <span class="eq-op">−</span>
+            <span class="sum-op"><span class="big">∑</span></span><sub>m</sub>
+            <span class="eq-var">CF<sub>i,m</sub></span><span class="eq-op">·(</span><span class="eq-var">G</span>(<span class="eq-var">t</span><sub>i,m</sub>, <span class="eq-var">t</span><sub>end</sub>) − 1<span class="eq-op">)</span>
+          </div>
+          <div class="eq-line">
+            <span class="eq-sym green">Excess $<sub>i</sub></span>
+            <span class="eq-op">=</span>
+            <span class="eq-sym">P&amp;L<sub>i</sub></span>
+            <span class="eq-op">−</span>
+            <span class="eq-sym">RF P&amp;L<sub>i</sub></span>
+            <span class="eq-op" style="margin:0 10px;">|</span>
+            <span class="eq-sym green">Excess Ann%<sub>S</sub></span>
+            <span class="eq-op">=</span>
+            <span class="frac"><span><span class="sum-op"><span class="big">∑</span></span><sub>i ∈ S</sub> Excess $<sub>i</sub></span><span><span class="sum-op"><span class="big">∑</span></span><sub>i ∈ S</sub> Y<sub>i</sub></span></span>
+            <span class="eq-op">≡</span>
+            <span class="eq-sym">Ann%<sub>S</sub></span>
+            <span class="eq-op">−</span>
+            <span class="eq-sym">RF Ann%<sub>S</sub></span>
+          </div>
+          <div class="eq-note">
+            <strong>Algebraic Equivalence Proof:</strong> Whether you (a) withdraw interim coupons from the RF mirror account or
+            (b) reinvest interim coupons into T-Bills until exit, the terminal difference is algebraically identical:
+            <code>[V<sub>end</sub> + Σ CF<sub>m</sub>·G(t<sub>m</sub>,t<sub>end</sub>)] − C·G(t<sub>open</sub>,t<sub>end</sub>) ≡ P&amp;L − RF P&amp;L</code>.
+            And because <code>RF P&amp;L</code> and <code>Y</code> deduct interim cashflows symmetrically, when risk-free rates are constant at
+            <code>r<sub>rf</sub></code>, <code>RF P&amp;L / Y = r<sub>rf</sub></code> holds accurately even on high-coupon and amortizing bonds!
+          </div>
+          <span class="eq-num">(10)</span>
+        </div>
+
+        <h3>7.2 Three Selectable Official Risk-Free Benchmarks (<code>RF BENCH</code>)</h3>
+        <p>All historical daily risk-free series come directly from official zero-auth central bank / treasury feeds already stored in <code>data/fixings.db</code>:</p>
+        <div class="g-table-wrap">
+          <table class="g-table">
+            <thead>
+              <tr>
+                <th>UI Button / <code>rf_mode</code></th>
+                <th>USD Series</th>
+                <th>EUR Series</th>
+                <th>GBP Series</th>
+                <th>Compounding / Economic Meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="g-pill amber">3M T-BILL</span><br/><code>tbill_3m</code> <em>(Default)</em></td>
+                <td><code>USD-CMT-3M</code><br/>(U.S. Treasury 3M CMT)</td>
+                <td><code>EUR-AAA-SPOT-3M</code><br/>(ECB AAA 3M Spot)</td>
+                <td><code>GBP-SONIA</code></td>
+                <td>Daily rolling compounded total-return index <code>G = exp(Σ ln(1 + r(t)/365))</code> — matches ICE BofA 3M T-Bill Index (<code>G0O1</code>) &amp; GIPS cash standard.</td>
+              </tr>
+              <tr>
+                <td><span class="g-pill cyan">MATCHED T-BILL</span><br/><code>matched_tbill</code></td>
+                <td><code>USD-CMT-1M/3M/6M/1Y</code><br/>on entry date</td>
+                <td><code>EUR-AAA-SPOT-3M/6M/1Y</code><br/>on entry date</td>
+                <td><code>GBP-SONIA</code></td>
+                <td>Locks the maturity-matched T-Bill yield on <code>open_settle_date</code> (<code>≤45d → 1M</code>, <code>≤135d → 3M</code>, <code>≤270d → 6M</code>, <code>&gt;270d → 1Y</code>): <em>"what if I bought a matched T-Bill that day?"</em></td>
+              </tr>
+              <tr>
+                <td><span class="g-pill">SOFR / €STR</span><br/><code>overnight</code></td>
+                <td><code>USD-SOFR</code><br/>(NY Fed)</td>
+                <td><code>EUR-ESTR</code><br/>(ECB)</td>
+                <td><code>GBP-SONIA</code></td>
+                <td>Daily compounded official overnight money-market cash rate — ideal for measuring excess return over idle brokerage cash / repo.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout info">
+          <div class="callout-title">Sanity Check: What Does Excess Return Show on an Actual T-Bill Trade?</div>
+          <p style="margin-bottom:0;">
+            If you buy a 3-month U.S. T-Bill at <code>4.45%</code> yield when <code>USD-CMT-3M</code> is <code>4.46%</code> and pay <code>$5</code>
+            commission, PORT reports <code>Ann % ≈ +4.35%</code>, <code>RF Ann % ≈ +4.46%</code>, and <strong><code>Excess Ann % ≈ -0.11%</code></strong>
+            (<code>Excess $ ≈ -$5</code> commission drag). That near-zero alpha confirms our risk-free benchmark is calibrated identically to real T-Bills.
+          </p>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 08. EVOLUTION CHART, FILTERS & CROSS-ACCOUNT VIEWS -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-evolution">
+        <div class="g-sec-kicker">Chapter 08 · Interactive Analytics &amp; Visualization</div>
+        <h2>Daily Evolution Chart, Timeframes &amp; Cross-Account Views</h2>
+
+        <h3>8.1 Combined Across Accounts vs. Split by Account</h3>
+        <p>
+          In the <strong>BY SECURITY</strong> tab, use the right-hand <code>GROUPING</code> toggle:
+        </p>
+        <ul>
+          <li><strong><code>COMBINED ACROSS ACCTS</code> (Default):</strong> Removes the Account column and aggregates every ISIN across all selected accounts (summing open face, P&amp;L, Dollar-Years, RF profit, and Excess $, computing face-weighted Avg Cost, and displaying an <code>Accts</code> count pill). Underlying FIFO lot matching still runs strictly per account so tax/brokerage lot integrity is never compromised.</li>
+          <li><strong><code>SPLIT BY ACCT</code>:</strong> Displays one row per <code>(Account, Security)</code> pair.</li>
+        </ul>
+
+        <h3>8.2 Filters &amp; Point-in-Time Timeframe Semantics</h3>
+        <ul>
+          <li><strong>Account, Security, Asset &amp; Status Filters:</strong> Dynamically filter every KPI card, table, CSV export, and Evolution chart — including dynamically recomputing the <code>Contrib</code> column against the filtered slice's Dollar-Years so contributions always sum to the displayed group's exact <code>Ann %</code>.</li>
+          <li><strong>Historical <code>TO (AS OF)</code> Date:</strong> Setting <code>TO</code> to an earlier date (e.g., <code>2026-06-30</code>) stops the FIFO, coupon, and maturity simulation on that exact date and resolves open mark-to-market prices from SQLite historical EOD snapshots (<code>bond_eod_bars</code>).</li>
+          <li><strong>Windowed <code>FROM</code> Date (<code>1M</code> / <code>3M</code> / <code>6M</code> / <code>YTD</code> / Custom):</strong> Full FIFO history from inception up to <code>TO</code> still runs internally so lots opened <em>before</em> <code>FROM</code> retain their true FIFO cost basis when sold inside <code>[FROM, TO]</code>.</li>
+        </ul>
+
+        <h3>8.3 Interactive Daily Evolution Chart (4 Modes)</h3>
+        <p>
+          Click <strong><code>EVOLUTION CHART</code></strong> (or <strong><code>EVO</code></strong> on any Account or Security row) to plot daily performance
+          using cached SQLite historical EOD bars (<code>bond_eod_bars</code>) merged with execution prices and smooth constant-discount T-Bill accretion:
+        </p>
+        <div class="g-grid-2">
+          <div class="g-mini-card">
+            <h4>1. TOTAL P&amp;L vs RF &amp; 2. EXCESS (ALPHA)</h4>
+            <p>
+              <strong>Total P&amp;L vs RF</strong> overlays your cumulative Economic P&amp;L (green/red area) against the dashed gray
+              <strong>Risk-Free Benchmark P&amp;L</strong> curve and dotted Realized P&amp;L. <strong>EXCESS (ALPHA)</strong> plots the exact
+              daily spread <code>Actual P&amp;L − Risk-Free P&amp;L</code> around <code>$0</code>. Use <code>REBASE $0</code> on custom timeframes.
+            </p>
+          </div>
+          <div class="g-mini-card">
+            <h4>3. PRICE vs CARRY &amp; 4. CLEAN PRICE &amp; TRADES</h4>
+            <p>
+              <strong>Price vs Carry</strong> separates daily cumulative Capital Gain/Loss (amber) from Net Carry &amp; Coupons (cyan).
+              When filtered to a single security, <strong>Clean Price &amp; Trades</strong> plots the daily EOD clean price curve + dashed
+              <strong>FIFO Avg Cost</strong> line with <code>▲ BUY</code>, <code>▼ SELL</code>, <code>● MATURITY</code>, and <code>◆ COUPON</code> markers.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 09. COMPLETE COLUMN & KPI GLOSSARY -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-reference">
+        <div class="g-sec-kicker">Chapter 09 · Quick Reference Dictionary</div>
+        <h2>Complete Column &amp; KPI Glossary</h2>
+        <div class="g-table-wrap">
+          <table class="g-table">
+            <thead>
+              <tr>
+                <th>Metric / Column</th>
+                <th>Formula / Definition</th>
+                <th>Additive Across Securities?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>Total P&amp;L</code></td>
+                <td><code>Clean Price P&amp;L + Net Carry &amp; Coupons + Fees</code> (Realized + Unrealized)</td>
+                <td><span class="g-pill green">YES</span> (in base ccy)</td>
+              </tr>
+              <tr>
+                <td><code>Net Carry</code></td>
+                <td><code>Buy Accrued (&lt;0) + Inferred Coupons While Held + Sell/Cur Accrued</code></td>
+                <td><span class="g-pill green">YES</span></td>
+              </tr>
+              <tr>
+                <td><code>Ret %</code></td>
+                <td>Simple holding-period return: <code>Total P&amp;L / Sum(Dirty Buy Capital)</code></td>
+                <td>No (ignores holding duration &amp; T-Bill rolls)</td>
+              </tr>
+              <tr>
+                <td><code>Ann %</code> (RoAIC)</td>
+                <td><code>Total P&amp;L / Effective Dollar-Years (Y)</code> — Modified Dietz annualized return</td>
+                <td><span class="g-pill green">YES</span> (weighted by <code>Y<sub>k</sub> / Y<sub>port</sub></code>)</td>
+              </tr>
+              <tr>
+                <td><code>Contrib</code></td>
+                <td><code>Security P&amp;L<sub>base</sub> / Portfolio Dollar-Years<sub>base</sub></code></td>
+                <td><span class="g-pill green">YES</span> (<code>Σ Contrib ≡ Portfolio Ann %</code>)</td>
+              </tr>
+              <tr>
+                <td><code>XIRR %</code></td>
+                <td>Exact compound IRR solving <code>Σ CF<sub>k</sub> / (1 + r)<sup>Δt</sup> = 0</code> (span ≥ 30d)</td>
+                <td>Solved directly on combined cashflows</td>
+              </tr>
+              <tr>
+                <td><code>RF Ann %</code></td>
+                <td><code>RF PME Profit / Effective Dollar-Years (Y)</code> in security's native currency</td>
+                <td><span class="g-pill green">YES</span> (weighted by <code>Y<sub>k</sub> / Y<sub>port</sub></code>)</td>
+              </tr>
+              <tr>
+                <td><code>Excess $</code></td>
+                <td><code>Total P&amp;L − RF PME Profit</code> (dollar alpha vs. currency-matched T-Bill/cash)</td>
+                <td><span class="g-pill green">YES</span> (in base ccy)</td>
+              </tr>
+              <tr>
+                <td><code>Excess Ann %</code></td>
+                <td><code>Excess $ / Y ≡ Ann % − RF Ann %</code> (annualized alpha / Direct Alpha PME)</td>
+                <td><span class="g-pill green">YES</span> (weighted by <code>Y<sub>k</sub> / Y<sub>port</sub></code>)</td>
+              </tr>
+              <tr>
+                <td><code>$DV01 / $CS01</code></td>
+                <td>Dollar price change for a <code>+1 bp</code> parallel rate / credit spread shock (Mode 1)</td>
+                <td><span class="g-pill green">YES</span></td>
+              </tr>
+              <tr>
+                <td><code>Src</code> Badge</td>
+                <td><code>ORE</code> = exact QuantLib XML · <code>TBILL</code> = parsed bill maturity · <code>EST</code> = 30/360 description estimate</td>
+                <td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 10. REST API & DESK WORKFLOWS -->
+      <!-- =================================================================== -->
+      <section class="g-section" id="sec-api">
+        <div class="g-sec-kicker">Chapter 10 · Programmatic Access &amp; Workflows</div>
+        <h2>REST API Endpoints &amp; Practical Desk Workflows</h2>
+        <p>Every calculation in PORT is backed by stateless JSON endpoints (also inspectable live in <a href="/docs" style="color:var(--cyan);">Swagger /docs ↗</a>):</p>
+
+        <div class="g-table-wrap">
+          <table class="g-table">
+            <thead>
+              <tr>
+                <th>Endpoint</th>
+                <th>Key Request Fields</th>
+                <th>Key Response Blocks</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>POST /v1/portfolio/analyze</code></td>
+                <td><code>positions[]</code>, <code>base_currency</code>, <code>quote_mode</code>, <code>include_krd</code></td>
+                <td><code>summary</code>, <code>positions</code>, <code>krds</code>, <code>krd_dollars</code>, <code>allocations</code>, <code>cashflow_ladder</code></td>
+              </tr>
+              <tr>
+                <td><code>POST /v1/portfolio/trades/analyze</code></td>
+                <td><code>files[]</code>, <code>base_currency</code>, <code>quote_mode</code>, <code>rf_mode</code>, <code>from_date</code>, <code>as_of_date</code></td>
+                <td><code>parse_summary</code>, <code>grand_total</code>, <code>accounts</code>, <code>securities</code>, <code>securities_combined</code>, <code>trades</code>, <code>closed_lots</code>, <code>open_lots</code>, <code>coupon_payments</code>, <code>unmatched_sells</code></td>
+              </tr>
+              <tr>
+                <td><code>POST /v1/portfolio/trades/evolution</code></td>
+                <td><code>files[]</code>, <code>base_currency</code>, <code>quote_mode</code>, <code>rf_mode</code>, <code>account_id</code>, <code>isin</code>, <code>asset_class</code>, <code>from_date</code>, <code>as_of_date</code></td>
+                <td><code>series[]</code> (daily P&amp;L, RF, Excess, Clean Price, Avg Cost), <code>events[]</code> (<code>BUY</code>/<code>SELL</code>/<code>COUPON</code>/<code>MATURITY</code>), <code>eod_bars_used</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Recommended End-to-End Desk Workflow</h3>
+        <ol>
+          <li>Run <strong><code>SYNC CURVES</code></strong> (in <code>CRV</code> / shortcut <code>K</code>) once so the latest official U.S. Treasury CMT and ECB AAA risk-free curves are fresh in <code>data/fixings.db</code>, and backfill <strong><code>1Y HISTORY</code></strong> on your key bonds for rich daily Evolution curves.</li>
+          <li>Open <strong><code>PORT (O) → 2. TRADE LEDGER &amp; FIFO P&amp;L</code></strong>, click <strong><code>⛶ WIDE</code></strong>, and drop your IBKR Flex XML/CSV files (include prior year's file if you have January sells of prior-year T-Bills/bonds).</li>
+          <li>If any corporate bond shows an amber <strong><code>EST</code></strong> badge, click its inline <strong><code>REQ</code></strong> / <strong><code>REQ XML</code></strong> button to connect to or request the bond from your configured Remote XML Service (or add its ORE XML locally), then click <strong><code>ANALYZE FIFO &lt;GO&gt;</code></strong>.</li>
+          <li>Inspect portfolio-wide <strong><code>Ann % (RoAIC)</code></strong>, <strong><code>Excess Ann % (Alpha)</code></strong>, and per-security <strong><code>Contrib</code></strong> under <strong><code>COMBINED ACROSS ACCTS</code></strong>, drill into any security with <strong><code>EVO</code></strong>, and click <strong><code>LOAD OPEN → RISK &amp; LADDER</code></strong> to analyze live <code>$DV01</code>, KRDs, and upcoming coupon inflows.</li>
+        </ol>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const LS_UI = "fi_term_ui_prefs_v1";
+      function applyTheme(t) {
+        const theme = ["navy", "oled", "light"].includes(t) ? t : "navy";
+        document.documentElement.setAttribute("data-theme", theme);
+        document.querySelectorAll("[data-set-theme]").forEach(b => {
+          b.classList.toggle("active", b.getAttribute("data-set-theme") === theme);
+        });
+      }
+      let initial = "navy";
+      try {
+        const saved = JSON.parse(localStorage.getItem(LS_UI) || "null");
+        if (saved && saved.theme) initial = saved.theme;
+      } catch (_) {}
+      applyTheme(initial);
+
+      document.querySelectorAll("[data-set-theme]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const t = btn.getAttribute("data-set-theme");
+          applyTheme(t);
+          try {
+            const cur = JSON.parse(localStorage.getItem(LS_UI) || "{}");
+            cur.theme = t;
+            localStorage.setItem(LS_UI, JSON.stringify(cur));
+          } catch (_) {}
+        });
+      });
+
+      document.getElementById("printGuideBtn")?.addEventListener("click", () => window.print());
+
+      // Active TOC scroll spy
+      const tocLinks = Array.from(document.querySelectorAll("#tocList a"));
+      const sections = tocLinks
+        .map(a => document.querySelector(a.getAttribute("href")))
+        .filter(Boolean);
+
+      if ("IntersectionObserver" in window && sections.length) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            const visible = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+            if (!visible.length) return;
+            const id = "#" + visible[0].target.id;
+            tocLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === id));
+          },
+          { rootMargin: "-15% 0px -70% 0px", threshold: 0.01 }
+        );
+        sections.forEach(s => io.observe(s));
+        tocLinks[0]?.classList.add("active");
+      }
+    })();
+  </script>
+</body>
+</html>

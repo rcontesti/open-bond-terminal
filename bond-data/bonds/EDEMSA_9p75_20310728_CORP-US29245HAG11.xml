@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US29245HAG11">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Empresa Distribuidora de Electricidad de Mendoza S.A. (EDEMSA) Class 6 9.750% Step-Up Senior Notes due 2031-07-28 (EDEMSA 9.75 07/28/31; BYMA: OZC6O; 144A; Reg S: USP37213AG34) -->
+      <!-- Note: NY law; semi-annual Jan 28 & Jul 28; step-up 9.75% -> 10.75% (2029-07-28) -> 11.75% (2030-07-28); 3 equal 1/3 amortizations 2029/2030/2031-07-28 -->
+      <IssuerId>EDEMSA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-07-28</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 1/3 amortization on 2029-07-28 and 2030-07-28 (final 1/3 at 2031-07-28) -->
+        <Notionals>
+          <Notional>100.00000000</Notional>
+          <Notional startDate="2029-07-28">66.66666667</Notional>
+          <Notional startDate="2030-07-28">33.33333333</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-07-28</StartDate>
+            <EndDate>2031-07-28</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <!-- Step-up coupon: 9.75% to 2029-07-28, 10.75% to 2030-07-28, 11.75% to 2031-07-28 -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0975</Rate>
+            <Rate startDate="2029-07-28">0.1075</Rate>
+            <Rate startDate="2030-07-28">0.1175</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

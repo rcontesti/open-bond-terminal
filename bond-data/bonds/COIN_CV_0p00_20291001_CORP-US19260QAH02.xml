@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US19260QAH02">
+    <Type>ConvertibleBond</Type>
+    <ConvertibleBondReferenceData>
+      <!-- Coinbase Global Inc 0.000% Convertible Senior Notes due 2029-10-01 (COIN, 2.2005 sh/$1000, Conv $454.44) -->
+      <BondData>
+        <IssuerId>COINBASE</IssuerId>
+        <SettlementDays>1</SettlementDays>
+        <Calendar>US</Calendar>
+        <IssueDate>2025-08-08</IssueDate>
+        <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+        <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+        <LegData>
+          <Payer>false</Payer>
+          <LegType>Fixed</LegType>
+          <Currency>USD</Currency>
+          <PaymentConvention>Following</PaymentConvention>
+          <DayCounter>30/360</DayCounter>
+          <Notionals>
+            <Notional>100.00</Notional>
+          </Notionals>
+          <ScheduleData>
+            <Rules>
+              <StartDate>2025-08-08</StartDate>
+              <EndDate>2029-10-01</EndDate>
+              <Tenor>6M</Tenor>
+              <Calendar>NullCalendar</Calendar>
+              <Convention>Unadjusted</Convention>
+              <TermConvention>Unadjusted</TermConvention>
+              <Rule>Backward</Rule>
+              <EndOfMonth>false</EndOfMonth>
+            </Rules>
+          </ScheduleData>
+          <FixedLegData>
+            <Rates>
+              <Rate>0.000000</Rate>
+            </Rates>
+          </FixedLegData>
+        </LegData>
+        <SubType>CORP</SubType>
+        <PriceType>Clean</PriceType>
+      </BondData>
+      <ConversionData>
+        <Styles>
+          <Style>American</Style>
+        </Styles>
+        <ConversionRatios>
+          <ConversionRatio>0.22005</ConversionRatio>
+        </ConversionRatios>
+        <Underlying>
+          <Type>Equity</Type>
+          <Name>COIN</Name>
+          <Currency>USD</Currency>
+          <Exchange>NASDAQ</Exchange>
+        </Underlying>
+      </ConversionData>
+    </ConvertibleBondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

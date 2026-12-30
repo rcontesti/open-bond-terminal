@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP58809BU07">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- IRSA Inversiones y Representaciones S.A. Class XXIV 8.000% Senior Notes due 2035-03-31 (IRSAAR 8 03/31/35; BYMA: IRCPO; Reg S; 144A: US450047AJ43) -->
+      <!-- Note: NY law; semi-annual Mar 31 & Sep 30 (EOM); amortizes 33%/33%/34% on Mar 31 of 2033/2034/2035; callable from 2029-03-31 at 104 (modeled to maturity) -->
+      <IssuerId>IRSAAR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-03-31</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33% installments on 2033-03-31 and 2034-03-31, with 34% final redemption on 2035-03-31 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2033-03-31">67.00</Notional>
+          <Notional startDate="2034-03-31">34.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-03-31</StartDate>
+            <EndDate>2035-03-31</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>true</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0800</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

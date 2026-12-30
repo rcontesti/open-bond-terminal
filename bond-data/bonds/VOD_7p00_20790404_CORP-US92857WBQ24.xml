@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US92857WBQ24">
+    <Type>CallableBond</Type>
+    <CallableBondReferenceData>
+      <BondData>
+      <!-- Vodafone Group Plc 7.000% Junior Subordinated Capital Securities due 2079-04-04 (VOD 7 04/04/79; SEC Global) -->
+      <!-- Note: Bullet; NY law (English law sub.); semi-annual Apr 4 & Oct 4; par call 2029-01-04 to 2029-04-04 & any IPD thereafter; [FIXED-TO-RESET: resets 2029-04-04 every 5Y to 5Y USD Swap+487.3bps (+75bps to +562.3bps from 2049-04-04); modeled at initial fixed rate to maturity] -->
+      <!-- RESET-CMT: index=USD-CMT-5Y first_reset=2029-04-04 spread_bps=487.3 tenor=5Y step_up_bps=75.0 step_up_date=2049-04-04 -->
+      <IssuerId>VOD</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2019-04-04</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2019-04-04</StartDate>
+            <EndDate>2079-04-04</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0700</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+      </BondData>
+      <CallData>
+        <ScheduleData>
+          <Dates>
+            <Dates>
+              <Date>2029-01-04</Date>
+              <Date>2029-04-04</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <Styles>
+          <Style>American</Style>
+          <Style startDate="2029-04-04">Bermudan</Style>
+        </Styles>
+        <Prices>
+          <Price>1.00000</Price>
+        </Prices>
+        <PriceTypes>
+          <PriceType>Clean</PriceType>
+        </PriceTypes>
+        <IncludeAccruals>
+          <IncludeAccrual>true</IncludeAccrual>
+        </IncludeAccruals>
+      </CallData>
+    </CallableBondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

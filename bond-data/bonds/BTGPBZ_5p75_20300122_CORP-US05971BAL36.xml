@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US05971BAL36">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Banco BTG Pactual S.A. (Grand Cayman Branch) 5.750% Senior Notes due 2030-01-22 (BTGPBZ 5.75 01/22/30; Reg S; 144A: US05971AAL52) -->
+      <!-- Note: Bullet; GMTN Program (English law, DTC USD T+1); short 1st coupon 2025-01-22 then semi-annual Jan 22 & Jul 22; par call from 2029-12-22 at 100 (modeled to maturity) -->
+      <IssuerId>BTGPBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-10-22</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2024-10-22</Date>
+              <Date>2025-01-22</Date>
+              <Date>2025-07-22</Date>
+              <Date>2026-01-22</Date>
+              <Date>2026-07-22</Date>
+              <Date>2027-01-22</Date>
+              <Date>2027-07-22</Date>
+              <Date>2028-01-22</Date>
+              <Date>2028-07-22</Date>
+              <Date>2029-01-22</Date>
+              <Date>2029-07-22</Date>
+              <Date>2030-01-22</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0575</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

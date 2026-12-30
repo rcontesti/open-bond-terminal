@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP37878AE81">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Plurinational State of Bolivia 7.500% Senior Amortizing Notes due 2030-03-02 (BOLIVI 7.5 03/02/30; Reg S; 144A: US29731QAE70) -->
+      <!-- Note: 3 equal annual principal installments (1/3 each = 33.33333333%) on 2028-03-02, 2029-03-02, 2030-03-02 -->
+      <IssuerId>BOLIVI</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2022-03-02</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 1/3 amortization on 2028-03-02 and 2029-03-02 (final 1/3 at 2030-03-02) -->
+        <Notionals>
+          <Notional>100.00000000</Notional>
+          <Notional startDate="2028-03-02">66.66666667</Notional>
+          <Notional startDate="2029-03-02">33.33333333</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2022-03-02</StartDate>
+            <EndDate>2030-03-02</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0750</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

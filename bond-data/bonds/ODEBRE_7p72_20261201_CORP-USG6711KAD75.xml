@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USG6711KAD75">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Odebrecht Offshore Drilling Finance Ltd. Tranche 2 7.720% Senior Secured Notes due 2026-12-01 (ODEBRE 7.72 12/01/26; Reg S; 144A: US67576GAD97) -->
+      <!-- Note: [RESTRUCTURED/CANCELLED 2023-06-07 under Foresea ER Plan; MATURED 2026-12-01] NY law; quarterly Mar/Jun/Sep/Dec 1 (short 1st cpn 2018-03-01); 6.72% cash + 1.00% PIK; bullet at maturity w/ variable quarterly ECF sweeps -->
+      <IssuerId>ODEBRE</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2017-12-22</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2017-12-22</StartDate>
+            <EndDate>2026-12-01</EndDate>
+            <Tenor>3M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0772</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

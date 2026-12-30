@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP9028NBT74">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Telecom Argentina S.A. Class 21 9.500% Senior Notes due 2031-07-18 (TECOAR 9.5 07/18/31; BYMA: TLCMO; Reg S; 144A: US879273AU43) -->
+      <!-- Note: NY law; 3 annual amortizations: 33% 2029-07-18, 33% 2030-07-18, 34% 2031-07-18; semi-annual Jan 18 & Jul 18; callable (modeled to maturity) -->
+      <IssuerId>TECOAR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-07-18</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33% on 2029-07-18, 33% on 2030-07-18, and 34% at maturity 2031-07-18 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2029-07-18">67.00</Notional>
+          <Notional startDate="2030-07-18">34.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-07-18</StartDate>
+            <EndDate>2031-07-18</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0950</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

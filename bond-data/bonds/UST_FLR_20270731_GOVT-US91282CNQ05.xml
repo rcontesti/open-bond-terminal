@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US91282CNQ05">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- U.S. Treasury 2-Year Floating Rate Note due 2027-07-31 (UST FLR 07/31/27; 13W T-Bill + 19.5 bps) -->
+      <!-- Note: Bullet; weekly reset 13-week T-Bill high discount rate + 19.5 bps, simple daily accrual, 2-day lockout, quarterly EOM Jan/Apr/Jul/Oct 31, ACT/360, 0% floor -->
+      <IssuerId>UST</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US-GOV</Calendar>
+      <IssueDate>2025-07-31</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Floating</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Following</PaymentConvention>
+        <DayCounter>A360</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-07-31</StartDate>
+            <EndDate>2027-07-31</EndDate>
+            <Tenor>3M</Tenor>
+            <Calendar>US-GOV</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>true</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FloatingLegData>
+          <Index>USD-TBILL-13W</Index>
+          <IsInArrears>true</IsInArrears>
+          <Lookback>0D</Lookback>
+          <ObservationShift>false</ObservationShift>
+          <RateCutoff>2</RateCutoff>
+          <IsAveraged>true</IsAveraged>
+          <IncludeSpread>false</IncludeSpread>
+          <Spreads>
+            <Spread>0.00195</Spread>
+          </Spreads>
+          <Floors>
+            <Floor>0.00</Floor>
+          </Floors>
+          <Gearings>
+            <Gearing>1.0</Gearing>
+          </Gearings>
+        </FloatingLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

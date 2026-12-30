@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL01343AB52">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Aegea Finance S.a r.l. 9.000% Sustainable & Sustainability-Linked Senior Notes due 2031-01-20 (AEGEBZ 9 01/20/31; Reg S; 144A: US00775CAC01) -->
+      <!-- Note: Bullet; NY law; long 1st coupon 2024-07-20 then Jan 20 & Jul 20; SSLB (untriggered); callable from 2027-01-20 at 104.50 stepping down to par 2030-01-20 -->
+      <IssuerId>AEGEBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2023-10-04</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2023-10-04</Date>
+              <Date>2024-07-20</Date>
+              <Date>2025-01-20</Date>
+              <Date>2025-07-20</Date>
+              <Date>2026-01-20</Date>
+              <Date>2026-07-20</Date>
+              <Date>2027-01-20</Date>
+              <Date>2027-07-20</Date>
+              <Date>2028-01-20</Date>
+              <Date>2028-07-20</Date>
+              <Date>2029-01-20</Date>
+              <Date>2029-07-20</Date>
+              <Date>2030-01-20</Date>
+              <Date>2030-07-20</Date>
+              <Date>2031-01-20</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0900</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP9659RAB44">
+    <Type>CallableBond</Type>
+    <CallableBondReferenceData>
+      <BondData>
+      <!-- Vista Energy Argentina S.A.U. Class XXIX 8.500% Senior Notes due 2033-06-10 (VISTAA 8.5 06/10/33 / VSCVD; Reg S; 144A: US92841RAB69) -->
+      <!-- Note: NY law; 33%/33%/34% annual amort on 2031-06-10, 2032-06-10, 2033-06-10; 8NC3 American callable from 2028-06-10 at 104.250 stepping to par 2030-06-10 -->
+      <IssuerId>VISTAA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-06-10</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33% on 2031-06-10 and 33% on 2032-06-10 (final 34% at 2033-06-10) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2031-06-10">67.00</Notional>
+          <Notional startDate="2032-06-10">34.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-06-10</StartDate>
+            <EndDate>2033-06-10</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0850</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+      </BondData>
+      <CallData>
+        <ScheduleData>
+          <Dates>
+            <Dates>
+              <Date>2028-06-10</Date>
+              <Date>2029-06-10</Date>
+              <Date>2030-06-10</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <Styles>
+          <Style>American</Style>
+        </Styles>
+        <Prices>
+          <Price>1.04250</Price>
+          <Price startDate="2029-06-10">1.02125</Price>
+          <Price startDate="2030-06-10">1.00000</Price>
+        </Prices>
+        <PriceTypes>
+          <PriceType>Clean</PriceType>
+        </PriceTypes>
+        <IncludeAccruals>
+          <IncludeAccrual>true</IncludeAccrual>
+        </IncludeAccruals>
+      </CallData>
+    </CallableBondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

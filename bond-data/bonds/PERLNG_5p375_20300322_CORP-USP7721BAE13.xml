@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP7721BAE13">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- PERU LNG S.R.L. 5.375% Senior Unsecured Notes due 2030-03-22 (PERLNG 5.375 03/22/30; Reg S; 144A: US715604AA27) -->
+      <!-- Note: NY law; semi-annual Mar 22 & Sep 22; 6yr grace then 11x 8.33% semi-annual amortizations 2024-09-22 to 2029-09-22 + 8.37% at maturity -->
+      <IssuerId>PERLNG</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2018-03-22</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after each 8.33% installment (USD 78,302,000) from 2024-09-22 to 2029-09-22; final 8.37% (USD 78,678,000) at 2030-03-22 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2024-09-22">91.67</Notional>
+          <Notional startDate="2025-03-22">83.34</Notional>
+          <Notional startDate="2025-09-22">75.01</Notional>
+          <Notional startDate="2026-03-22">66.68</Notional>
+          <Notional startDate="2026-09-22">58.35</Notional>
+          <Notional startDate="2027-03-22">50.02</Notional>
+          <Notional startDate="2027-09-22">41.69</Notional>
+          <Notional startDate="2028-03-22">33.36</Notional>
+          <Notional startDate="2028-09-22">25.03</Notional>
+          <Notional startDate="2029-03-22">16.70</Notional>
+          <Notional startDate="2029-09-22">8.37</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2018-03-22</StartDate>
+            <EndDate>2030-03-22</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.05375</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

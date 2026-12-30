@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US279158AW93">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Ecopetrol S.A. 7.750% Notes due 2032-02-01 (ECOPET 7.75 02/01/32; SEC-registered Global) -->
+      <!-- Note: Bullet (no sinking fund); NY law; short 1st coupon 2025-02-01 then semi-annual Feb 1 & Aug 1; make-whole UST+50bps prior to 2031-12-01, par call thereafter -->
+      <IssuerId>ECOPET</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-10-21</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2024-10-21</Date>
+              <Date>2025-02-01</Date>
+              <Date>2025-08-01</Date>
+              <Date>2026-02-01</Date>
+              <Date>2026-08-01</Date>
+              <Date>2027-02-01</Date>
+              <Date>2027-08-01</Date>
+              <Date>2028-02-01</Date>
+              <Date>2028-08-01</Date>
+              <Date>2029-02-01</Date>
+              <Date>2029-08-01</Date>
+              <Date>2030-02-01</Date>
+              <Date>2030-08-01</Date>
+              <Date>2031-02-01</Date>
+              <Date>2031-08-01</Date>
+              <Date>2032-02-01</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0775</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

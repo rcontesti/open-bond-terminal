@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP91528AA03">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Province of Tierra del Fuego 8.950% Secured Amortizing Notes due 2030-01-21 (FUEGO 8.95 01/21/30; Reg S; 144A: US886516AC70; BYMA: TFU27; FIGI: BBG00GF81YZ6) -->
+      <!-- Note: NY law; quarterly Jan/Apr/Jul/Oct 21; 51% amortized pre-2024; 20 stepped quarterly amortizations from 2025-04-21 to 2030-01-21 (4x1.96% + 8x2.45% + 8x2.695% = 49% of original USD 200M face) -->
+      <IssuerId>FUEGO</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2017-04-17</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal (% of original USD 200M face): 49.00% at Jan 2024 restructuring, then 4x1.96%, 8x2.45%, 8x2.695% -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2024-01-21">49.00</Notional>
+          <Notional startDate="2025-04-21">47.04</Notional>
+          <Notional startDate="2025-07-21">45.08</Notional>
+          <Notional startDate="2025-10-21">43.12</Notional>
+          <Notional startDate="2026-01-21">41.16</Notional>
+          <Notional startDate="2026-04-21">38.71</Notional>
+          <Notional startDate="2026-07-21">36.26</Notional>
+          <Notional startDate="2026-10-21">33.81</Notional>
+          <Notional startDate="2027-01-21">31.36</Notional>
+          <Notional startDate="2027-04-21">28.91</Notional>
+          <Notional startDate="2027-07-21">26.46</Notional>
+          <Notional startDate="2027-10-21">24.01</Notional>
+          <Notional startDate="2028-01-21">21.56</Notional>
+          <Notional startDate="2028-04-21">18.865</Notional>
+          <Notional startDate="2028-07-21">16.170</Notional>
+          <Notional startDate="2028-10-21">13.475</Notional>
+          <Notional startDate="2029-01-21">10.780</Notional>
+          <Notional startDate="2029-04-21">8.085</Notional>
+          <Notional startDate="2029-07-21">5.390</Notional>
+          <Notional startDate="2029-10-21">2.695</Notional>
+        </Notionals>
+        <!-- Original issue 2017-04-17; Jan 2024 restructured quarterly schedule on 21st of Jan/Apr/Jul/Oct through 2030-01-21 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>3M</Tenor>
+            <Dates>
+              <Date>2017-04-17</Date>
+              <Date>2024-01-21</Date>
+              <Date>2024-04-21</Date>
+              <Date>2024-07-21</Date>
+              <Date>2024-10-21</Date>
+              <Date>2025-01-21</Date>
+              <Date>2025-04-21</Date>
+              <Date>2025-07-21</Date>
+              <Date>2025-10-21</Date>
+              <Date>2026-01-21</Date>
+              <Date>2026-04-21</Date>
+              <Date>2026-07-21</Date>
+              <Date>2026-10-21</Date>
+              <Date>2027-01-21</Date>
+              <Date>2027-04-21</Date>
+              <Date>2027-07-21</Date>
+              <Date>2027-10-21</Date>
+              <Date>2028-01-21</Date>
+              <Date>2028-04-21</Date>
+              <Date>2028-07-21</Date>
+              <Date>2028-10-21</Date>
+              <Date>2029-01-21</Date>
+              <Date>2029-04-21</Date>
+              <Date>2029-07-21</Date>
+              <Date>2029-10-21</Date>
+              <Date>2030-01-21</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0895</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

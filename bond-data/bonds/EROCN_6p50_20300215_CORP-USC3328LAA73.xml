@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USC3328LAA73">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Ero Copper Corp. 6.500% Senior Unsecured Notes due 2030-02-15 (EROCN 6.5 02/15/30; Reg S; 144A: US296006AA71) -->
+      <!-- Note: Bullet; NY law; long 1st coupon 2022-02-02 to 2022-08-15, then semi-annual Feb 15 & Aug 15; callable from 2025-02-15 at 103.25 (modeled to maturity) -->
+      <IssuerId>EROCN</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2022-02-02</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2022-02-02</Date>
+              <Date>2022-08-15</Date>
+              <Date>2023-02-15</Date>
+              <Date>2023-08-15</Date>
+              <Date>2024-02-15</Date>
+              <Date>2024-08-15</Date>
+              <Date>2025-02-15</Date>
+              <Date>2025-08-15</Date>
+              <Date>2026-02-15</Date>
+              <Date>2026-08-15</Date>
+              <Date>2027-02-15</Date>
+              <Date>2027-08-15</Date>
+              <Date>2028-02-15</Date>
+              <Date>2028-08-15</Date>
+              <Date>2029-02-15</Date>
+              <Date>2029-08-15</Date>
+              <Date>2030-02-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0650</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

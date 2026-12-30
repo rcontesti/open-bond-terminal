@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USE7S78BAC65">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Pan American Energy, S.L., Sucursal Argentina Class 31 8.500% Senior Notes due 2032-04-30 (PANAME 8.5 04/30/32; PNXCO; Reg S; 144A: US69784DAD03) -->
+      <!-- Note: NY law; semi-annual Apr 30 & Oct 30; 3 equal annual 1/3 amortizations 2030-04-30, 2031-04-30, 2032-04-30; par call from 2032-01-30 (modeled to maturity) -->
+      <IssuerId>PANAME</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-04-30</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 1/3 annual amortizations on 2030-04-30 and 2031-04-30 (final 1/3 at 2032-04-30) -->
+        <Notionals>
+          <Notional>100.00000000</Notional>
+          <Notional startDate="2030-04-30">66.66666667</Notional>
+          <Notional startDate="2031-04-30">33.33333333</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-04-30</StartDate>
+            <EndDate>2032-04-30</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0850</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

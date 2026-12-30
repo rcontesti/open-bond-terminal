@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2058845210">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Ecuador 5.50% Amended Step-Up Amortizing Notes due 2040-07-31 (ECUA 5.5 07/31/40; Reg S; 144A: XS2058848826; Common Code 205884521) -->
+      <!-- Note: CAC-amended 2020-08-31 to Amended 2040 Notes (factor 0.91130 of orig face); short 1st cpn 2021-01-31; step-up 0.5%->1.5%->2.5%->5.0%->5.5%(curr)->6.0%->6.5%->6.9%; 10x10% amort 2036-01-31 to 2040-07-31 -->
+      <IssuerId>ECUA</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2020-08-31</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- 10 equal 10% semi-annual installments of amended par (0.91130 factor of orig face) from 2036-01-31 to 2040-07-31 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2036-01-31">90.00</Notional>
+          <Notional startDate="2036-07-31">80.00</Notional>
+          <Notional startDate="2037-01-31">70.00</Notional>
+          <Notional startDate="2037-07-31">60.00</Notional>
+          <Notional startDate="2038-01-31">50.00</Notional>
+          <Notional startDate="2038-07-31">40.00</Notional>
+          <Notional startDate="2039-01-31">30.00</Notional>
+          <Notional startDate="2039-07-31">20.00</Notional>
+          <Notional startDate="2040-01-31">10.00</Notional>
+        </Notionals>
+        <!-- Amended accrual start 2020-08-31, short 1st coupon 2021-01-31, then semi-annual Jan 31 & Jul 31 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2020-08-31</Date>
+              <Date>2021-01-31</Date>
+              <Date>2021-07-31</Date>
+              <Date>2022-01-31</Date>
+              <Date>2022-07-31</Date>
+              <Date>2023-01-31</Date>
+              <Date>2023-07-31</Date>
+              <Date>2024-01-31</Date>
+              <Date>2024-07-31</Date>
+              <Date>2025-01-31</Date>
+              <Date>2025-07-31</Date>
+              <Date>2026-01-31</Date>
+              <Date>2026-07-31</Date>
+              <Date>2027-01-31</Date>
+              <Date>2027-07-31</Date>
+              <Date>2028-01-31</Date>
+              <Date>2028-07-31</Date>
+              <Date>2029-01-31</Date>
+              <Date>2029-07-31</Date>
+              <Date>2030-01-31</Date>
+              <Date>2030-07-31</Date>
+              <Date>2031-01-31</Date>
+              <Date>2031-07-31</Date>
+              <Date>2032-01-31</Date>
+              <Date>2032-07-31</Date>
+              <Date>2033-01-31</Date>
+              <Date>2033-07-31</Date>
+              <Date>2034-01-31</Date>
+              <Date>2034-07-31</Date>
+              <Date>2035-01-31</Date>
+              <Date>2035-07-31</Date>
+              <Date>2036-01-31</Date>
+              <Date>2036-07-31</Date>
+              <Date>2037-01-31</Date>
+              <Date>2037-07-31</Date>
+              <Date>2038-01-31</Date>
+              <Date>2038-07-31</Date>
+              <Date>2039-01-31</Date>
+              <Date>2039-07-31</Date>
+              <Date>2040-01-31</Date>
+              <Date>2040-07-31</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <!-- Step-up: 0.50% -> 1.50% (Jul22) -> 2.50% (Jul23) -> 5.00% (Jul24) -> 5.50% (Jul26) -> 6.00% (Jul27) -> 6.50% (Jul28) -> 6.90% (Jul29) -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.00500</Rate>
+            <Rate startDate="2022-07-31">0.01500</Rate>
+            <Rate startDate="2023-07-31">0.02500</Rate>
+            <Rate startDate="2024-07-31">0.05000</Rate>
+            <Rate startDate="2026-07-31">0.05500</Rate>
+            <Rate startDate="2027-07-31">0.06000</Rate>
+            <Rate startDate="2028-07-31">0.06500</Rate>
+            <Rate startDate="2029-07-31">0.06900</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US06738ECN31">
+    <Type>CallableBond</Type>
+    <CallableBondReferenceData>
+      <BondData>
+      <!-- Barclays PLC 9.625% PerpNC6 Fixed Rate Resetting Perpetual Subordinated AT1 Notes (BACR 9.625 PERP) -->
+      <!-- Structure: PerpNC6 AT1; first par call 2029-12-15; static Yield-to-First-Call & Perpetuity view. -->
+      <!-- RESET-CMT: index=USD-CMT-5Y first_reset=2030-06-15 spread_bps=577.5 tenor=5Y -->
+      <IssuerId>BACR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2023-11-22</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2023-11-22</StartDate>
+            <Tenor>3M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Forward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+            <FirstDate>2023-12-15</FirstDate>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.096250</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+      </BondData>
+      <CallData>
+        <ScheduleData>
+          <Dates>
+            <Dates>
+              <Date>2029-12-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <Styles>
+          <Style>Bermudan</Style>
+        </Styles>
+        <Prices>
+          <Price>1.00000</Price>
+        </Prices>
+        <PriceTypes>
+          <PriceType>Clean</PriceType>
+        </PriceTypes>
+        <IncludeAccruals>
+          <IncludeAccrual>true</IncludeAccrual>
+        </IncludeAccruals>
+      </CallData>
+    </CallableBondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

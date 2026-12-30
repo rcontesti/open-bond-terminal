@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP5625XAC85">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Intercorp Peru Ltd. 3.875% Senior Notes due 2029-08-15 (IFHBH 3.875 08/15/29; Reg S; 144A: US458652AB08) -->
+      <!-- Note: Bullet; NY law; long 1st coupon 2020-02-15, then semi-annual Feb 15 & Aug 15; callable (modeled to maturity) -->
+      <IssuerId>IFHBH</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2019-08-01</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2019-08-01, long 1st coupon 2020-02-15, then semi-annual Aug 15 & Feb 15 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2019-08-01</Date>
+              <Date>2020-02-15</Date>
+              <Date>2020-08-15</Date>
+              <Date>2021-02-15</Date>
+              <Date>2021-08-15</Date>
+              <Date>2022-02-15</Date>
+              <Date>2022-08-15</Date>
+              <Date>2023-02-15</Date>
+              <Date>2023-08-15</Date>
+              <Date>2024-02-15</Date>
+              <Date>2024-08-15</Date>
+              <Date>2025-02-15</Date>
+              <Date>2025-08-15</Date>
+              <Date>2026-02-15</Date>
+              <Date>2026-08-15</Date>
+              <Date>2027-02-15</Date>
+              <Date>2027-08-15</Date>
+              <Date>2028-02-15</Date>
+              <Date>2028-08-15</Date>
+              <Date>2029-02-15</Date>
+              <Date>2029-08-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.03875</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2314020806">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Peru 1.250% EUR Global Bonds due 2033-03-11 (PERU 1.25 03/11/33 EUR; Common Code 231402080; WKN A3KM3M; FIGI BBG00ZJX2WM2) -->
+      <!-- Note: Bullet; NY law; EUR; Actual/Actual (ICMA); annual Mar 11; make-whole & par call from 2032-12-11 (modeled to maturity) -->
+      <IssuerId>PERU</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2021-03-11</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>EUR</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>Actual/Actual (ICMA)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2021-03-11</StartDate>
+            <EndDate>2033-03-11</EndDate>
+            <Tenor>1Y</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0125</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

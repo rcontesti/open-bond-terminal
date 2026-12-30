@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP0092MAF07">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Aeropuertos Argentina 2000 S.A. Class I Series 2020 6.875% Cash / 9.375% PIK Senior Secured Notes due 2027-02-01 (AEROAR 6.875 02/01/27; Reg S; 144A: US00786PAD69) -->
+      <!-- Note: NY law; 9.375% PIK through 2021-05-01 then 6.875% cash; 24 equal quarterly 1/24 installments 2021-05-01 to 2027-02-01 (per-100 post-PIK face); [REDEEMED 2026-12; call notice 2026-11-05] -->
+      <IssuerId>AEROAR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2020-05-20</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal per 100 post-PIK face after each 1/24 (4.16666667%) installment 2021-05-01 through 2027-02-01 -->
+        <Notionals>
+          <Notional>100.00000000</Notional>
+          <Notional startDate="2021-05-01">95.83333333</Notional>
+          <Notional startDate="2021-08-01">91.66666667</Notional>
+          <Notional startDate="2021-11-01">87.50000000</Notional>
+          <Notional startDate="2022-02-01">83.33333333</Notional>
+          <Notional startDate="2022-05-01">79.16666667</Notional>
+          <Notional startDate="2022-08-01">75.00000000</Notional>
+          <Notional startDate="2022-11-01">70.83333333</Notional>
+          <Notional startDate="2023-02-01">66.66666667</Notional>
+          <Notional startDate="2023-05-01">62.50000000</Notional>
+          <Notional startDate="2023-08-01">58.33333333</Notional>
+          <Notional startDate="2023-11-01">54.16666667</Notional>
+          <Notional startDate="2024-02-01">50.00000000</Notional>
+          <Notional startDate="2024-05-01">45.83333333</Notional>
+          <Notional startDate="2024-08-01">41.66666667</Notional>
+          <Notional startDate="2024-11-01">37.50000000</Notional>
+          <Notional startDate="2025-02-01">33.33333333</Notional>
+          <Notional startDate="2025-05-01">29.16666667</Notional>
+          <Notional startDate="2025-08-01">25.00000000</Notional>
+          <Notional startDate="2025-11-01">20.83333333</Notional>
+          <Notional startDate="2026-02-01">16.66666667</Notional>
+          <Notional startDate="2026-05-01">12.50000000</Notional>
+          <Notional startDate="2026-08-01">8.33333333</Notional>
+          <Notional startDate="2026-11-01">4.16666667</Notional>
+        </Notionals>
+        <!-- Issue 2020-05-20, quarterly Feb 1 / May 1 / Aug 1 / Nov 1 through 2027-02-01 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>3M</Tenor>
+            <Dates>
+              <Date>2020-05-20</Date>
+              <Date>2020-08-01</Date>
+              <Date>2020-11-01</Date>
+              <Date>2021-02-01</Date>
+              <Date>2021-05-01</Date>
+              <Date>2021-08-01</Date>
+              <Date>2021-11-01</Date>
+              <Date>2022-02-01</Date>
+              <Date>2022-05-01</Date>
+              <Date>2022-08-01</Date>
+              <Date>2022-11-01</Date>
+              <Date>2023-02-01</Date>
+              <Date>2023-05-01</Date>
+              <Date>2023-08-01</Date>
+              <Date>2023-11-01</Date>
+              <Date>2024-02-01</Date>
+              <Date>2024-05-01</Date>
+              <Date>2024-08-01</Date>
+              <Date>2024-11-01</Date>
+              <Date>2025-02-01</Date>
+              <Date>2025-05-01</Date>
+              <Date>2025-08-01</Date>
+              <Date>2025-11-01</Date>
+              <Date>2026-02-01</Date>
+              <Date>2026-05-01</Date>
+              <Date>2026-08-01</Date>
+              <Date>2026-11-01</Date>
+              <Date>2027-02-01</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <!-- Historical 9.375% PIK period ended 2021-05-01; 6.875% cash from 2021-05-01 through maturity -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.09375</Rate>
+            <Rate startDate="2021-05-01">0.06875</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

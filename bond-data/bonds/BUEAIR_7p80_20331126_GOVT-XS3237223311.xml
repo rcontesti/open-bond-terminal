@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS3237223311">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- City of Buenos Aires (CABA) Series 13 7.800% Amortizing Notes due 2033-11-26 (BUEAIR 7.80 11/26/33 / BDC33; Reg S) -->
+      <!-- Structure: English law; semi-annual May 26 & Nov 26; 3 annual installments: 33.33% (2031-11-26), 33.33% (2032-11-26), 33.34% (2033-11-26) -->
+      <IssuerId>BUEAIR</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2025-11-26</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33.33% on 2031-11-26 and 33.33% on 2032-11-26 (final 33.34% at 2033-11-26) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2031-11-26">66.67</Notional>
+          <Notional startDate="2032-11-26">33.34</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-11-26</StartDate>
+            <EndDate>2033-11-26</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0780</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

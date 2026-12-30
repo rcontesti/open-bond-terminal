@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US279158AT64">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Ecopetrol S.A. 8.625% Notes due 2029-01-19 (ECOPET 8.625 01/19/29; SEC-registered Global) -->
+      <!-- Note: Bullet (no sinking fund); NY law; long 1st coupon 2024-01-19 then semi-annual Jan 19 & Jul 19; make-whole UST+50bps prior to 2028-12-19, par call thereafter -->
+      <IssuerId>ECOPET</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2023-07-06</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2023-07-06</Date>
+              <Date>2024-01-19</Date>
+              <Date>2024-07-19</Date>
+              <Date>2025-01-19</Date>
+              <Date>2025-07-19</Date>
+              <Date>2026-01-19</Date>
+              <Date>2026-07-19</Date>
+              <Date>2027-01-19</Date>
+              <Date>2027-07-19</Date>
+              <Date>2028-01-19</Date>
+              <Date>2028-07-19</Date>
+              <Date>2029-01-19</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.08625</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

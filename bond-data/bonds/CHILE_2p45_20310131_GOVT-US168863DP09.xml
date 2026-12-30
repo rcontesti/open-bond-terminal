@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US168863DP09">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Chile 2.450% Notes due 2031-01-31 (CHILE 2.45 01/31/31; SEC-registered) -->
+      <!-- Note: Bullet; NY law; long first coupon 2020-05-12 to 2021-01-31, then Jan 31 & Jul 31; par call from 2030-10-31 -->
+      <IssuerId>CHILE</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2020-05-12</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2020-05-12, long first coupon 2021-01-31, then semi-annual Jan 31 & Jul 31 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2020-05-12</Date>
+              <Date>2021-01-31</Date>
+              <Date>2021-07-31</Date>
+              <Date>2022-01-31</Date>
+              <Date>2022-07-31</Date>
+              <Date>2023-01-31</Date>
+              <Date>2023-07-31</Date>
+              <Date>2024-01-31</Date>
+              <Date>2024-07-31</Date>
+              <Date>2025-01-31</Date>
+              <Date>2025-07-31</Date>
+              <Date>2026-01-31</Date>
+              <Date>2026-07-31</Date>
+              <Date>2027-01-31</Date>
+              <Date>2027-07-31</Date>
+              <Date>2028-01-31</Date>
+              <Date>2028-07-31</Date>
+              <Date>2029-01-31</Date>
+              <Date>2029-07-31</Date>
+              <Date>2030-01-31</Date>
+              <Date>2030-07-31</Date>
+              <Date>2031-01-31</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0245</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US15234VAA52">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Centrais Eletricas Brasileiras S.A. - Eletrobras (Axia Energia) 6.500% Senior Notes due 2035-01-11 (ELEBRA 6.5 01/11/35; 144A; Reg S: USP2281VAA81) -->
+      <!-- Note: Bullet; NY law; short 4M 1st coupon 2025-01-11, then semi-annual Jan 11 & Jul 11; make-whole call; par call from 2034-10-11 -->
+      <IssuerId>ELEBRA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-09-11</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2024-09-11</Date>
+              <Date>2025-01-11</Date>
+              <Date>2025-07-11</Date>
+              <Date>2026-01-11</Date>
+              <Date>2026-07-11</Date>
+              <Date>2027-01-11</Date>
+              <Date>2027-07-11</Date>
+              <Date>2028-01-11</Date>
+              <Date>2028-07-11</Date>
+              <Date>2029-01-11</Date>
+              <Date>2029-07-11</Date>
+              <Date>2030-01-11</Date>
+              <Date>2030-07-11</Date>
+              <Date>2031-01-11</Date>
+              <Date>2031-07-11</Date>
+              <Date>2032-01-11</Date>
+              <Date>2032-07-11</Date>
+              <Date>2033-01-11</Date>
+              <Date>2033-07-11</Date>
+              <Date>2034-01-11</Date>
+              <Date>2034-07-11</Date>
+              <Date>2035-01-11</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0650</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

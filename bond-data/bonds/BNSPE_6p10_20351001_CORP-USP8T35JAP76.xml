@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP8T35JAP76">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Scotiabank Peru S.A.A. 6.100% Subordinated Tier 2 Notes due 2035-10-01 (BNSPE V6.1 10/01/35; Reg S; 144A: US80928HAB96) -->
+      <!-- Note: Bullet; NY law; short 1st coupon 2025-07-01 to 2025-10-01, then semi-annual Apr 1 & Oct 1; [FIXED-TO-RESET: resets 2030-10-01 to 5Y UST+230.9bps; modeled at initial fixed rate to maturity] -->
+      <IssuerId>BNSPE</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-07-01</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2025-07-01, short 1st coupon 2025-10-01, then semi-annual Apr 1 & Oct 1 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2025-07-01</Date>
+              <Date>2025-10-01</Date>
+              <Date>2026-04-01</Date>
+              <Date>2026-10-01</Date>
+              <Date>2027-04-01</Date>
+              <Date>2027-10-01</Date>
+              <Date>2028-04-01</Date>
+              <Date>2028-10-01</Date>
+              <Date>2029-04-01</Date>
+              <Date>2029-10-01</Date>
+              <Date>2030-04-01</Date>
+              <Date>2030-10-01</Date>
+              <Date>2031-04-01</Date>
+              <Date>2031-10-01</Date>
+              <Date>2032-04-01</Date>
+              <Date>2032-10-01</Date>
+              <Date>2033-04-01</Date>
+              <Date>2033-10-01</Date>
+              <Date>2034-04-01</Date>
+              <Date>2034-10-01</Date>
+              <Date>2035-04-01</Date>
+              <Date>2035-10-01</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0610</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

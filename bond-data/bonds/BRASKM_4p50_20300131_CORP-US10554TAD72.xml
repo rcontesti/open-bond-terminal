@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US10554TAD72">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Braskem Netherlands Finance B.V. 4.500% Senior Notes due 2030-01-31 (BRASKM 4.5 01/31/30; 144A; Reg S: USN15516AD40) -->
+      <!-- Note: [DEFAULTED since Jun/Aug 2026; trades flat] Contractual: Bullet; NY law; long 1st coupon 2020-07-31 then semi-annual Jan 31 & Jul 31; par call from 2029-10-31 -->
+      <IssuerId>BRASKM</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2019-11-01</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2019-11-01</Date>
+              <Date>2020-07-31</Date>
+              <Date>2021-01-31</Date>
+              <Date>2021-07-31</Date>
+              <Date>2022-01-31</Date>
+              <Date>2022-07-31</Date>
+              <Date>2023-01-31</Date>
+              <Date>2023-07-31</Date>
+              <Date>2024-01-31</Date>
+              <Date>2024-07-31</Date>
+              <Date>2025-01-31</Date>
+              <Date>2025-07-31</Date>
+              <Date>2026-01-31</Date>
+              <Date>2026-07-31</Date>
+              <Date>2027-01-31</Date>
+              <Date>2027-07-31</Date>
+              <Date>2028-01-31</Date>
+              <Date>2028-07-31</Date>
+              <Date>2029-01-31</Date>
+              <Date>2029-07-31</Date>
+              <Date>2030-01-31</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0450</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

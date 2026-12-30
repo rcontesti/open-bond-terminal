@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL67359AA48">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Nexa Resources S.A. 6.500% Senior Unsecured Notes due 2028-01-18 (NEXA 6.50 01/18/28; Reg S; 144A: US65290DAA19) -->
+      <!-- Note: Bullet; NY law; long 1st coupon 2021-01-18 then semi-annual Jan 18 & Jul 18; full early redemption noticed for 2026-12-18 (modeled verbatim to maturity) -->
+      <IssuerId>NEXA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2020-06-18</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2020-06-18</Date>
+              <Date>2021-01-18</Date>
+              <Date>2021-07-18</Date>
+              <Date>2022-01-18</Date>
+              <Date>2022-07-18</Date>
+              <Date>2023-01-18</Date>
+              <Date>2023-07-18</Date>
+              <Date>2024-01-18</Date>
+              <Date>2024-07-18</Date>
+              <Date>2025-01-18</Date>
+              <Date>2025-07-18</Date>
+              <Date>2026-01-18</Date>
+              <Date>2026-07-18</Date>
+              <Date>2027-01-18</Date>
+              <Date>2027-07-18</Date>
+              <Date>2028-01-18</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0650</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

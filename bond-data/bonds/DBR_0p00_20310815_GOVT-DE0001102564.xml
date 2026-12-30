@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="DE0001102564">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Federal Republic of Germany 0.000% Bundesanleihe due 2031-08-15 (DBR 0 08/15/31) -->
+      <!-- Structure: Zero-coupon German sovereign Bund (ORE ZeroCouponFixed); ACT/ACT (ICMA), TARGET T+2. -->
+      <IssuerId>DBR</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>TARGET</Calendar>
+      <IssueDate>2021-06-16</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>ZeroCouponFixed</LegType>
+        <Currency>EUR</Currency>
+        <PaymentConvention>Following</PaymentConvention>
+        <DayCounter>Actual/Actual (ICMA)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>TARGET</Calendar>
+            <Dates>
+              <Date>2021-06-16</Date>
+              <Date>2031-08-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <ZeroCouponFixedLegData>
+          <Rates>
+            <Rate>0.0</Rate>
+          </Rates>
+          <Compounding>Compounded</Compounding>
+          <SubtractNotional>true</SubtractNotional>
+        </ZeroCouponFixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

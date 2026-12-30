@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US760942BD38">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Oriental Republic of Uruguay 4.975% Global Bonds due 2055-04-20 (URUGUA 4.975 04/20/55; SEC Global) -->
+      <!-- Note: NY law; semi-annual Apr 20 & Oct 20; 3 equal annual principal installments (1/3 each) on 2053-04-20, 2054-04-20, 2055-04-20; non-callable -->
+      <IssuerId>URUGUA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2018-04-20</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 1/3 amortization on 2053-04-20 and 2054-04-20 (final 1/3 at 2055-04-20) -->
+        <Notionals>
+          <Notional>100.00000000</Notional>
+          <Notional startDate="2053-04-20">66.66666667</Notional>
+          <Notional startDate="2054-04-20">33.33333333</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2018-04-20</StartDate>
+            <EndDate>2055-04-20</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.04975</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

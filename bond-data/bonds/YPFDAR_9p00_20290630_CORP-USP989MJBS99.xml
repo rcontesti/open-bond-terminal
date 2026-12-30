@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP989MJBS99">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- YPF S.A. Class XVII 2.500%/9.000% Step-Up Senior Notes due 2029-06-30 (YPFDAR 9 06/30/29 / YMCIO; Reg S; 144A: US984245AV29) -->
+      <!-- Note: NY law; short 1st coupon 2021-06-30 then Jun 30 & Dec 30; step-up 2.50% to 9.00% from 2023-01-01; 7 equal (1/7) semi-annual amortizations 2026-06-30 to 2029-06-30; par call from 2028-12-30 -->
+      <IssuerId>YPFDAR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2021-02-12</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after each 1/7 (14.28571429%) semi-annual installment 2026-06-30 through 2029-06-30 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2026-06-30">85.71428571</Notional>
+          <Notional startDate="2026-12-30">71.42857143</Notional>
+          <Notional startDate="2027-06-30">57.14285714</Notional>
+          <Notional startDate="2027-12-30">42.85714286</Notional>
+          <Notional startDate="2028-06-30">28.57142857</Notional>
+          <Notional startDate="2028-12-30">14.28571429</Notional>
+        </Notionals>
+        <!-- Issue 2021-02-12, short 1st coupon 2021-06-30, then semi-annual Jun 30 & Dec 30 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2021-02-12</Date>
+              <Date>2021-06-30</Date>
+              <Date>2021-12-30</Date>
+              <Date>2022-06-30</Date>
+              <Date>2022-12-30</Date>
+              <Date>2023-06-30</Date>
+              <Date>2023-12-30</Date>
+              <Date>2024-06-30</Date>
+              <Date>2024-12-30</Date>
+              <Date>2025-06-30</Date>
+              <Date>2025-12-30</Date>
+              <Date>2026-06-30</Date>
+              <Date>2026-12-30</Date>
+              <Date>2027-06-30</Date>
+              <Date>2027-12-30</Date>
+              <Date>2028-06-30</Date>
+              <Date>2028-12-30</Date>
+              <Date>2029-06-30</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <!-- Step-up: 2.50% through 2022-12-31, 9.00% from 2023-01-01 through 2029-06-30 -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0250</Rate>
+            <Rate startDate="2022-12-30">0.0900</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

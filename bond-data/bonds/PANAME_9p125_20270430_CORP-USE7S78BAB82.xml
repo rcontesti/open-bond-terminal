@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USE7S78BAB82">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Pan American Energy, S.L., Sucursal Argentina Class 12 9.125% Senior Secured Notes due 2027-04-30 (PANAME 9.125 04/30/27; PNDCO; Reg S; 144A: US69784DAB47) -->
+      <!-- Note: NY law; semi-annual Apr 30 & Oct 30; 5 equal 20% semi-annual amortizations 2025-04-30 to 2027-04-30 (make-whole call; modeled to maturity) -->
+      <IssuerId>PANAME</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2021-04-30</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after each 20% semi-annual installment 2025-04-30 through 2027-04-30 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2025-04-30">80.00</Notional>
+          <Notional startDate="2025-10-30">60.00</Notional>
+          <Notional startDate="2026-04-30">40.00</Notional>
+          <Notional startDate="2026-10-30">20.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2021-04-30</StartDate>
+            <EndDate>2027-04-30</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.09125</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

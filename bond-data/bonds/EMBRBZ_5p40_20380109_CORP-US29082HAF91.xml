@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US29082HAF91">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Embraer Netherlands Finance B.V. 5.400% Senior Unsecured Notes due 2038-01-09 (EMBRBZ 5.4 01/09/38; SEC Global) -->
+      <!-- Note: Bullet; NY law; semi-annual Jan 9 & Jul 9 (short 1st coupon 2026-01-09); make-whole call at T+20bps prior to 2037-10-09; par call on or after 2037-10-09 (modeled to maturity) -->
+      <IssuerId>EMBRBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-10-09</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2025-10-09, short 1st coupon 2026-01-09, then semi-annual Jan 9 & Jul 9 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2025-10-09</Date>
+              <Date>2026-01-09</Date>
+              <Date>2026-07-09</Date>
+              <Date>2027-01-09</Date>
+              <Date>2027-07-09</Date>
+              <Date>2028-01-09</Date>
+              <Date>2028-07-09</Date>
+              <Date>2029-01-09</Date>
+              <Date>2029-07-09</Date>
+              <Date>2030-01-09</Date>
+              <Date>2030-07-09</Date>
+              <Date>2031-01-09</Date>
+              <Date>2031-07-09</Date>
+              <Date>2032-01-09</Date>
+              <Date>2032-07-09</Date>
+              <Date>2033-01-09</Date>
+              <Date>2033-07-09</Date>
+              <Date>2034-01-09</Date>
+              <Date>2034-07-09</Date>
+              <Date>2035-01-09</Date>
+              <Date>2035-07-09</Date>
+              <Date>2036-01-09</Date>
+              <Date>2036-07-09</Date>
+              <Date>2037-01-09</Date>
+              <Date>2037-07-09</Date>
+              <Date>2038-01-09</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0540</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

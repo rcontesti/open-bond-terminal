@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL9467UAE75">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Unigel Luxembourg S.A. 11.00%/12.00% Senior Secured PIK Toggle Notes due 2028-12-31 (UNIGEL 11 12/31/28; New 2L; Reg S; 144A: US904752AD40) -->
+      <!-- Note: [DEFAULTED / IN JUDICIAL RECOVERY since 2025-10-08; trades flat] NY law; 2L secured bullet; quarterly Mar 31/Jun 30/Sep 30/Dec 31 (short 1st coupon 2025-03-31); 11.00% cash / 12.00% PIK toggle through 2025-12-31 (capitalized), mandatory 11.00% cash thereafter (modeled at 11.00% cash rate); make-whole T+50bps or 101% prior to 2026-03-31 -->
+      <IssuerId>UNIGEL</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-01-30</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2025-01-30, short 1st coupon 2025-03-31, then quarterly Mar 31 / Jun 30 / Sep 30 / Dec 31 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>3M</Tenor>
+            <Dates>
+              <Date>2025-01-30</Date>
+              <Date>2025-03-31</Date>
+              <Date>2025-06-30</Date>
+              <Date>2025-09-30</Date>
+              <Date>2025-12-31</Date>
+              <Date>2026-03-31</Date>
+              <Date>2026-06-30</Date>
+              <Date>2026-09-30</Date>
+              <Date>2026-12-31</Date>
+              <Date>2027-03-31</Date>
+              <Date>2027-06-30</Date>
+              <Date>2027-09-30</Date>
+              <Date>2027-12-31</Date>
+              <Date>2028-03-31</Date>
+              <Date>2028-06-30</Date>
+              <Date>2028-09-30</Date>
+              <Date>2028-12-31</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.1100</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USN15516AF97">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Braskem Netherlands Finance B.V. 12.004% (ex-8.500%) Subordinated Resettable Fixed Rate Notes due 2081-01-23 (BRASKM V12.004 01/23/81; Reg S; 144A: US10554TAF21) -->
+      <!-- Note: [DEFAULTED Aug 2026; out-of-court restructuring] [FIXED-TO-RESET: reset 2026-01-23 from 8.500% to 12.004% (5Y UST+822bps); resets every 5Y from 2031-01-23; modeled at 12.004% to maturity] Bullet; NY law; deferrable coupons -->
+      <!-- RESET-CMT: index=USD-CMT-5Y first_reset=2031-01-23 spread_bps=822.0 tenor=5Y step_up_bps=25.0 step_up_date=2046-01-23 -->
+      <IssuerId>BRASKM</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2020-07-23</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2020-07-23</StartDate>
+            <EndDate>2081-01-23</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <!-- Initial 8.500% (2020-07-23 to 2026-01-23), reset on 2026-01-23 to 12.004% (modeled to maturity; next reset 2031-01-23) -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0850</Rate>
+            <Rate startDate="2026-01-23">0.12004</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

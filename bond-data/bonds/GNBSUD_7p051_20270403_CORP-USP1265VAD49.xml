@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP1265VAD49">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Banco GNB Sudameris S.A. 7.051% (ex-6.50%) Tier 2 Subordinated Reset Notes due 2027-04-03 (GNBSUD V7.051 04/03/27; Reg S; 144A: US059593AC70) -->
+      <!-- Note: Bullet 10NC5 resettable Tier 2; initial 6.50% reset once on 2022-04-03 (5Y UST + spread) to fixed 7.051% until maturity -->
+      <IssuerId>GNBSUD</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2017-04-03</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2017-04-03</StartDate>
+            <EndDate>2027-04-03</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <!-- Initial 6.50% (2017-2022), reset on 2022-04-03 to 7.051% fixed through 2027-04-03 -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0650</Rate>
+            <Rate startDate="2022-04-03">0.07051</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

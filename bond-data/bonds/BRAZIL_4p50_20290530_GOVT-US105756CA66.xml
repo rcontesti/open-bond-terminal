@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US105756CA66">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Federative Republic of Brazil 4.500% Global Bonds due 2029-05-30 (BRAZIL 4.50 05/30/29; SEC-registered) -->
+      <!-- Note: Bullet; NY law; semi-annual May 30 & Nov 30, 30/360 (Bond Basis); long 1st coupon 2019-11-30 -->
+      <IssuerId>BRAZIL</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2019-03-28</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2019-03-28</Date>
+              <Date>2019-11-30</Date>
+              <Date>2020-05-30</Date>
+              <Date>2020-11-30</Date>
+              <Date>2021-05-30</Date>
+              <Date>2021-11-30</Date>
+              <Date>2022-05-30</Date>
+              <Date>2022-11-30</Date>
+              <Date>2023-05-30</Date>
+              <Date>2023-11-30</Date>
+              <Date>2024-05-30</Date>
+              <Date>2024-11-30</Date>
+              <Date>2025-05-30</Date>
+              <Date>2025-11-30</Date>
+              <Date>2026-05-30</Date>
+              <Date>2026-11-30</Date>
+              <Date>2027-05-30</Date>
+              <Date>2027-11-30</Date>
+              <Date>2028-05-30</Date>
+              <Date>2028-11-30</Date>
+              <Date>2029-05-30</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0450</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP8405QAA78">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Samarco Mineracao S.A. (Em Recuperacao Judicial) 9.000%/9.250%/9.500% Step-Up Senior Unsecured Notes due 2031-06-30 (SAMMIN 9.0 06/30/31; Reg S; 144A: US79588YAA73) -->
+      <!-- Note: Bullet; NY law; quarterly Mar 30/Jun 30/Sep 30/Dec 30 (long 1st cpn 2024-03-30 at 9.049% PIK); 9.00% thru 2027 (2024-25 100% PIK; 2026 4% cash/5% PIK; 2027 5.5% cash/3.5% PIK), 9.25% cash 2028-29, 9.50% cash 2030-31 (modeled at total coupon rate; callable) -->
+      <IssuerId>SAMMIN</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2023-12-01</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2023-12-01, long 1st coupon 2024-03-30, then quarterly Mar 30 / Jun 30 / Sep 30 / Dec 30 through 2031-06-30 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>3M</Tenor>
+            <Dates>
+              <Date>2023-12-01</Date>
+              <Date>2024-03-30</Date>
+              <Date>2024-06-30</Date>
+              <Date>2024-09-30</Date>
+              <Date>2024-12-30</Date>
+              <Date>2025-03-30</Date>
+              <Date>2025-06-30</Date>
+              <Date>2025-09-30</Date>
+              <Date>2025-12-30</Date>
+              <Date>2026-03-30</Date>
+              <Date>2026-06-30</Date>
+              <Date>2026-09-30</Date>
+              <Date>2026-12-30</Date>
+              <Date>2027-03-30</Date>
+              <Date>2027-06-30</Date>
+              <Date>2027-09-30</Date>
+              <Date>2027-12-30</Date>
+              <Date>2028-03-30</Date>
+              <Date>2028-06-30</Date>
+              <Date>2028-09-30</Date>
+              <Date>2028-12-30</Date>
+              <Date>2029-03-30</Date>
+              <Date>2029-06-30</Date>
+              <Date>2029-09-30</Date>
+              <Date>2029-12-30</Date>
+              <Date>2030-03-30</Date>
+              <Date>2030-06-30</Date>
+              <Date>2030-09-30</Date>
+              <Date>2030-12-30</Date>
+              <Date>2031-03-30</Date>
+              <Date>2031-06-30</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <!-- Step-up: 9.049% (1st cpn) -> 9.000% (Mar 2024-Dec 2027) -> 9.250% (2028-2029) -> 9.500% (2030-Jun 2031) -->
+          <Rates>
+            <Rate>0.09049</Rate>
+            <Rate startDate="2024-03-30">0.0900</Rate>
+            <Rate startDate="2027-12-30">0.0925</Rate>
+            <Rate startDate="2029-12-30">0.0950</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

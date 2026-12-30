@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL4441RAC09">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- GOL Finance S.A. 8.000% Senior Secured Notes due 2026-06-30 (GOLLBZ 8 06/30/26; Reg S; 144A: US36254VAC28) -->
+      <!-- Note: Bullet; NY law; long 1st coupon 2021-06-30 then Jun 30 & Dec 30; callable from 2022-12-24; [DEFAULTED Jan 2024 Ch. 11; restructured Jun 2025; MATURED 2026-06-30] -->
+      <IssuerId>GOLLBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2020-12-23</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2020-12-23</Date>
+              <Date>2021-06-30</Date>
+              <Date>2021-12-30</Date>
+              <Date>2022-06-30</Date>
+              <Date>2022-12-30</Date>
+              <Date>2023-06-30</Date>
+              <Date>2023-12-30</Date>
+              <Date>2024-06-30</Date>
+              <Date>2024-12-30</Date>
+              <Date>2025-06-30</Date>
+              <Date>2025-12-30</Date>
+              <Date>2026-06-30</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0800</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

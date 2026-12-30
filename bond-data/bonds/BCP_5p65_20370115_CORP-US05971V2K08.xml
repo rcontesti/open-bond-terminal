@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US05971V2K08">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Banco de Crédito del Perú S.A. 5.650% Subordinated Tier 2 Fixed-to-Reset Notes due 2037-01-15 (BCP V5.65 01/15/37; Reg S; 144A: US05971U2K26; FIGI BBG01XV20676) -->
+      <!-- Note: Bullet; NY law; short 1st coupon 2026-01-15 then Jan 15 & Jul 15; 1st call 2031-10-15 at par; [FIXED-TO-RESET: resets 2032-01-15 to 5Y UST+196bps; modeled at initial fixed rate to maturity] -->
+      <IssuerId>BCP</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-10-15</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2025-10-15</Date>
+              <Date>2026-01-15</Date>
+              <Date>2026-07-15</Date>
+              <Date>2027-01-15</Date>
+              <Date>2027-07-15</Date>
+              <Date>2028-01-15</Date>
+              <Date>2028-07-15</Date>
+              <Date>2029-01-15</Date>
+              <Date>2029-07-15</Date>
+              <Date>2030-01-15</Date>
+              <Date>2030-07-15</Date>
+              <Date>2031-01-15</Date>
+              <Date>2031-07-15</Date>
+              <Date>2032-01-15</Date>
+              <Date>2032-07-15</Date>
+              <Date>2033-01-15</Date>
+              <Date>2033-07-15</Date>
+              <Date>2034-01-15</Date>
+              <Date>2034-07-15</Date>
+              <Date>2035-01-15</Date>
+              <Date>2035-07-15</Date>
+              <Date>2036-01-15</Date>
+              <Date>2036-07-15</Date>
+              <Date>2037-01-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0565</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

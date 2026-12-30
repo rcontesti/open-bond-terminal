@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US86964WAJ18">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Suzano Austria GmbH 4.000% (ex-3.750%) Sustainability-Linked Global Notes due 2031-01-15 (SUZANO 4 01/15/31; SEC Global) -->
+      <!-- Note: Bullet SLB; NY law; short 1st coupon 2021-01-15, semi-annual Jan 15 & Jul 15; SLB +25bps step-up TRIGGERED (missed 2025 GHG SPT): 3.750% -> 4.000% eff. 2026-07-16 (first 4.000% payment 2027-01-15); par call 2030-10-15 -->
+      <IssuerId>SUZANO</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2020-09-14</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2020-09-14</Date>
+              <Date>2021-01-15</Date>
+              <Date>2021-07-15</Date>
+              <Date>2022-01-15</Date>
+              <Date>2022-07-15</Date>
+              <Date>2023-01-15</Date>
+              <Date>2023-07-15</Date>
+              <Date>2024-01-15</Date>
+              <Date>2024-07-15</Date>
+              <Date>2025-01-15</Date>
+              <Date>2025-07-15</Date>
+              <Date>2026-01-15</Date>
+              <Date>2026-07-15</Date>
+              <Date>2027-01-15</Date>
+              <Date>2027-07-15</Date>
+              <Date>2028-01-15</Date>
+              <Date>2028-07-15</Date>
+              <Date>2029-01-15</Date>
+              <Date>2029-07-15</Date>
+              <Date>2030-01-15</Date>
+              <Date>2030-07-15</Date>
+              <Date>2031-01-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <!-- Initial 3.750% through 2026-07-15 payment; SLB +25bps step-up triggered to 4.000% for periods from 2026-07-15 (first 4.000% payment 2027-01-15) -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0375</Rate>
+            <Rate startDate="2026-07-15">0.0400</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

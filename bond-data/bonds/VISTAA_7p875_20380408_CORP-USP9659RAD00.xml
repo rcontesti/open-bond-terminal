@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP9659RAD00">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Vista Energy Argentina S.A.U. Class XXXI 7.875% Senior Notes due 2038-04-08 (VISTAA 7.875 04/08/38 / VSCXD; Reg S; 144A: US92841RAC43) -->
+      <!-- Note: NY law; 33%/33%/34% annual amort on 2036-04-08, 2037-04-08, 2038-04-08; semi-annual Apr 8 & Oct 8; callable from 2031-04-08 at 103.938 (modeled to maturity) -->
+      <IssuerId>VISTAA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2026-04-08</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33% on 2036-04-08 and 33% on 2037-04-08 (final 34% at 2038-04-08) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2036-04-08">67.00</Notional>
+          <Notional startDate="2037-04-08">34.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2026-04-08</StartDate>
+            <EndDate>2038-04-08</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.07875</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

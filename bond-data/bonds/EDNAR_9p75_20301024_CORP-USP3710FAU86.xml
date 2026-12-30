@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP3710FAU86">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Empresa Distribuidora y Comercializadora Norte S.A. (Edenor) Class 7 9.750% Senior Notes due 2030-10-24 (EDNAR 9.75 10/24/30; BYMA: DNC7O; Reg S; 144A: US29244AAM45) -->
+      <!-- Note: NY law; semi-annual Apr 24 & Oct 24; amortizes 33.33%/33.33%/33.34% on 2028-10-24, 2029-10-24, 2030-10-24; callable; partial Apr 2026 tender offer -->
+      <IssuerId>EDNAR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-10-24</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33.33% on 2028-10-24 and 33.33% on 2029-10-24 (final 33.34% at 2030-10-24) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2028-10-24">66.67</Notional>
+          <Notional startDate="2029-10-24">33.34</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-10-24</StartDate>
+            <EndDate>2030-10-24</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0975</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

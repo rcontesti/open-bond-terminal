@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2798262999">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- CAF (Andean Dev Corp) 7.500% INR-Denominated / USD-Settled Notes due 2030-04-08 -->
+      <!-- Structure: Dual-Currency / FX-Linked Eurobond (ORE native LegData/Indexings; INR cashflows settled in USD via FX-ECB-USD-INR) -->
+      <IssuerId>CAF</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2024-04-08</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>INR</Currency>
+        <PaymentConvention>Following</PaymentConvention>
+        <DayCounter>30/360</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-04-08</StartDate>
+            <EndDate>2030-04-08</EndDate>
+            <Tenor>1Y</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.075000</Rate>
+          </Rates>
+        </FixedLegData>
+        <Indexings>
+          <Indexing>
+            <Index>FX-ECB-USD-INR</Index>
+            <FixingDays>5</FixingDays>
+            <FixingCalendar>US</FixingCalendar>
+          </Indexing>
+        </Indexings>
+      </LegData>
+      <SubType>SUPRA</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

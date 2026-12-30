@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USA4S42PAA32">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- LD Celulose International GmbH 7.950% Senior Secured Green Notes due 2032-01-26 (LNZAV 7.95 01/26/32; Reg S; 144A: US50206BAA08) -->
+      <!-- Note: Bullet; NY law; short 1st coupon 2024-10-03 to 2025-01-26, then semi-annual Jan 26 & Jul 26; callable from 2028-01-26 (modeled to maturity) -->
+      <IssuerId>LNZAV</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-10-03</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2024-10-03</Date>
+              <Date>2025-01-26</Date>
+              <Date>2025-07-26</Date>
+              <Date>2026-01-26</Date>
+              <Date>2026-07-26</Date>
+              <Date>2027-01-26</Date>
+              <Date>2027-07-26</Date>
+              <Date>2028-01-26</Date>
+              <Date>2028-07-26</Date>
+              <Date>2029-01-26</Date>
+              <Date>2029-07-26</Date>
+              <Date>2030-01-26</Date>
+              <Date>2030-07-26</Date>
+              <Date>2031-01-26</Date>
+              <Date>2031-07-26</Date>
+              <Date>2032-01-26</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0795</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP7000TAA27">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- MSU Green Energy S.A. Class 4 9.750% Senior Secured Green Notes due 2036-06-16 (MSUGEN 9.75 06/16/36; BYMA: EAC4O/EAC4D; Reg S; 144A: US55375GAA31) -->
+      <!-- Note: NY law; semi-annual Jun 16 & Dec 16; amortizes 33%/33%/34% on Jun 16 of 2034/2035/2036; callable from 2030-06-16 (modeled to maturity) -->
+      <IssuerId>MSUGEN</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2026-06-16</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33% installments on 2034-06-16 and 2035-06-16, with 34% final redemption on 2036-06-16 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2034-06-16">67.00</Notional>
+          <Notional startDate="2035-06-16">34.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2026-06-16</StartDate>
+            <EndDate>2036-06-16</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0975</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

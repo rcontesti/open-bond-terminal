@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL6388GAB60">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Millicom International Cellular S.A. 5.125% Senior Notes due 2028-01-15 (TIGO 5.125 01/15/28; Reg S; 144A: US600814AN71; FIGI BBG00HP9XS70) -->
+      <!-- Note: Bullet; NY law; short 1st coupon 2018-01-15 then Jan 15 & Jul 15; callable from 2023-01-15 at 102.563 stepping down to par -->
+      <IssuerId>TIGO</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2017-09-20</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2017-09-20</Date>
+              <Date>2018-01-15</Date>
+              <Date>2018-07-15</Date>
+              <Date>2019-01-15</Date>
+              <Date>2019-07-15</Date>
+              <Date>2020-01-15</Date>
+              <Date>2020-07-15</Date>
+              <Date>2021-01-15</Date>
+              <Date>2021-07-15</Date>
+              <Date>2022-01-15</Date>
+              <Date>2022-07-15</Date>
+              <Date>2023-01-15</Date>
+              <Date>2023-07-15</Date>
+              <Date>2024-01-15</Date>
+              <Date>2024-07-15</Date>
+              <Date>2025-01-15</Date>
+              <Date>2025-07-15</Date>
+              <Date>2026-01-15</Date>
+              <Date>2026-07-15</Date>
+              <Date>2027-01-15</Date>
+              <Date>2027-07-15</Date>
+              <Date>2028-01-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.05125</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

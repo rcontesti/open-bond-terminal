@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS3283442112">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Ecuador 9.250% Senior Unsecured Notes due 2039-01-29 (ECUA 9.25 01/29/39; Reg S; 144A: XS3283442625) -->
+      <!-- Note: NY law; 30/360; semi-annual Jan 29 & Jul 29; 33.3%/33.3%/33.4% amort on 2037-01-29, 2038-01-29, 2039-01-29; make-whole call UST+50bps -->
+      <IssuerId>ECUA</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2026-01-29</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33.3% amortization on 2037-01-29 and 33.3% on 2038-01-29 (final 33.4% at 2039-01-29) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2037-01-29">66.70</Notional>
+          <Notional startDate="2038-01-29">33.40</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2026-01-29</StartDate>
+            <EndDate>2039-01-29</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0925</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

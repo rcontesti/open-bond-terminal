@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL4441RAL08">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- GOL Finance S.A. 14.375% First Lien Senior Secured Exit Notes due 2030-06-06 (GOLLBZ 14.375 06/06/30; Reg S; 144A: US36254VAN82) -->
+      <!-- Note: Bullet; NY law; quarterly Mar 15, Jun 15, Sep 15 & Dec 15 (long 1st coupon 2025-09-15; short final stub 2030-06-06); callable (modeled to maturity) -->
+      <IssuerId>GOLLBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-06-06</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>3M</Tenor>
+            <Dates>
+              <Date>2025-06-06</Date>
+              <Date>2025-09-15</Date>
+              <Date>2025-12-15</Date>
+              <Date>2026-03-15</Date>
+              <Date>2026-06-15</Date>
+              <Date>2026-09-15</Date>
+              <Date>2026-12-15</Date>
+              <Date>2027-03-15</Date>
+              <Date>2027-06-15</Date>
+              <Date>2027-09-15</Date>
+              <Date>2027-12-15</Date>
+              <Date>2028-03-15</Date>
+              <Date>2028-06-15</Date>
+              <Date>2028-09-15</Date>
+              <Date>2028-12-15</Date>
+              <Date>2029-03-15</Date>
+              <Date>2029-06-15</Date>
+              <Date>2029-09-15</Date>
+              <Date>2029-12-15</Date>
+              <Date>2030-03-15</Date>
+              <Date>2030-06-06</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.14375</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

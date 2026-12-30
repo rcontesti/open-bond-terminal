@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP1905CJX94">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- BRF S.A. 4.875% Senior Notes due 2030-01-24 (BRFSBZ 4.875 01/24/30; Reg S; 144A: US10552TAG22) -->
+      <!-- Note: Bullet; NY law; short 4M 1st coupon 2019-09-24 to 2020-01-24, then semi-annual Jan 24 & Jul 24; make-whole callable (modeled to maturity) -->
+      <IssuerId>BRFSBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2019-09-24</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2019-09-24</Date>
+              <Date>2020-01-24</Date>
+              <Date>2020-07-24</Date>
+              <Date>2021-01-24</Date>
+              <Date>2021-07-24</Date>
+              <Date>2022-01-24</Date>
+              <Date>2022-07-24</Date>
+              <Date>2023-01-24</Date>
+              <Date>2023-07-24</Date>
+              <Date>2024-01-24</Date>
+              <Date>2024-07-24</Date>
+              <Date>2025-01-24</Date>
+              <Date>2025-07-24</Date>
+              <Date>2026-01-24</Date>
+              <Date>2026-07-24</Date>
+              <Date>2027-01-24</Date>
+              <Date>2027-07-24</Date>
+              <Date>2028-01-24</Date>
+              <Date>2028-07-24</Date>
+              <Date>2029-01-24</Date>
+              <Date>2029-07-24</Date>
+              <Date>2030-01-24</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.04875</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

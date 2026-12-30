@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US105756CG37">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Federative Republic of Brazil 6.250% Global Bonds due 2031-03-18 (BRAZIL 6.25 03/18/31; SEC-registered) -->
+      <!-- Note: Bullet; NY law; semi-annual Mar 18 & Sep 18, 30/360 (Bond Basis); Sustainable Bond; short 1st coupon 2024-03-18 -->
+      <IssuerId>BRAZIL</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2023-11-20</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2023-11-20</Date>
+              <Date>2024-03-18</Date>
+              <Date>2024-09-18</Date>
+              <Date>2025-03-18</Date>
+              <Date>2025-09-18</Date>
+              <Date>2026-03-18</Date>
+              <Date>2026-09-18</Date>
+              <Date>2027-03-18</Date>
+              <Date>2027-09-18</Date>
+              <Date>2028-03-18</Date>
+              <Date>2028-09-18</Date>
+              <Date>2029-03-18</Date>
+              <Date>2029-09-18</Date>
+              <Date>2030-03-18</Date>
+              <Date>2030-09-18</Date>
+              <Date>2031-03-18</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0625</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

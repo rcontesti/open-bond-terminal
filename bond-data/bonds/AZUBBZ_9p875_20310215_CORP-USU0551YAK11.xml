@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USU0551YAK11">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Azul Secured Finance LLP 9.875% Senior Secured Notes due 2031-02-15 (AZUBBZ 9.875 02/15/31; Reg S; 144A: US05501WAJ18) -->
+      <!-- Note: Bullet; NY law; semi-annual Feb 15 & Aug 15, long 1st cpn 2026-08-15; callable 2028-02-15 at 104.938, 2029 at 102.469, par 2030-02-15 -->
+      <IssuerId>AZUBBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2026-02-06</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2026-02-06</Date>
+              <Date>2026-08-15</Date>
+              <Date>2027-02-15</Date>
+              <Date>2027-08-15</Date>
+              <Date>2028-02-15</Date>
+              <Date>2028-08-15</Date>
+              <Date>2029-02-15</Date>
+              <Date>2029-08-15</Date>
+              <Date>2030-02-15</Date>
+              <Date>2030-08-15</Date>
+              <Date>2031-02-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.09875</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

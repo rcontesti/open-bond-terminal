@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2285181074">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- IBRD (World Bank) 5.750% BRL-Denominated / USD-Settled Notes due 2028-01-14 (BCB PTAX) -->
+      <!-- Structure: Dual-Currency / FX-Linked Eurobond (ORE native LegData/Indexings; BRL cashflows settled in USD via FX-BCB-USD-BRL) -->
+      <IssuerId>IBRD</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2020-11-24</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>BRL</Currency>
+        <PaymentConvention>Following</PaymentConvention>
+        <DayCounter>Actual/Actual (ICMA)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2020-11-24</StartDate>
+            <EndDate>2028-01-14</EndDate>
+            <Tenor>1Y</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+            <FirstDate>2022-01-14</FirstDate>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.057500</Rate>
+          </Rates>
+        </FixedLegData>
+        <Indexings>
+          <Indexing>
+            <Index>FX-BCB-USD-BRL</Index>
+            <FixingDays>5</FixingDays>
+            <FixingCalendar>US</FixingCalendar>
+          </Indexing>
+        </Indexings>
+      </LegData>
+      <SubType>SUPRA</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US715638DF60">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Peru 2.783% U.S. Dollar-Denominated Global Bonds due 2031-01-23 (PERU 2.783 01/23/31) -->
+      <!-- Note: Bullet; NY law; short 1st coupon 2020-07-23 then Jan 23 & Jul 23; MW call UST+35bps prior to 2030-10-23, par call thereafter -->
+      <IssuerId>PERU</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2020-04-23</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2020-04-23, short 1st coupon 2020-07-23, then semi-annual Jan 23 & Jul 23 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2020-04-23</Date>
+              <Date>2020-07-23</Date>
+              <Date>2021-01-23</Date>
+              <Date>2021-07-23</Date>
+              <Date>2022-01-23</Date>
+              <Date>2022-07-23</Date>
+              <Date>2023-01-23</Date>
+              <Date>2023-07-23</Date>
+              <Date>2024-01-23</Date>
+              <Date>2024-07-23</Date>
+              <Date>2025-01-23</Date>
+              <Date>2025-07-23</Date>
+              <Date>2026-01-23</Date>
+              <Date>2026-07-23</Date>
+              <Date>2027-01-23</Date>
+              <Date>2027-07-23</Date>
+              <Date>2028-01-23</Date>
+              <Date>2028-07-23</Date>
+              <Date>2029-01-23</Date>
+              <Date>2029-07-23</Date>
+              <Date>2030-01-23</Date>
+              <Date>2030-07-23</Date>
+              <Date>2031-01-23</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.02783</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

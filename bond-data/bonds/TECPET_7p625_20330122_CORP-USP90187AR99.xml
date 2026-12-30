@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP90187AR99">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Tecpetrol S.A. Class 10 7.625% Senior Unsecured Notes due 2033-01-22 (TECPET 7.625 01/22/33; local TTCAD/TTCAO; Reg S; 144A: US87876TAG94) -->
+      <!-- Note: NY law; 33%/33%/34% annual amort on 2031-01-22, 2032-01-22, 2033-01-22; semi-annual Jan 22 & Jul 22; callable from 2028-01-22 at 103.813 (par 2030-01-22) -->
+      <IssuerId>TECPET</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-01-22</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33% on 2031-01-22 and 33% on 2032-01-22 (final 34% at 2033-01-22) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2031-01-22">67.00</Notional>
+          <Notional startDate="2032-01-22">34.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-01-22</StartDate>
+            <EndDate>2033-01-22</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.07625</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

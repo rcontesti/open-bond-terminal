@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS3480669517">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- GlaxoSmithKline Capital PLC Senior Unsecured FRN due 2028-03-07 (GSK FLR 03/07/28; 3M EURIBOR + 30 bps) -->
+      <!-- Note: Bullet; 3M EURIBOR in advance + 30 bps, 2 TARGET fixing days, quarterly Mar/Jun/Sep/Dec 7, ACT/360, 0% floor -->
+      <IssuerId>GSK</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>TARGET</Calendar>
+      <IssueDate>2026-09-07</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Floating</LegType>
+        <Currency>EUR</Currency>
+        <PaymentConvention>ModifiedFollowing</PaymentConvention>
+        <DayCounter>A360</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2026-09-07</StartDate>
+            <EndDate>2028-03-07</EndDate>
+            <Tenor>3M</Tenor>
+            <Calendar>TARGET</Calendar>
+            <Convention>ModifiedFollowing</Convention>
+            <TermConvention>ModifiedFollowing</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FloatingLegData>
+          <Index>EUR-EURIBOR-3M</Index>
+          <IsInArrears>false</IsInArrears>
+          <FixingDays>2</FixingDays>
+          <Spreads>
+            <Spread>0.0030</Spread>
+          </Spreads>
+          <Floors>
+            <Floor>0.00</Floor>
+          </Floors>
+          <Gearings>
+            <Gearing>1.0</Gearing>
+          </Gearings>
+        </FloatingLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

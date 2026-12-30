@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP989MJBU46">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- YPF S.A. Class XXVIII 9.500% Senior Secured Export-Backed Notes due 2031-01-17 (YPFDAR 9.5 01/17/31; Reg S; 144A: US984245AX84) -->
+      <!-- Note: NY law; 10 equal 10% semi-annual amortizations 2026-07-17 to 2031-01-17; par call from 2030-10-17 -->
+      <IssuerId>YPFDAR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-01-17</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after each 10% installment starting 2026-07-17 through 2031-01-17 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2026-07-17">90.00</Notional>
+          <Notional startDate="2027-01-17">80.00</Notional>
+          <Notional startDate="2027-07-17">70.00</Notional>
+          <Notional startDate="2028-01-17">60.00</Notional>
+          <Notional startDate="2028-07-17">50.00</Notional>
+          <Notional startDate="2029-01-17">40.00</Notional>
+          <Notional startDate="2029-07-17">30.00</Notional>
+          <Notional startDate="2030-01-17">20.00</Notional>
+          <Notional startDate="2030-07-17">10.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-01-17</StartDate>
+            <EndDate>2031-01-17</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0950</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

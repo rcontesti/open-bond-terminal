@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="AR0228143829">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- S.A. San Miguel A.G.I.C.I. y F. Series XII 9.500% Senior Unsecured Notes due 2027-02-06 (SASAAR 9.5 02/06/27; BYMA: SNSDO/SNSDD; FIGI BBG01S7XN163) [EXCHANGED 2026-01-14] -->
+      <!-- Structure: Argentine law; bullet; semi-annual Feb 6 & Aug 6; Actual/365 (Fixed); ~89.4% exchanged 2026-01-14 into Series XIII 8.0% due Jul 2029 (original terms preserved) -->
+      <IssuerId>SASAAR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>AR</Calendar>
+      <IssueDate>2025-02-06</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>Actual/365 (Fixed)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-02-06</StartDate>
+            <EndDate>2027-02-06</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0950</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

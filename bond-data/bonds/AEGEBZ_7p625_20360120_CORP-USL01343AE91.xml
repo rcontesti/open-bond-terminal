@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL01343AE91">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Aegea Finance S.a r.l. 7.625% Blue Senior Unsecured Notes due 2036-01-20 (AEGEBZ 7.625 01/20/36; Reg S; 144A: US00775CAE66; FIGI BBG01XL79PB0) -->
+      <!-- Note: Bullet; NY law; Blue Bond (no SLB step-up); long 1st coupon 2026-07-20 then Jan 20 & Jul 20; callable from 2031-01-20 at 103.8125 -->
+      <IssuerId>AEGEBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-10-06</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2025-10-06</Date>
+              <Date>2026-07-20</Date>
+              <Date>2027-01-20</Date>
+              <Date>2027-07-20</Date>
+              <Date>2028-01-20</Date>
+              <Date>2028-07-20</Date>
+              <Date>2029-01-20</Date>
+              <Date>2029-07-20</Date>
+              <Date>2030-01-20</Date>
+              <Date>2030-07-20</Date>
+              <Date>2031-01-20</Date>
+              <Date>2031-07-20</Date>
+              <Date>2032-01-20</Date>
+              <Date>2032-07-20</Date>
+              <Date>2033-01-20</Date>
+              <Date>2033-07-20</Date>
+              <Date>2034-01-20</Date>
+              <Date>2034-07-20</Date>
+              <Date>2035-01-20</Date>
+              <Date>2035-07-20</Date>
+              <Date>2036-01-20</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.07625</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

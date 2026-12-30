@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="NO0013243766">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- DNO ASA 9.250% Senior Unsecured Callable Bonds due 2029-06-04 (DNONO 9.25 06/04/29; Oslo Bors: DNO05; Nordic Trustee) -->
+      <!-- Note: Bullet; Norwegian law; quarterly Mar/Jun/Sep/Dec 4; 30/360; American callable at premium from 2027-06-04 (first call ~103.70; modeled to maturity) -->
+      <IssuerId>DNONO</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,Norway</Calendar>
+      <IssueDate>2024-06-04</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-06-04</StartDate>
+            <EndDate>2029-06-04</EndDate>
+            <Tenor>3M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0925</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

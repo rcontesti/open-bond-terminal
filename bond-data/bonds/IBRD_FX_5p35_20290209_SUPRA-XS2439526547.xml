@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2439526547">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- IBRD (World Bank) 5.350% IDR-Denominated / USD-Settled Notes due 2029-02-09 -->
+      <!-- Structure: Dual-Currency / FX-Linked Eurobond (ORE native LegData/Indexings; IDR cashflows settled in USD via FX-ECB-USD-IDR) -->
+      <IssuerId>IBRD</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2022-02-09</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>IDR</Currency>
+        <PaymentConvention>Following</PaymentConvention>
+        <DayCounter>30/360</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2022-02-09</StartDate>
+            <EndDate>2029-02-09</EndDate>
+            <Tenor>1Y</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.053500</Rate>
+          </Rates>
+        </FixedLegData>
+        <Indexings>
+          <Indexing>
+            <Index>FX-ECB-USD-IDR</Index>
+            <FixingDays>5</FixingDays>
+            <FixingCalendar>US</FixingCalendar>
+          </Indexing>
+        </Indexings>
+      </LegData>
+      <SubType>SUPRA</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

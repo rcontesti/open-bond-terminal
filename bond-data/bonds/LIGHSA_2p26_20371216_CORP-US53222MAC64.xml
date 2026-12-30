@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US53222MAC64">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Light Servicos de Eletricidade S.A. 2.260% 2nd Lien Restructuring PIK/Cash Notes due 2037-12-16 -->
+      <!-- Structure: Contractual PIK capitalization through Dec 2025 (100 -> 102.2537), cash-pay 2026+, 20 equal semi-annual amortizations from Jun 2028 -->
+      <IssuerId>LIGHSA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-12-19</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00000000</Notional>
+          <Notional startDate="2025-06-16">101.11116667</Notional>
+          <Notional startDate="2025-12-16">102.25372285</Notional>
+          <Notional startDate="2028-06-16">97.14103671</Notional>
+          <Notional startDate="2028-12-16">92.02835057</Notional>
+          <Notional startDate="2029-06-16">86.91566442</Notional>
+          <Notional startDate="2029-12-16">81.80297828</Notional>
+          <Notional startDate="2030-06-16">76.69029214</Notional>
+          <Notional startDate="2030-12-16">71.57760599</Notional>
+          <Notional startDate="2031-06-16">66.46491985</Notional>
+          <Notional startDate="2031-12-16">61.35223371</Notional>
+          <Notional startDate="2032-06-16">56.23954757</Notional>
+          <Notional startDate="2032-12-16">51.12686143</Notional>
+          <Notional startDate="2033-06-16">46.01417528</Notional>
+          <Notional startDate="2033-12-16">40.90148914</Notional>
+          <Notional startDate="2034-06-16">35.78880300</Notional>
+          <Notional startDate="2034-12-16">30.67611685</Notional>
+          <Notional startDate="2035-06-16">25.56343071</Notional>
+          <Notional startDate="2035-12-16">20.45074457</Notional>
+          <Notional startDate="2036-06-16">15.33805843</Notional>
+          <Notional startDate="2036-12-16">10.22537229</Notional>
+          <Notional startDate="2037-06-16">5.11268614</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-12-19</StartDate>
+            <EndDate>2037-12-16</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+            <FirstDate>2025-06-16</FirstDate>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.022600</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

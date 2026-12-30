@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP7807HAP03">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Petroleos de Venezuela, S.A. (PDVSA) 9.000% Senior Amortizing Notes due 2021-11-17 (PDVSA 9.00 11/17/21; Reg S; WKN A1GZSW) -->
+      <!-- Note: [DEFAULTED since late 2017 & MATURED 2021-11-17; trades flat] Contractual schedule: NY law; 3 equal 1/3 annual amortizations 2019-11-17, 2020-11-17, 2021-11-17 -->
+      <IssuerId>PDVSA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2011-11-17</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- 3 equal 1/3 annual installments ($798M each) on 2019-11-17, 2020-11-17, and 2021-11-17 -->
+        <Notionals>
+          <Notional>100.00000000</Notional>
+          <Notional startDate="2019-11-17">66.66666667</Notional>
+          <Notional startDate="2020-11-17">33.33333333</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2011-11-17</StartDate>
+            <EndDate>2021-11-17</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0900</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

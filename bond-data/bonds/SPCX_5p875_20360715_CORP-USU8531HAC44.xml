@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USU8531HAC44">
+    <Type>CallableBond</Type>
+    <CallableBondReferenceData>
+      <BondData>
+      <!-- Space Exploration Technologies Corp. (SpaceX) 5.875% Senior Notes due 2036-07-15 (SPCX 5.875 07/15/36; Reg S; 144A: US84615QAE35) -->
+      <!-- Note: Bullet; NY law; 30/360; semi-annual Jan 15 & Jul 15 with long 1st coupon 2027-01-15; make-whole T+25bps prior to 3M American par call from 2036-04-15 -->
+      <IssuerId>SPCX</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2026-06-26</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2026-06-26, long 1st coupon 2027-01-15, then semi-annual Jan 15 & Jul 15 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2026-06-26</Date>
+              <Date>2027-01-15</Date>
+              <Date>2027-07-15</Date>
+              <Date>2028-01-15</Date>
+              <Date>2028-07-15</Date>
+              <Date>2029-01-15</Date>
+              <Date>2029-07-15</Date>
+              <Date>2030-01-15</Date>
+              <Date>2030-07-15</Date>
+              <Date>2031-01-15</Date>
+              <Date>2031-07-15</Date>
+              <Date>2032-01-15</Date>
+              <Date>2032-07-15</Date>
+              <Date>2033-01-15</Date>
+              <Date>2033-07-15</Date>
+              <Date>2034-01-15</Date>
+              <Date>2034-07-15</Date>
+              <Date>2035-01-15</Date>
+              <Date>2035-07-15</Date>
+              <Date>2036-01-15</Date>
+              <Date>2036-07-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.05875</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+      </BondData>
+      <CallData>
+        <ScheduleData>
+          <Dates>
+            <Dates>
+              <Date>2036-04-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <Styles>
+          <Style>American</Style>
+        </Styles>
+        <Prices>
+          <Price>1.00000</Price>
+        </Prices>
+        <PriceTypes>
+          <PriceType>Clean</PriceType>
+        </PriceTypes>
+        <IncludeAccruals>
+          <IncludeAccrual>true</IncludeAccrual>
+        </IncludeAccruals>
+      </CallData>
+    </CallableBondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

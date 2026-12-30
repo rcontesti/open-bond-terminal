@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US58733RAG74">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- MercadoLibre, Inc. 4.900% Senior Notes due 2033-01-15 (MELI 4.9 01/15/33; SEC Global) -->
+      <!-- Note: Bullet (no sinking fund); NY law; long 1st coupon 2026-07-15 then semi-annual Jan 15 & Jul 15; make-whole call (T+20bps) prior to par call 2032-11-15 (modeled to maturity) -->
+      <IssuerId>MELI</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-12-09</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2025-12-09</Date>
+              <Date>2026-07-15</Date>
+              <Date>2027-01-15</Date>
+              <Date>2027-07-15</Date>
+              <Date>2028-01-15</Date>
+              <Date>2028-07-15</Date>
+              <Date>2029-01-15</Date>
+              <Date>2029-07-15</Date>
+              <Date>2030-01-15</Date>
+              <Date>2030-07-15</Date>
+              <Date>2031-01-15</Date>
+              <Date>2031-07-15</Date>
+              <Date>2032-01-15</Date>
+              <Date>2032-07-15</Date>
+              <Date>2033-01-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0490</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

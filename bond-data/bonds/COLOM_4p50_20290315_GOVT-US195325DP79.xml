@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US195325DP79">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Colombia 4.500% Global Bonds due 2029-03-15 (COLOM 4.50 03/15/29) -->
+      <!-- Note: Bullet; NY law; semi-annual Mar 15 & Sep 15 (short 1st coupon 2019-03-15); make-whole call, par call 2028-12-15 at 100 (modeled to maturity) -->
+      <IssuerId>COLOM</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2018-10-12</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2018-10-12</Date>
+              <Date>2019-03-15</Date>
+              <Date>2019-09-15</Date>
+              <Date>2020-03-15</Date>
+              <Date>2020-09-15</Date>
+              <Date>2021-03-15</Date>
+              <Date>2021-09-15</Date>
+              <Date>2022-03-15</Date>
+              <Date>2022-09-15</Date>
+              <Date>2023-03-15</Date>
+              <Date>2023-09-15</Date>
+              <Date>2024-03-15</Date>
+              <Date>2024-09-15</Date>
+              <Date>2025-03-15</Date>
+              <Date>2025-09-15</Date>
+              <Date>2026-03-15</Date>
+              <Date>2026-09-15</Date>
+              <Date>2027-03-15</Date>
+              <Date>2027-09-15</Date>
+              <Date>2028-03-15</Date>
+              <Date>2028-09-15</Date>
+              <Date>2029-03-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0450</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

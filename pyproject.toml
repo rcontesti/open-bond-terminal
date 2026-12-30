@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-bond-terminal"
+version = "0.2.0"
+description = "Open-source fixed-income analytics terminal and API service powered by ORE XML and QuantLib."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+keywords = [
+    "fixed-income",
+    "bonds",
+    "quantlib",
+    "ore",
+    "analytics",
+    "fastapi",
+    "yield-to-maturity",
+]
+dependencies = [
+    "open-source-risk-engine>=1.8.18.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.7.0",
+    "ib_async>=2.0.0",
+    "lxml>=5.0.0",
+    "python-dotenv>=1.0.0",
+    "httpx>=0.27.0",
+    "pyyaml>=6.0.0",
+    "certifi>=2024.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = [
+    "api_server",
+    "bond_parser",
+    "eod_csv_importer",
+    "fixing_store",
+    "market_cache",
+    "mcp_server",
+    "trade_pnl",
+    "treasury_sync",
+    "xml_service_client",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

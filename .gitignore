@@ -1,0 +1,40 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local environment config (NEVER commit real credentials or local overrides)
+.env
+.env.*
+!.env.example
+config/local*.yaml
+config/local*.yml
+config/local*.json
+
+# Interactive Brokers local Client Portal Gateway & keystores/certs/logs
+clientportal.gw/
+ibkr_gateway/
+*.jks
+*.p12
+*.pem
+*.key
+*.crt
+*.log
+
+# Jupyter & OS clutter
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local SQLite market data cache & auto-synced US Treasury XMLs (ephemeral/regenerable)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/treasuries/

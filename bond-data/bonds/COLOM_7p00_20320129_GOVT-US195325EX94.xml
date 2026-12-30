@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US195325EX94">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Colombia 7.000% Global Bonds due 2032-01-29 (COLOM 7 01/29/32; SEC-registered) -->
+      <!-- Note: Bullet; NY law; short first coupon 2026-10-29 to 2027-01-29, then Jan 29 & Jul 29; par call from 2031-12-29 -->
+      <IssuerId>COLOM</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2026-10-29</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Issue 2026-10-29, short first coupon 2027-01-29, then semi-annual Jan 29 & Jul 29 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2026-10-29</Date>
+              <Date>2027-01-29</Date>
+              <Date>2027-07-29</Date>
+              <Date>2028-01-29</Date>
+              <Date>2028-07-29</Date>
+              <Date>2029-01-29</Date>
+              <Date>2029-07-29</Date>
+              <Date>2030-01-29</Date>
+              <Date>2030-07-29</Date>
+              <Date>2031-01-29</Date>
+              <Date>2031-07-29</Date>
+              <Date>2032-01-29</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0700</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

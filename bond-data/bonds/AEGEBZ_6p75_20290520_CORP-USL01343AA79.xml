@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USL01343AA79">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Aegea Finance S.a r.l. 6.750% Sustainability-Linked Senior Notes due 2029-05-20 (AEGEBZ 6.75 05/20/29; Reg S; 144A: US00775CAB28; FIGI BBG01730RH48) -->
+      <!-- Note: Bullet; NY law; long 1st coupon 2022-11-20 then May 20 & Nov 20; SLB (+25 bps step-up if SPTs missed; 2025 targets met); par call from 2028-05-20 -->
+      <IssuerId>AEGEBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2022-05-06</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2022-05-06</Date>
+              <Date>2022-11-20</Date>
+              <Date>2023-05-20</Date>
+              <Date>2023-11-20</Date>
+              <Date>2024-05-20</Date>
+              <Date>2024-11-20</Date>
+              <Date>2025-05-20</Date>
+              <Date>2025-11-20</Date>
+              <Date>2026-05-20</Date>
+              <Date>2026-11-20</Date>
+              <Date>2027-05-20</Date>
+              <Date>2027-11-20</Date>
+              <Date>2028-05-20</Date>
+              <Date>2028-11-20</Date>
+              <Date>2029-05-20</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0675</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

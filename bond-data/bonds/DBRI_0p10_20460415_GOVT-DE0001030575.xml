@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="DE0001030575">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Federal Republic of Germany Inflation-Linked Bund (Bund€i / DBRI) 0.10% due 2046-04-15 -->
+      <!-- Structure: Eurozone Inflation-linked Bund (ORE CPI leg, EUHICPXT 3M-lag linear, 100 par deflation floor); annual Act/Act ICMA -->
+      <IssuerId>GERMANY</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>TARGET</Calendar>
+      <IssueDate>2015-06-10</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>CPI</LegType>
+        <Currency>EUR</Currency>
+        <PaymentConvention>Following</PaymentConvention>
+        <DayCounter>Actual/Actual (ICMA)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2015-06-10</StartDate>
+            <EndDate>2046-04-15</EndDate>
+            <Tenor>1Y</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+            <FirstDate>2016-04-15</FirstDate>
+          </Rules>
+        </ScheduleData>
+        <CPILegData>
+          <Index>EUHICPXT</Index>
+          <Rates>
+            <Rate>0.001000</Rate>
+          </Rates>
+          <BaseCPI>77.02661</BaseCPI>
+          <ObservationLag>3M</ObservationLag>
+          <Interpolation>Linear</Interpolation>
+          <SubtractInflationNotional>false</SubtractInflationNotional>
+          <FinalFlowFloor>100.0</FinalFlowFloor>
+        </CPILegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

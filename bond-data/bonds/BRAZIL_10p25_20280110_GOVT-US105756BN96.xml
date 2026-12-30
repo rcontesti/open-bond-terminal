@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US105756BN96">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Federative Republic of Brazil 10.250% Global BRL Bonds due 2028-01-10 (BRAZIL 10.25 01/10/28; SEC-registered) -->
+      <!-- Note: Bullet; NY law; semi-annual Jan 10 & Jul 10, 30/360 (Bond Basis); Global BRL Bond (settled in USD at PTAX); short 1st coupon 2007-07-10 -->
+      <IssuerId>BRAZIL</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2007-02-14</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>BRL</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2007-02-14</Date>
+              <Date>2007-07-10</Date>
+              <Date>2008-01-10</Date>
+              <Date>2008-07-10</Date>
+              <Date>2009-01-10</Date>
+              <Date>2009-07-10</Date>
+              <Date>2010-01-10</Date>
+              <Date>2010-07-10</Date>
+              <Date>2011-01-10</Date>
+              <Date>2011-07-10</Date>
+              <Date>2012-01-10</Date>
+              <Date>2012-07-10</Date>
+              <Date>2013-01-10</Date>
+              <Date>2013-07-10</Date>
+              <Date>2014-01-10</Date>
+              <Date>2014-07-10</Date>
+              <Date>2015-01-10</Date>
+              <Date>2015-07-10</Date>
+              <Date>2016-01-10</Date>
+              <Date>2016-07-10</Date>
+              <Date>2017-01-10</Date>
+              <Date>2017-07-10</Date>
+              <Date>2018-01-10</Date>
+              <Date>2018-07-10</Date>
+              <Date>2019-01-10</Date>
+              <Date>2019-07-10</Date>
+              <Date>2020-01-10</Date>
+              <Date>2020-07-10</Date>
+              <Date>2021-01-10</Date>
+              <Date>2021-07-10</Date>
+              <Date>2022-01-10</Date>
+              <Date>2022-07-10</Date>
+              <Date>2023-01-10</Date>
+              <Date>2023-07-10</Date>
+              <Date>2024-01-10</Date>
+              <Date>2024-07-10</Date>
+              <Date>2025-01-10</Date>
+              <Date>2025-07-10</Date>
+              <Date>2026-01-10</Date>
+              <Date>2026-07-10</Date>
+              <Date>2027-01-10</Date>
+              <Date>2027-07-10</Date>
+              <Date>2028-01-10</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.1025</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

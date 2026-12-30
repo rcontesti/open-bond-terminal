@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP04559BE29">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Arcor S.A.I.C. 7.600% Senior Unsecured Notes Class 1 due 2033-07-31 (ARCOR 7.6 07/31/33 / RC1CO / RC1CD; Reg S; 144A: US03965PAE16) -->
+      <!-- Note: NY law; semi-annual Jan 31 & Jul 31; 3 annual amortizations: 33% on 2031-07-31, 33% on 2032-07-31, 34% on 2033-07-31; callable from 2028-07-31 (modeled to maturity) -->
+      <IssuerId>ARCOR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2025-07-31</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33% (2031-07-31), 33% (2032-07-31), and final 34% (2033-07-31) annual installments -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2031-07-31">67.00</Notional>
+          <Notional startDate="2032-07-31">34.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-07-31</StartDate>
+            <EndDate>2033-07-31</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>true</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0760</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

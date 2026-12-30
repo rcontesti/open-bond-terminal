@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP1911JAE75">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- City of Buenos Aires (CABA) Series 14 7.050% Amortizing Notes due 2036-05-13 (BUEAIR 7.05 05/13/36 / BDC36; Reg S) -->
+      <!-- Structure: English law; semi-annual May 13 & Nov 13; 3 annual installments: 33.33% (2034-05-13), 33.33% (2035-05-13), 33.34% (2036-05-13) -->
+      <IssuerId>BUEAIR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2026-05-13</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33.33% on 2034-05-13 and 33.33% on 2035-05-13 (final 33.34% at 2036-05-13) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2034-05-13">66.67</Notional>
+          <Notional startDate="2035-05-13">33.34</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2026-05-13</StartDate>
+            <EndDate>2036-05-13</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0705</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

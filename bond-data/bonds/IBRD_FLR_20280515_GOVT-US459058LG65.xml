@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US459058LG65">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- World Bank (IBRD) Compounded SOFR + 30 bps Sustainable Development FRN due 2028-05-15 (IBRD FLR 05/15/28) -->
+      <!-- Note: Bullet; Compounded daily SOFR in arrears + 30 bps, 5-USBD observation shift, quarterly Feb/May/Aug/Nov 15, ACT/360, 0% floor -->
+      <IssuerId>IBRD</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US-GOV</Calendar>
+      <IssueDate>2024-05-15</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Floating</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>ModifiedFollowing</PaymentConvention>
+        <DayCounter>A360</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-05-15</StartDate>
+            <EndDate>2028-05-15</EndDate>
+            <Tenor>3M</Tenor>
+            <Calendar>US-GOV</Calendar>
+            <Convention>ModifiedFollowing</Convention>
+            <TermConvention>ModifiedFollowing</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FloatingLegData>
+          <Index>USD-SOFR</Index>
+          <IsInArrears>true</IsInArrears>
+          <Lookback>5D</Lookback>
+          <ObservationShift>true</ObservationShift>
+          <RateCutoff>0</RateCutoff>
+          <IsAveraged>false</IsAveraged>
+          <IncludeSpread>false</IncludeSpread>
+          <Spreads>
+            <Spread>0.0030</Spread>
+          </Spreads>
+          <Floors>
+            <Floor>0.00</Floor>
+          </Floors>
+          <Gearings>
+            <Gearing>1.0</Gearing>
+          </Gearings>
+        </FloatingLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

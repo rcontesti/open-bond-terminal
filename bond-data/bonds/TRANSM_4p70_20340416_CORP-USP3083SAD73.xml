@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP3083SAD73">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Consorcio Transmantaro S.A. 4.700% Senior Unsecured Green Notes due 2034-04-16 (TRANSM 4.7 04/16/34; Reg S; 144A: US210314AB60) -->
+      <!-- Note: NY law; 30/360; semi-annual Apr 16 & Oct 16; 5 equal 20% annual amortizations 2030-04-16 to 2034-04-16; make-whole call -->
+      <IssuerId>TRANSM</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2019-04-16</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 5 equal 20% annual installments starting 2030-04-16 through 2034-04-16 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2030-04-16">80.00</Notional>
+          <Notional startDate="2031-04-16">60.00</Notional>
+          <Notional startDate="2032-04-16">40.00</Notional>
+          <Notional startDate="2033-04-16">20.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2019-04-16</StartDate>
+            <EndDate>2034-04-16</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0470</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

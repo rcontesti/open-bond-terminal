@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US86964WAL63">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Suzano Austria GmbH 2.500% Sustainability-Linked Global Notes due 2028-09-15 (SUZANO 2.5 09/15/28; SEC Global; NYSE SUZ/28) -->
+      <!-- Note: Bullet SLB; NY law; long 1st coupon 2022-03-15, semi-annual Mar 15 & Sep 15; SLB dual SPTs (+25bps each): 2025 women-in-leadership MET (30.18%), 2026 water SPT observed 2026-12-31 (potential +25bps eff. 2027-09-16, untriggered); par call 2028-07-15 -->
+      <IssuerId>SUZANO</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2021-09-13</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2021-09-13</Date>
+              <Date>2022-03-15</Date>
+              <Date>2022-09-15</Date>
+              <Date>2023-03-15</Date>
+              <Date>2023-09-15</Date>
+              <Date>2024-03-15</Date>
+              <Date>2024-09-15</Date>
+              <Date>2025-03-15</Date>
+              <Date>2025-09-15</Date>
+              <Date>2026-03-15</Date>
+              <Date>2026-09-15</Date>
+              <Date>2027-03-15</Date>
+              <Date>2027-09-15</Date>
+              <Date>2028-03-15</Date>
+              <Date>2028-09-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0250</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="navy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fixed Income Terminal — Reference Guides Hub</title>
+  <link rel="stylesheet" href="/static/guides/guide.css" />
+</head>
+<body>
+  <header class="g-topbar">
+    <div class="g-topbar-left">
+      <a class="g-brand" href="/">FI TERMINAL</a>
+      <span class="g-crumb-sep">/</span>
+      <span class="g-crumb active">GUIDES &amp; METHODOLOGY HUB</span>
+    </div>
+    <div class="g-topbar-right">
+      <div class="g-theme-group" role="group" aria-label="Theme">
+        <button class="g-theme-btn" data-set-theme="navy">NAVY</button>
+        <button class="g-theme-btn" data-set-theme="oled">OLED</button>
+        <button class="g-theme-btn" data-set-theme="light">LIGHT</button>
+      </div>
+      <a class="g-btn accent" href="/">← BACK TO TERMINAL</a>
+    </div>
+  </header>
+
+  <main style="max-width:1120px; margin:0 auto; padding:28px 22px 72px;">
+    <section class="g-hero">
+      <div class="g-badges">
+        <span class="g-pill amber">INSTITUTIONAL HANDBOOKS</span>
+        <span class="g-pill cyan">FULL FORMULAS &amp; WORKED EXAMPLES</span>
+        <span class="g-pill green">OFFLINE-READY · ZERO CDN</span>
+      </div>
+      <h1>Fixed Income Terminal — Reference Guides</h1>
+      <p class="g-hero-lead">
+        Deep-dive technical manuals documenting the exact financial mathematics, market conventions, IBKR edge cases,
+        worked numerical examples, and REST API schemas powering the terminal.
+      </p>
+    </section>
+
+    <div class="g-grid-2">
+      <a class="hub-card" href="/guides/port">
+        <div>
+          <div class="g-badges">
+            <span class="g-pill green">LIVE GUIDE</span>
+            <span class="g-pill amber">PORT · SHORTCUT O</span>
+          </div>
+          <h3>PORT — Portfolio Risk, Cashflow Ladder &amp; Trade Ledger (FIFO P&amp;L)</h3>
+          <p>
+            Complete 10-chapter manual covering `$DV01` / `$CS01`, DV01-weighted yields, KRDs, IBKR Flex XML/CSV parsing,
+            lossless <code>TradeCancel</code> triplet consolidation, ORE-inferred coupons &amp; maturities, FIFO lot P&amp;L,
+            additive Dollar-Years RoAIC annualized return, `XIRR`, Kaplan-Schoar / Direct Alpha PME currency-matched
+            risk-free excess return, and the daily Evolution chart.
+          </p>
+        </div>
+        <div style="font-family:var(--mono); font-size:11px; color:var(--cyan); font-weight:700;">
+          READ FULL PORT GUIDE →
+        </div>
+      </a>
+
+      <div class="hub-card planned">
+        <div>
+          <div class="g-badges">
+            <span class="g-pill">COMING NEXT</span>
+            <span class="g-pill cyan">SWITCH (FIHG) &amp; HORIZON (TRA)</span>
+          </div>
+          <h3>Relative-Value Pair Switches &amp; 4-Way Horizon Total Return</h3>
+          <p>
+            Original-Face DV01/CS01 hedge ratios, executable Bid/Ask cash neutrality, historical ±1σ/±2σ spread bands,
+            and exact 4-way horizon return attribution (Carry, Reinvestment, Curve Roll-Down, Shock) + Breakeven Widening.
+          </p>
+        </div>
+        <div style="font-family:var(--mono); font-size:10.5px; color:var(--text-muted);">PLANNED DEDICATED GUIDE</div>
+      </div>
+
+      <div class="hub-card planned">
+        <div>
+          <div class="g-badges">
+            <span class="g-pill">COMING NEXT</span>
+            <span class="g-pill purple">CRV &amp; SPREAD ENGINE</span>
+          </div>
+          <h3>Sovereign Curves, Credit Spreads (G/T/Z) &amp; Key-Rate Durations</h3>
+          <p>
+            Par-to-zero bootstrapping on USD CMT (1M–30Y) and EUR ECB AAA curves, Z-Spread over amortizing schedules,
+            Spread-to-Worst, 1Y Spread Z-Scores, and additive Ho (1992) triangular tent KRDs.
+          </p>
+        </div>
+        <div style="font-family:var(--mono); font-size:10.5px; color:var(--text-muted);">PLANNED DEDICATED GUIDE</div>
+      </div>
+
+      <div class="hub-card planned">
+        <div>
+          <div class="g-badges">
+            <span class="g-pill">COMING NEXT</span>
+            <span class="g-pill">11 BOND STRUCTURES</span>
+          </div>
+          <h3>Complex Fixed-Income Structures &amp; ORE / QuantLib Conventions</h3>
+          <p>
+            FRNs (DM/Z-DM), Callables (YTW), Perpetuals &amp; CMT Resets, TIPS/Bund€i (3M-lag CPI &amp; BEI),
+            Convertibles (Tsiveriotis-Fernandes Greeks), PIK-Toggle, Dual-Currency FX→USD, and MBS/ABS Prepayment Waterfalls.
+          </p>
+        </div>
+        <div style="font-family:var(--mono); font-size:10.5px; color:var(--text-muted);">PLANNED DEDICATED GUIDE</div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const LS_UI = "fi_term_ui_prefs_v1";
+      function applyTheme(t) {
+        const theme = ["navy", "oled", "light"].includes(t) ? t : "navy";
+        document.documentElement.setAttribute("data-theme", theme);
+        document.querySelectorAll("[data-set-theme]").forEach(b => {
+          b.classList.toggle("active", b.getAttribute("data-set-theme") === theme);
+        });
+      }
+      let initial = "navy";
+      try {
+        const saved = JSON.parse(localStorage.getItem(LS_UI) || "null");
+        if (saved && saved.theme) initial = saved.theme;
+      } catch (_) {}
+      applyTheme(initial);
+      document.querySelectorAll("[data-set-theme]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const t = btn.getAttribute("data-set-theme");
+          applyTheme(t);
+          try {
+            const cur = JSON.parse(localStorage.getItem(LS_UI) || "{}");
+            cur.theme = t;
+            localStorage.setItem(LS_UI, JSON.stringify(cur));
+          } catch (_) {}
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

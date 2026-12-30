@@ -1,0 +1,7 @@
+bonds:
+  XS2385150847:
+    description: BUEPRO 5.25 09/01/2037 GOVT
+    ibkr_conid: 513262021
+  XS2385150334:
+    description: BUEPRO 6.625 09/01/2037 GOVT
+    ibkr_conid: 513262026

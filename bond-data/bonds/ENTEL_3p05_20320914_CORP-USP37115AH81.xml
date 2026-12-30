@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP37115AH81">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Empresa Nacional de Telecomunicaciones S.A. (Entel) 3.050% Sustainable Senior Notes due 2032-09-14 (ENTEL 3.05 09/14/32; Reg S; 144A: US29245VAE56) -->
+      <!-- Note: NY law; semi-annual Mar 14 & Sep 14; amortizes in 2 equal 50% annual installments on 2031-09-14 and 2032-09-14; callable (make-whole/par call) -->
+      <IssuerId>ENTEL</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2021-09-14</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 50% installment on 2031-09-14 (final 50% at 2032-09-14) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2031-09-14">50.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2021-09-14</StartDate>
+            <EndDate>2032-09-14</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0305</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US105756BZ27">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Federative Republic of Brazil 4.625% Global Bonds due 2028-01-13 (BRAZIL 4.625 01/13/28; SEC-registered) -->
+      <!-- Note: Bullet; NY law; semi-annual Jan 13 & Jul 13, 30/360 (Bond Basis); short 1st coupon 2018-01-13 -->
+      <IssuerId>BRAZIL</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2017-10-13</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2017-10-13</Date>
+              <Date>2018-01-13</Date>
+              <Date>2018-07-13</Date>
+              <Date>2019-01-13</Date>
+              <Date>2019-07-13</Date>
+              <Date>2020-01-13</Date>
+              <Date>2020-07-13</Date>
+              <Date>2021-01-13</Date>
+              <Date>2021-07-13</Date>
+              <Date>2022-01-13</Date>
+              <Date>2022-07-13</Date>
+              <Date>2023-01-13</Date>
+              <Date>2023-07-13</Date>
+              <Date>2024-01-13</Date>
+              <Date>2024-07-13</Date>
+              <Date>2025-01-13</Date>
+              <Date>2025-07-13</Date>
+              <Date>2026-01-13</Date>
+              <Date>2026-07-13</Date>
+              <Date>2027-01-13</Date>
+              <Date>2027-07-13</Date>
+              <Date>2028-01-13</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.04625</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

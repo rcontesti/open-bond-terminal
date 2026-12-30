@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP7807HAM71">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Petroleos de Venezuela, S.A. (PDVSA) 12.750% Senior Amortizing Notes due 2022-02-17 (PDVSA 12.75 02/17/22; Reg S; WKN A1GMW8) -->
+      <!-- Note: [DEFAULTED & MATURED 2022-02-17; trades flat] Contractual schedule: NY law; 3 equal 1/3 amortizations 2020-02-17, 2021-02-17, 2022-02-17 -->
+      <IssuerId>PDVSA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2011-02-17</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 1/3 amortization on 2020-02-17 and 2021-02-17 (final 1/3 at 2022-02-17) -->
+        <Notionals>
+          <Notional>100.00000000</Notional>
+          <Notional startDate="2020-02-17">66.66666667</Notional>
+          <Notional startDate="2021-02-17">33.33333333</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2011-02-17</StartDate>
+            <EndDate>2022-02-17</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.1275</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

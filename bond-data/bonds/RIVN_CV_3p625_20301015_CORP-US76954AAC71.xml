@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US76954AAC71">
+    <Type>ConvertibleBond</Type>
+    <ConvertibleBondReferenceData>
+      <!-- Rivian Automotive Inc 3.625% Green Convertible Senior Notes due 2030-10-15 (RIVN, 42.9290 sh/$1000, Conv $23.29) -->
+      <BondData>
+        <IssuerId>RIVIAN</IssuerId>
+        <SettlementDays>1</SettlementDays>
+        <Calendar>US</Calendar>
+        <IssueDate>2023-10-10</IssueDate>
+        <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+        <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+        <LegData>
+          <Payer>false</Payer>
+          <LegType>Fixed</LegType>
+          <Currency>USD</Currency>
+          <PaymentConvention>Following</PaymentConvention>
+          <DayCounter>30/360</DayCounter>
+          <Notionals>
+            <Notional>100.00</Notional>
+          </Notionals>
+          <ScheduleData>
+            <Rules>
+              <StartDate>2023-10-10</StartDate>
+              <EndDate>2030-10-15</EndDate>
+              <Tenor>6M</Tenor>
+              <Calendar>NullCalendar</Calendar>
+              <Convention>Unadjusted</Convention>
+              <TermConvention>Unadjusted</TermConvention>
+              <Rule>Backward</Rule>
+              <EndOfMonth>false</EndOfMonth>
+            </Rules>
+          </ScheduleData>
+          <FixedLegData>
+            <Rates>
+              <Rate>0.036250</Rate>
+            </Rates>
+          </FixedLegData>
+        </LegData>
+        <SubType>CORP</SubType>
+        <PriceType>Clean</PriceType>
+      </BondData>
+      <ConversionData>
+        <Styles>
+          <Style>American</Style>
+        </Styles>
+        <ConversionRatios>
+          <ConversionRatio>4.29290</ConversionRatio>
+        </ConversionRatios>
+        <Underlying>
+          <Type>Equity</Type>
+          <Name>RIVN</Name>
+          <Currency>USD</Currency>
+          <Exchange>NASDAQ</Exchange>
+        </Underlying>
+      </ConversionData>
+    </ConvertibleBondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

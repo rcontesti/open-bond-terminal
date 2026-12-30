@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USU0551YAC94">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Azul Secured Finance LLP 11.930% Senior Secured First Out Notes due 2028-08-28 (AZUBBZ 11.93 08/28/28; Reg S; 144A: US05501WAC64) -->
+      <!-- Note: [RESTRUCTURED: exchanged Jan 2025 & Ch. 11 2025-05-28/2026-02-20]; verbatim bullet; quarterly Feb/May/Aug/Nov 28, long 1st cpn 2023-11-28 -->
+      <IssuerId>AZUBBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2023-07-20</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>3M</Tenor>
+            <Dates>
+              <Date>2023-07-20</Date>
+              <Date>2023-11-28</Date>
+              <Date>2024-02-28</Date>
+              <Date>2024-05-28</Date>
+              <Date>2024-08-28</Date>
+              <Date>2024-11-28</Date>
+              <Date>2025-02-28</Date>
+              <Date>2025-05-28</Date>
+              <Date>2025-08-28</Date>
+              <Date>2025-11-28</Date>
+              <Date>2026-02-28</Date>
+              <Date>2026-05-28</Date>
+              <Date>2026-08-28</Date>
+              <Date>2026-11-28</Date>
+              <Date>2027-02-28</Date>
+              <Date>2027-05-28</Date>
+              <Date>2027-08-28</Date>
+              <Date>2027-11-28</Date>
+              <Date>2028-02-28</Date>
+              <Date>2028-05-28</Date>
+              <Date>2028-08-28</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.1193</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

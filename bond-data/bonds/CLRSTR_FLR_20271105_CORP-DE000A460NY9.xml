@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="DE000A460NY9">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Clearstream Europe AG Senior Unsecured FRN due 2027-11-05 (CLRSTR FLR 11/05/27; 3M EURIBOR + 20 bps; WKN A460NY) -->
+      <!-- Note: Bullet; 3M EURIBOR in advance + 20 bps, 2 TARGET fixing days, quarterly Feb/May/Aug/Nov 5, ACT/360, 0% floor -->
+      <IssuerId>CLRSTR</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>TARGET</Calendar>
+      <IssueDate>2025-11-05</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Floating</LegType>
+        <Currency>EUR</Currency>
+        <PaymentConvention>ModifiedFollowing</PaymentConvention>
+        <DayCounter>A360</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2025-11-05</StartDate>
+            <EndDate>2027-11-05</EndDate>
+            <Tenor>3M</Tenor>
+            <Calendar>TARGET</Calendar>
+            <Convention>ModifiedFollowing</Convention>
+            <TermConvention>ModifiedFollowing</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FloatingLegData>
+          <Index>EUR-EURIBOR-3M</Index>
+          <IsInArrears>false</IsInArrears>
+          <FixingDays>2</FixingDays>
+          <Spreads>
+            <Spread>0.0020</Spread>
+          </Spreads>
+          <Floors>
+            <Floor>0.00</Floor>
+          </Floors>
+          <Gearings>
+            <Gearing>1.0</Gearing>
+          </Gearings>
+        </FloatingLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

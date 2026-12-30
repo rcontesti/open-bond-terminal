@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2385150847">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Province of Buenos Aires 5.25% 09/01/2037 (BUEPRO) -->
+      <IssuerId>BUEPRO</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>NullCalendar</Calendar>
+      <!-- Initial accrual start date per schedule -->
+      <IssueDate>2021-01-01</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <!-- ISMA-30/360 maps to 30/360 (Bond Basis) in QuantLib/ORE -->
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining outstanding principal (% of original face) after each amortization date -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2028-09-01">99.25</Notional>
+          <Notional startDate="2029-03-01">98.50</Notional>
+          <Notional startDate="2029-09-01">97.75</Notional>
+          <Notional startDate="2030-03-01">91.60</Notional>
+          <Notional startDate="2030-09-01">85.45</Notional>
+          <Notional startDate="2031-03-01">79.10</Notional>
+          <Notional startDate="2031-09-01">72.75</Notional>
+          <Notional startDate="2032-03-01">66.40</Notional>
+          <Notional startDate="2032-09-01">60.05</Notional>
+          <Notional startDate="2033-03-01">53.70</Notional>
+          <Notional startDate="2033-09-01">47.35</Notional>
+          <Notional startDate="2034-03-01">41.45</Notional>
+          <Notional startDate="2034-09-01">35.55</Notional>
+          <Notional startDate="2035-03-01">29.65</Notional>
+          <Notional startDate="2035-09-01">23.75</Notional>
+          <Notional startDate="2036-03-01">17.85</Notional>
+          <Notional startDate="2036-09-01">11.95</Notional>
+          <Notional startDate="2037-03-01">5.97</Notional>
+        </Notionals>
+        <!-- Explicit contractual schedule dates (IssueDate followed by 34 interest payment dates) -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2021-01-01</Date>
+              <Date>2021-06-30</Date>
+              <Date>2021-09-13</Date>
+              <Date>2022-03-01</Date>
+              <Date>2022-09-01</Date>
+              <Date>2023-03-01</Date>
+              <Date>2023-09-01</Date>
+              <Date>2024-03-01</Date>
+              <Date>2024-09-01</Date>
+              <Date>2025-03-01</Date>
+              <Date>2025-09-01</Date>
+              <Date>2026-03-01</Date>
+              <Date>2026-09-01</Date>
+              <Date>2027-03-01</Date>
+              <Date>2027-09-01</Date>
+              <Date>2028-03-01</Date>
+              <Date>2028-09-01</Date>
+              <Date>2029-03-01</Date>
+              <Date>2029-09-01</Date>
+              <Date>2030-03-01</Date>
+              <Date>2030-09-01</Date>
+              <Date>2031-03-01</Date>
+              <Date>2031-09-01</Date>
+              <Date>2032-03-01</Date>
+              <Date>2032-09-01</Date>
+              <Date>2033-03-01</Date>
+              <Date>2033-09-01</Date>
+              <Date>2034-03-01</Date>
+              <Date>2034-09-01</Date>
+              <Date>2035-03-01</Date>
+              <Date>2035-09-01</Date>
+              <Date>2036-03-01</Date>
+              <Date>2036-09-01</Date>
+              <Date>2037-03-01</Date>
+              <Date>2037-09-01</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <!-- Step-up annual fixed coupon rates (decimal); startDate = accrual start date -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0200</Rate>
+            <Rate startDate="2021-09-13">0.0300</Rate>
+            <Rate startDate="2022-09-01">0.0400</Rate>
+            <Rate startDate="2023-09-01">0.0500</Rate>
+            <Rate startDate="2024-09-01">0.0525</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

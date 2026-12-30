@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP7000QAJ96">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- MSU Energy S.A. 9.750% Senior Secured Notes due 2030-12-05 (MSUNRG 9.75 12/05/30; BYMA: RUCDO/RUCDD; Reg S; 144A: US55377JAC18) -->
+      <!-- Note: NY law; semi-annual Jun 5 & Dec 5; amortizes 17.5%/17.5%/65.0% on Dec 5 of 2028/2029/2030; callable (modeled to maturity) -->
+      <IssuerId>MSUNRG</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-12-05</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 17.5% installments on 2028-12-05 and 2029-12-05, with 65.0% final redemption on 2030-12-05 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2028-12-05">82.50</Notional>
+          <Notional startDate="2029-12-05">65.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-12-05</StartDate>
+            <EndDate>2030-12-05</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0975</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

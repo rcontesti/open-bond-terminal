@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP7807HAV70">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Petroleos de Venezuela, S.A. (PDVSA) 8.500% Senior Secured Amortizing Notes due 2020-10-27 (PDVSA 8.50 10/27/20; Reg S; CITGO-backed) -->
+      <!-- Note: [DEFAULTED since Oct 2019 & MATURED 2020-10-27; trades flat] Contractual schedule: NY law; 4 equal 25% annual amortizations 2017-2020 -->
+      <IssuerId>PDVSA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2016-10-28</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- 4 equal 25% annual installments on Oct 27 of 2017, 2018, 2019, and 2020 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2017-10-27">75.00</Notional>
+          <Notional startDate="2018-10-27">50.00</Notional>
+          <Notional startDate="2019-10-27">25.00</Notional>
+        </Notionals>
+        <!-- Issue 2016-10-28, semi-annual Apr 27 & Oct 27 through 2020-10-27 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2016-10-28</Date>
+              <Date>2017-04-27</Date>
+              <Date>2017-10-27</Date>
+              <Date>2018-04-27</Date>
+              <Date>2018-10-27</Date>
+              <Date>2019-04-27</Date>
+              <Date>2019-10-27</Date>
+              <Date>2020-04-27</Date>
+              <Date>2020-10-27</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0850</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

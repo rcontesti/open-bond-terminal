@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US05968LAK89">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Bancolombia S.A. 6.909% (ex-4.875%) Tier 2 Subordinated Reset Notes due 2027-10-18 (BCOLO V6.909 10/18/27; SEC-registered) -->
+      <!-- Note: Bullet 10NC5 resettable Tier 2; initial 4.875% not redeemed on 2022-10-18 and reset once (benchmark + 292.9bps) to fixed 6.909% until maturity -->
+      <IssuerId>BCOLO</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2017-10-18</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2017-10-18</StartDate>
+            <EndDate>2027-10-18</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <!-- Initial 4.875% (2017-2022), reset on 2022-10-18 to 6.909% fixed through 2027-10-18 -->
+        <FixedLegData>
+          <Rates>
+            <Rate>0.04875</Rate>
+            <Rate startDate="2022-10-18">0.06909</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

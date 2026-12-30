@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US53222MAD48">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Light Servicos de Eletricidade S.A. 4.210% Senior Secured 1st Lien Notes due 2032-12-19 (LIGTBZ 4.21 12/19/32; FIGI BBG01RL5NXX0) -->
+      <!-- Note: NY law; semi-annual cash coupon Jun 19 & Dec 19 (no PIK); 10 equal 10% linear semi-annual amortizations from 42nd month (2028-06-19 to 2032-12-19) -->
+      <IssuerId>LIGTBZ</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-12-19</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after each 10% linear semi-annual installment from 42nd month (2028-06-19) through 2032-12-19 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2028-06-19">90.00</Notional>
+          <Notional startDate="2028-12-19">80.00</Notional>
+          <Notional startDate="2029-06-19">70.00</Notional>
+          <Notional startDate="2029-12-19">60.00</Notional>
+          <Notional startDate="2030-06-19">50.00</Notional>
+          <Notional startDate="2030-12-19">40.00</Notional>
+          <Notional startDate="2031-06-19">30.00</Notional>
+          <Notional startDate="2031-12-19">20.00</Notional>
+          <Notional startDate="2032-06-19">10.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2024-12-19</StartDate>
+            <EndDate>2032-12-19</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0421</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

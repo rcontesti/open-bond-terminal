@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US71647NBH17">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Petrobras Global Finance B.V. 5.600% Global Notes due 2031-01-03 (PETBRA 5.6 01/03/31; SEC Global) -->
+      <!-- Note: Bullet; NY law; long 7M 1st coupon 2021-01-03, then semi-annual Jan 3 & Jul 3; make-whole call; par call from 2030-10-03 -->
+      <IssuerId>PETBRA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2020-06-03</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2020-06-03</Date>
+              <Date>2021-01-03</Date>
+              <Date>2021-07-03</Date>
+              <Date>2022-01-03</Date>
+              <Date>2022-07-03</Date>
+              <Date>2023-01-03</Date>
+              <Date>2023-07-03</Date>
+              <Date>2024-01-03</Date>
+              <Date>2024-07-03</Date>
+              <Date>2025-01-03</Date>
+              <Date>2025-07-03</Date>
+              <Date>2026-01-03</Date>
+              <Date>2026-07-03</Date>
+              <Date>2027-01-03</Date>
+              <Date>2027-07-03</Date>
+              <Date>2028-01-03</Date>
+              <Date>2028-07-03</Date>
+              <Date>2029-01-03</Date>
+              <Date>2029-07-03</Date>
+              <Date>2030-01-03</Date>
+              <Date>2030-07-03</Date>
+              <Date>2031-01-03</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0560</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

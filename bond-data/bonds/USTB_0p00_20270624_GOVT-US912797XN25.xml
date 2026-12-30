@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US912797XN25">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- United States Treasury Bill 0.000% due 2027-06-24 (, 26-Week T-Bill) -->
+      <!-- Structure: Zero-coupon discount T-Bill (ORE ZeroCouponFixed); ACT/360 Bank Discount Rate & 31 CFR 356 BEY. -->
+      <IssuerId>USGOV</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US-GOV</Calendar>
+      <IssueDate>2026-12-24</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>ZeroCouponFixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Following</PaymentConvention>
+        <DayCounter>A360</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>US-GOV</Calendar>
+            <Dates>
+              <Date>2026-12-24</Date>
+              <Date>2027-06-24</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <ZeroCouponFixedLegData>
+          <Rates>
+            <Rate>0.0</Rate>
+          </Rates>
+          <Compounding>Compounded</Compounding>
+          <SubtractNotional>true</SubtractNotional>
+        </ZeroCouponFixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

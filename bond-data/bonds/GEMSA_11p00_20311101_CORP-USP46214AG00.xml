@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP46214AG00">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Generacion Mediterranea S.A. & Central Termica Roca S.A. Class XXXIX 11.000% Senior Secured Notes due 2031-11-01 (GEMSA 11 11/01/31; BYMA: MR39O/MR39D; Reg S; 144A: US36875KAJ07) -->
+      <!-- Note: NY law; [DEFAULTED May 2025; 97.88% exchanged Jun 2026 into Class XLVI/XLVII]; long 1st coupon 2025-05-01; 12 semi-annual amortizations 2026-05-01 to 2031-11-01 -->
+      <IssuerId>GEMSA</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2024-10-30</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- 12 semi-annual installments: 2x1.5%, 2x2.5%, 2x7.5%, 5x11%, 22% from 2026-05-01 through 2031-11-01 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2026-05-01">98.50</Notional>
+          <Notional startDate="2026-11-01">97.00</Notional>
+          <Notional startDate="2027-05-01">94.50</Notional>
+          <Notional startDate="2027-11-01">92.00</Notional>
+          <Notional startDate="2028-05-01">84.50</Notional>
+          <Notional startDate="2028-11-01">77.00</Notional>
+          <Notional startDate="2029-05-01">66.00</Notional>
+          <Notional startDate="2029-11-01">55.00</Notional>
+          <Notional startDate="2030-05-01">44.00</Notional>
+          <Notional startDate="2030-11-01">33.00</Notional>
+          <Notional startDate="2031-05-01">22.00</Notional>
+        </Notionals>
+        <!-- Issue 2024-10-30, long 1st coupon 2025-05-01 (181/360), then semi-annual May 1 & Nov 1 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2024-10-30</Date>
+              <Date>2025-05-01</Date>
+              <Date>2025-11-01</Date>
+              <Date>2026-05-01</Date>
+              <Date>2026-11-01</Date>
+              <Date>2027-05-01</Date>
+              <Date>2027-11-01</Date>
+              <Date>2028-05-01</Date>
+              <Date>2028-11-01</Date>
+              <Date>2029-05-01</Date>
+              <Date>2029-11-01</Date>
+              <Date>2030-05-01</Date>
+              <Date>2030-11-01</Date>
+              <Date>2031-05-01</Date>
+              <Date>2031-11-01</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.1100</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

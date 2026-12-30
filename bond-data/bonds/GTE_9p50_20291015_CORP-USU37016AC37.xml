@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USU37016AC37">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Gran Tierra Energy Inc. 9.500% Senior Secured Amortizing Notes due 2029-10-15 (GTE 9.50 10/15/29; Reg S; 144A: US38500TAC53) -->
+      <!-- Note: Amortizes 25% 2026-10-15, 5% 2027-10-15, 30% 2028-10-15, 40% 2029-10-15; callable from 2026-10-15 at 104.75/102.375/100 (partial 2026 exchange) -->
+      <IssuerId>GTE</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2023-10-20</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 25% (2026-10-15), 5% (2027-10-15), 30% (2028-10-15), and 40% final (2029-10-15) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2026-10-15">75.00</Notional>
+          <Notional startDate="2027-10-15">70.00</Notional>
+          <Notional startDate="2028-10-15">40.00</Notional>
+        </Notionals>
+        <!-- Issue 2023-10-20, short first coupon 2024-04-15, then semi-annual Apr 15 & Oct 15 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2023-10-20</Date>
+              <Date>2024-04-15</Date>
+              <Date>2024-10-15</Date>
+              <Date>2025-04-15</Date>
+              <Date>2025-10-15</Date>
+              <Date>2026-04-15</Date>
+              <Date>2026-10-15</Date>
+              <Date>2027-04-15</Date>
+              <Date>2027-10-15</Date>
+              <Date>2028-04-15</Date>
+              <Date>2028-10-15</Date>
+              <Date>2029-04-15</Date>
+              <Date>2029-10-15</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0950</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

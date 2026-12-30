@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP7924AAD02">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Pluspetrol S.A. Class 7 7.550% Senior Notes due 2037-09-30 (PLUSPE 7.55 09/30/37 / PLC7O; Reg S; 144A: US72942BAC90) -->
+      <!-- Note: NY law; long 1st coupon 2027-03-30; 33%/33%/34% amort on 2035-09-30, 2036-09-30, 2037-09-30; callable from 2031-09-30 at 103.775 -->
+      <IssuerId>PLUSPE</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2026-06-30</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 33% on 2035-09-30 and 33% on 2036-09-30 (final 34% at 2037-09-30) -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2035-09-30">67.00</Notional>
+          <Notional startDate="2036-09-30">34.00</Notional>
+        </Notionals>
+        <!-- Issue 2026-06-30, long 1st coupon 2027-03-30, then semi-annual Mar 30 & Sep 30 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2026-06-30</Date>
+              <Date>2027-03-30</Date>
+              <Date>2027-09-30</Date>
+              <Date>2028-03-30</Date>
+              <Date>2028-09-30</Date>
+              <Date>2029-03-30</Date>
+              <Date>2029-09-30</Date>
+              <Date>2030-03-30</Date>
+              <Date>2030-09-30</Date>
+              <Date>2031-03-30</Date>
+              <Date>2031-09-30</Date>
+              <Date>2032-03-30</Date>
+              <Date>2032-09-30</Date>
+              <Date>2033-03-30</Date>
+              <Date>2033-09-30</Date>
+              <Date>2034-03-30</Date>
+              <Date>2034-09-30</Date>
+              <Date>2035-03-30</Date>
+              <Date>2035-09-30</Date>
+              <Date>2036-03-30</Date>
+              <Date>2036-09-30</Date>
+              <Date>2037-03-30</Date>
+              <Date>2037-09-30</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0755</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

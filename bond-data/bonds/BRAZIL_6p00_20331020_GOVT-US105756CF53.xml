@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US105756CF53">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Federative Republic of Brazil 6.000% Global Bonds due 2033-10-20 (BRAZIL 6.00 10/20/33; SEC-registered) -->
+      <!-- Note: Bullet; NY law; semi-annual Apr 20 & Oct 20, 30/360 (Bond Basis); long 1st coupon 2023-10-20 -->
+      <IssuerId>BRAZIL</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2023-04-13</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2023-04-13</Date>
+              <Date>2023-10-20</Date>
+              <Date>2024-04-20</Date>
+              <Date>2024-10-20</Date>
+              <Date>2025-04-20</Date>
+              <Date>2025-10-20</Date>
+              <Date>2026-04-20</Date>
+              <Date>2026-10-20</Date>
+              <Date>2027-04-20</Date>
+              <Date>2027-10-20</Date>
+              <Date>2028-04-20</Date>
+              <Date>2028-10-20</Date>
+              <Date>2029-04-20</Date>
+              <Date>2029-10-20</Date>
+              <Date>2030-04-20</Date>
+              <Date>2030-10-20</Date>
+              <Date>2031-04-20</Date>
+              <Date>2031-10-20</Date>
+              <Date>2032-04-20</Date>
+              <Date>2032-10-20</Date>
+              <Date>2033-04-20</Date>
+              <Date>2033-10-20</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0600</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

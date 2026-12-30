@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP0092MAJ29">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Aeropuertos Argentina 2000 S.A. 8.500% Class I Series 2021 Notes due 2031-08-01 (AEROAR 8.5 08/01/31; Reg S; 144A: US00786PAE43; BYMA: ARC1O) -->
+      <!-- Note: NY law, quarterly Feb/May/Aug/Nov 1 (long 1st coupon 2022-02-01); 20 sculpted amortizations 2026-02-01 to 2031-08-01 (excl. 2026-05-01, 2026-11-01, 2028-08-01); [CALLED for full redemption 2027-02-01] -->
+      <IssuerId>AEROAR</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2021-10-28</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal (% of original face) after each of the 20 sculpted quarterly amortizations -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2026-02-01">98.47</Notional>
+          <Notional startDate="2026-08-01">97.58</Notional>
+          <Notional startDate="2027-02-01">92.80</Notional>
+          <Notional startDate="2027-05-01">90.07</Notional>
+          <Notional startDate="2027-08-01">85.84</Notional>
+          <Notional startDate="2027-11-01">82.55</Notional>
+          <Notional startDate="2028-02-01">76.91</Notional>
+          <Notional startDate="2028-05-01">73.42</Notional>
+          <Notional startDate="2028-11-01">68.36</Notional>
+          <Notional startDate="2029-02-01">61.25</Notional>
+          <Notional startDate="2029-05-01">56.29</Notional>
+          <Notional startDate="2029-08-01">49.71</Notional>
+          <Notional startDate="2029-11-01">44.12</Notional>
+          <Notional startDate="2030-02-01">36.74</Notional>
+          <Notional startDate="2030-05-01">31.47</Notional>
+          <Notional startDate="2030-08-01">24.59</Notional>
+          <Notional startDate="2030-11-01">18.68</Notional>
+          <Notional startDate="2031-02-01">10.57</Notional>
+          <Notional startDate="2031-05-01">4.58</Notional>
+        </Notionals>
+        <!-- IssueDate 2021-10-28, long first coupon 2022-02-01, then quarterly Feb 1 / May 1 / Aug 1 / Nov 1 through 2031-08-01 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>3M</Tenor>
+            <Dates>
+              <Date>2021-10-28</Date>
+              <Date>2022-02-01</Date>
+              <Date>2022-05-01</Date>
+              <Date>2022-08-01</Date>
+              <Date>2022-11-01</Date>
+              <Date>2023-02-01</Date>
+              <Date>2023-05-01</Date>
+              <Date>2023-08-01</Date>
+              <Date>2023-11-01</Date>
+              <Date>2024-02-01</Date>
+              <Date>2024-05-01</Date>
+              <Date>2024-08-01</Date>
+              <Date>2024-11-01</Date>
+              <Date>2025-02-01</Date>
+              <Date>2025-05-01</Date>
+              <Date>2025-08-01</Date>
+              <Date>2025-11-01</Date>
+              <Date>2026-02-01</Date>
+              <Date>2026-05-01</Date>
+              <Date>2026-08-01</Date>
+              <Date>2026-11-01</Date>
+              <Date>2027-02-01</Date>
+              <Date>2027-05-01</Date>
+              <Date>2027-08-01</Date>
+              <Date>2027-11-01</Date>
+              <Date>2028-02-01</Date>
+              <Date>2028-05-01</Date>
+              <Date>2028-08-01</Date>
+              <Date>2028-11-01</Date>
+              <Date>2029-02-01</Date>
+              <Date>2029-05-01</Date>
+              <Date>2029-08-01</Date>
+              <Date>2029-11-01</Date>
+              <Date>2030-02-01</Date>
+              <Date>2030-05-01</Date>
+              <Date>2030-08-01</Date>
+              <Date>2030-11-01</Date>
+              <Date>2031-02-01</Date>
+              <Date>2031-05-01</Date>
+              <Date>2031-08-01</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0850</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

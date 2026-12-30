@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="USP1000CAE41">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- AES Argentina Generacion S.A. 9.50% Senior Unsecured Notes Class 2 due 2027-08-30 (AESARG / AES 9.5 08/30/27 / AEC2O; Reg S; 144A: US00107VAB99) -->
+      <!-- Note: NY law; guaranteed by Energetica Argentina & Vientos Neuquinos; 4 equal 25% semi-annual amortizations Feb 28 & Aug 30 from 2026-02-28 to 2027-08-30; callable -->
+      <IssuerId>AESARG</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US</Calendar>
+      <IssueDate>2023-08-30</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after each 25% semi-annual installment: 2026-02-28, 2026-08-30, 2027-02-28, 2027-08-30 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2026-02-28">75.00</Notional>
+          <Notional startDate="2026-08-30">50.00</Notional>
+          <Notional startDate="2027-02-28">25.00</Notional>
+        </Notionals>
+        <!-- Explicit semi-annual dates Feb 28 & Aug 30 (matches contractual Feb 28 even in leap year 2024) -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>6M</Tenor>
+            <Dates>
+              <Date>2023-08-30</Date>
+              <Date>2024-02-28</Date>
+              <Date>2024-08-30</Date>
+              <Date>2025-02-28</Date>
+              <Date>2025-08-30</Date>
+              <Date>2026-02-28</Date>
+              <Date>2026-08-30</Date>
+              <Date>2027-02-28</Date>
+              <Date>2027-08-30</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0950</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

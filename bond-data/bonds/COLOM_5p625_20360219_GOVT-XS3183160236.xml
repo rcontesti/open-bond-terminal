@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS3183160236">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Republic of Colombia 5.625% EUR Global Bonds due 2036-02-19 (COLOM 5.625 02/19/36 EUR; WKN A4EG6A) -->
+      <!-- Note: Bullet; NY law; EUR; Actual/Actual (ICMA); short 1st coupon 2025-09-19 to 2026-02-19, then annual Feb 19; make-whole & par call from 2035-11-19 (modeled to maturity) -->
+      <IssuerId>COLOM</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2025-09-19</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>EUR</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>Actual/Actual (ICMA)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <!-- Short first coupon 2025-09-19 to 2026-02-19, then regular annual Feb 19 to 2036-02-19 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>1Y</Tenor>
+            <Dates>
+              <Date>2025-09-19</Date>
+              <Date>2026-02-19</Date>
+              <Date>2027-02-19</Date>
+              <Date>2028-02-19</Date>
+              <Date>2029-02-19</Date>
+              <Date>2030-02-19</Date>
+              <Date>2031-02-19</Date>
+              <Date>2032-02-19</Date>
+              <Date>2033-02-19</Date>
+              <Date>2034-02-19</Date>
+              <Date>2035-02-19</Date>
+              <Date>2036-02-19</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.05625</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

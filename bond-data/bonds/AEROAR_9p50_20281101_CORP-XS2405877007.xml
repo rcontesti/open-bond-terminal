@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="XS2405877007">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- Aeropuertos Argentina 2000 S.A. Class IV 9.500% Senior Secured Notes due 2028-11-01 (AEROAR 9.5 11/01/28; BYMA: AER4O/AER4D; Reg S; Common Code 240587700) [REDEEMED 2026-12-10] -->
+      <!-- Structure: NY law Eurobond; quarterly Feb/May/Aug/Nov 1 (short 1st coupon 2022-02-01); 15 equal quarterly 4.44% amortizations 2025-02-01 to 2028-08-01 + 33.40% final payment 2028-11-01 -->
+      <IssuerId>AEROAR</IssuerId>
+      <SettlementDays>2</SettlementDays>
+      <Calendar>US,TARGET</Calendar>
+      <IssueDate>2021-11-04</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>Fixed</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>30/360 (Bond Basis)</DayCounter>
+        <!-- Remaining principal after 15 equal quarterly 4.44% installments (2025-02-01 through 2028-08-01); final 33.40% balloon at 2028-11-01 -->
+        <Notionals>
+          <Notional>100.00</Notional>
+          <Notional startDate="2025-02-01">95.56</Notional>
+          <Notional startDate="2025-05-01">91.12</Notional>
+          <Notional startDate="2025-08-01">86.68</Notional>
+          <Notional startDate="2025-11-01">82.24</Notional>
+          <Notional startDate="2026-02-01">77.80</Notional>
+          <Notional startDate="2026-05-01">73.36</Notional>
+          <Notional startDate="2026-08-01">68.92</Notional>
+          <Notional startDate="2026-11-01">64.48</Notional>
+          <Notional startDate="2027-02-01">60.04</Notional>
+          <Notional startDate="2027-05-01">55.60</Notional>
+          <Notional startDate="2027-08-01">51.16</Notional>
+          <Notional startDate="2027-11-01">46.72</Notional>
+          <Notional startDate="2028-02-01">42.28</Notional>
+          <Notional startDate="2028-05-01">37.84</Notional>
+          <Notional startDate="2028-08-01">33.40</Notional>
+        </Notionals>
+        <!-- Issue 2021-11-04, short 1st coupon 2022-02-01, then quarterly Feb 1 / May 1 / Aug 1 / Nov 1 -->
+        <ScheduleData>
+          <Dates>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <Tenor>3M</Tenor>
+            <Dates>
+              <Date>2021-11-04</Date>
+              <Date>2022-02-01</Date>
+              <Date>2022-05-01</Date>
+              <Date>2022-08-01</Date>
+              <Date>2022-11-01</Date>
+              <Date>2023-02-01</Date>
+              <Date>2023-05-01</Date>
+              <Date>2023-08-01</Date>
+              <Date>2023-11-01</Date>
+              <Date>2024-02-01</Date>
+              <Date>2024-05-01</Date>
+              <Date>2024-08-01</Date>
+              <Date>2024-11-01</Date>
+              <Date>2025-02-01</Date>
+              <Date>2025-05-01</Date>
+              <Date>2025-08-01</Date>
+              <Date>2025-11-01</Date>
+              <Date>2026-02-01</Date>
+              <Date>2026-05-01</Date>
+              <Date>2026-08-01</Date>
+              <Date>2026-11-01</Date>
+              <Date>2027-02-01</Date>
+              <Date>2027-05-01</Date>
+              <Date>2027-08-01</Date>
+              <Date>2027-11-01</Date>
+              <Date>2028-02-01</Date>
+              <Date>2028-05-01</Date>
+              <Date>2028-08-01</Date>
+              <Date>2028-11-01</Date>
+            </Dates>
+          </Dates>
+        </ScheduleData>
+        <FixedLegData>
+          <Rates>
+            <Rate>0.0950</Rate>
+          </Rates>
+        </FixedLegData>
+      </LegData>
+      <SubType>CORP</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>

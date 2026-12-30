@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReferenceData
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../schema/ore/input.xsd">
+  <ReferenceDatum id="US91282CQP94">
+    <Type>Bond</Type>
+    <BondReferenceData>
+      <!-- United States Treasury Inflation-Protected Security (TIPS) 1.250% due 2031-04-15 (, 5-Year TIPS) -->
+      <!-- Structure: Inflation-linked TIPS (ORE CPI leg, USCPI 3M-lag linear, 100 par deflation floor); semi-annual Act/Act ICMA -->
+      <IssuerId>USGOV</IssuerId>
+      <SettlementDays>1</SettlementDays>
+      <Calendar>US-GOV</Calendar>
+      <IssueDate>2026-04-15</IssueDate>
+      <PriceQuoteMethod>PERCENTAGE_OF_PAR</PriceQuoteMethod>
+      <PriceQuoteBaseValue>1</PriceQuoteBaseValue>
+      <LegData>
+        <Payer>false</Payer>
+        <LegType>CPI</LegType>
+        <Currency>USD</Currency>
+        <PaymentConvention>Unadjusted</PaymentConvention>
+        <DayCounter>Actual/Actual (ICMA)</DayCounter>
+        <Notionals>
+          <Notional>100.00</Notional>
+        </Notionals>
+        <ScheduleData>
+          <Rules>
+            <StartDate>2026-04-15</StartDate>
+            <EndDate>2031-04-15</EndDate>
+            <Tenor>6M</Tenor>
+            <Calendar>NullCalendar</Calendar>
+            <Convention>Unadjusted</Convention>
+            <TermConvention>Unadjusted</TermConvention>
+            <Rule>Backward</Rule>
+            <EndOfMonth>false</EndOfMonth>
+          </Rules>
+        </ScheduleData>
+        <CPILegData>
+          <Index>USCPI</Index>
+          <Rates>
+            <Rate>0.012500</Rate>
+          </Rates>
+          <BaseCPI>325.96740</BaseCPI>
+          <ObservationLag>3M</ObservationLag>
+          <Interpolation>Linear</Interpolation>
+          <SubtractInflationNotional>false</SubtractInflationNotional>
+          <FinalFlowFloor>100.0</FinalFlowFloor>
+        </CPILegData>
+      </LegData>
+      <SubType>GOVT</SubType>
+      <PriceType>Clean</PriceType>
+    </BondReferenceData>
+  </ReferenceDatum>
+</ReferenceData>
